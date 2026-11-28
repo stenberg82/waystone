@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T13:54:39+00:00",
+ "generated": "2026-11-28T13:01:41+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
@@ -33,9 +33,9 @@
    "repo": "Questie/Questie",
    "name": "Questie",
    "description": "Questie: The WoW Classic quest helper",
-   "stars": 1172,
-   "updated": "2026-11-25T22:27:52Z",
-   "version": "bundle/v12.15.0+v1.1.6",
+   "stars": 1173,
+   "updated": "2026-11-28T09:49:40Z",
+   "version": "bundle/v12.16.0+v1.1.7",
    "games": [
     "classic",
     "forever"
@@ -105,8 +105,8 @@
    "name": "BigWigs",
    "description": "Modular and lightweight approach to providing you with the tools you need to beat any boss encounter.",
    "stars": 277,
-   "updated": "2026-11-26T18:24:14Z",
-   "version": "v429",
+   "updated": "2026-11-28T01:40:53Z",
+   "version": "v429.1",
    "games": [
     "classic",
     "forever",
@@ -218,8 +218,8 @@
    "name": "WeakAuras-WotLK",
    "description": "World of Warcraft addon that provides a powerful framework to display customizable graphics on your screen.",
    "stars": 123,
-   "updated": "2026-11-26T14:05:35Z",
-   "version": "5.22.1-dc7ceda9",
+   "updated": "2026-11-28T12:47:30Z",
+   "version": "5.22.1-462ad083",
    "games": [
     "classic"
    ],
@@ -234,8 +234,8 @@
    "name": "LittleWigs",
    "description": "Boss warnings for 5-man dungeons & scenarios.",
    "stars": 116,
-   "updated": "2026-11-24T06:52:36Z",
-   "version": "v12.1.24",
+   "updated": "2026-11-28T00:25:32Z",
+   "version": "v12.1.25",
    "games": [
     "classic",
     "forever",
@@ -554,6 +554,50 @@
    }
   },
   {
+   "repo": "funkydude/SexyMap",
+   "name": "SexyMap",
+   "description": "Spice up your minimap in World of Warcraft with some sexy options.",
+   "stars": 58,
+   "updated": "2026-11-05T18:57:52Z",
+   "version": "v12.1.7",
+   "games": [
+    "classic",
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "bcc": [
+     20505,
+     20506
+    ],
+    "cata": [
+     40402
+    ],
+    "classic": [
+     11508,
+     11509
+    ],
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120100,
+     120105,
+     120107
+    ],
+    "mists": [
+     50503,
+     50504
+    ],
+    "titan": [
+     38002
+    ],
+    "wrath": [
+     30405
+    ]
+   }
+  },
+  {
    "repo": "IrcDirk/Carbonite-All-in-One-Retail-Classic",
    "name": "Carbonite-All-in-One-Retail-Classic",
    "description": "Carbonite + Modules for WoW Retail and Classic",
@@ -627,50 +671,6 @@
    }
   },
   {
-   "repo": "funkydude/SexyMap",
-   "name": "SexyMap",
-   "description": "Spice up your minimap in World of Warcraft with some sexy options.",
-   "stars": 57,
-   "updated": "2026-11-05T18:57:52Z",
-   "version": "v12.1.7",
-   "games": [
-    "classic",
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "bcc": [
-     20505,
-     20506
-    ],
-    "cata": [
-     40402
-    ],
-    "classic": [
-     11508,
-     11509
-    ],
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120100,
-     120105,
-     120107
-    ],
-    "mists": [
-     50503,
-     50504
-    ],
-    "titan": [
-     38002
-    ],
-    "wrath": [
-     30405
-    ]
-   }
-  },
-  {
    "repo": "SFX-WoW/Masque",
    "name": "Masque",
    "description": "A button-skinning engine for World of Warcraft.",
@@ -713,7 +713,7 @@
    "repo": "funkydude/BugSack",
    "name": "BugSack",
    "description": "A simple display for collected errors in World of Warcraft.",
-   "stars": 47,
+   "stars": 48,
    "updated": "2026-10-26T19:16:41Z",
    "version": "v12.1.9",
    "games": [
@@ -831,8 +831,8 @@
    "name": "raiderio-addon",
    "description": "RaiderIO AddOn",
    "stars": 44,
-   "updated": "2026-11-27T07:38:59Z",
-   "version": "v202611270600",
+   "updated": "2026-11-28T07:26:57Z",
+   "version": "v202611280600",
    "games": [
     "retail"
    ],
@@ -916,8 +916,8 @@
    "name": "Capping",
    "description": "Battleground timers and other PvP features.",
    "stars": 34,
-   "updated": "2026-11-26T23:54:47Z",
-   "version": "v12.1.17",
+   "updated": "2026-11-27T16:04:34Z",
+   "version": "v12.1.18",
    "games": [
     "classic",
     "forever",
@@ -1084,6 +1084,23 @@
    "source": "toc"
   },
   {
+   "repo": "Geraldlol/witchcraft",
+   "name": "witchcraft",
+   "description": "Claude Code, Codex, Copilot, and Antigravity terminals inside WoW Forever, with a local WoW MCP server for live character context, quests, and Lua errors.",
+   "stars": 30,
+   "updated": "2026-11-26T16:38:57Z",
+   "version": "v0.5.2",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
    "repo": "NumyAddon/MacroToolkit",
    "name": "MacroToolkit",
    "description": "https://www.curseforge.com/wow/addons/macro-toolkit",
@@ -1118,23 +1135,6 @@
      30403
     ]
    }
-  },
-  {
-   "repo": "Geraldlol/witchcraft",
-   "name": "witchcraft",
-   "description": "Claude Code, Codex, Copilot, and Antigravity terminals inside WoW Forever, with a local WoW MCP server for live character context, quests, and Lua errors.",
-   "stars": 28,
-   "updated": "2026-11-26T16:38:57Z",
-   "version": "v0.5.2",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
   },
   {
    "repo": "funkydude/BadBoy",
@@ -2075,14 +2075,33 @@
    "name": "EasyControllerWowForever",
    "description": "Play WoW Forever comfortably with a gamepad: a chat keyboard with word prediction, extra functions on back paddles and free buttons, and quest items you can't sell by mistake.",
    "stars": 13,
-   "updated": "2026-11-25T13:59:52Z",
-   "version": "v1.26.0",
+   "updated": "2026-11-28T11:55:47Z",
+   "version": "v1.27.0",
    "games": [
     "forever"
    ],
    "flavors": {
     "forever": [
      16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
+   "repo": "markgravity/ImprovedForever",
+   "name": "ImprovedForever",
+   "description": "WoW Forever addon: quality-of-life tweaks for playing with a gamepad (wheels, touchpad, vibration, button overrides)",
+   "stars": 13,
+   "updated": "2026-11-27T16:21:02Z",
+   "version": "Immersion-v0.14.1",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001,
+     16002,
+     16003
     ]
    },
    "source": "toc"
@@ -2206,31 +2225,12 @@
    }
   },
   {
-   "repo": "markgravity/ImprovedForever",
-   "name": "ImprovedForever",
-   "description": "WoW Forever addon: quality-of-life tweaks for playing with a gamepad (wheels, touchpad, vibration, button overrides)",
-   "stars": 12,
-   "updated": "2026-11-25T04:54:04Z",
-   "version": "Core-v0.20.1",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001,
-     16002,
-     16003
-    ]
-   },
-   "source": "toc"
-  },
-  {
    "repo": "cjber/shortest-path-forever",
    "name": "shortest-path-forever",
    "description": "The fastest way anywhere in WoW: Forever: walks, flight paths, boats, zeppelins, lifts, the tram and portals, guided turn by turn",
    "stars": 12,
-   "updated": "2026-11-27T05:32:02Z",
-   "version": "v1.48.1",
+   "updated": "2026-11-28T05:01:50Z",
+   "version": "v1.50.0",
    "games": [
     "forever"
    ],
@@ -2481,8 +2481,8 @@
    "name": "CaerdonWardrobe",
    "description": "",
    "stars": 9,
-   "updated": "2026-11-26T19:42:05Z",
-   "version": "v6.0.1",
+   "updated": "2026-11-27T20:38:09Z",
+   "version": "v6.2.0",
    "games": [
     "forever",
     "retail"
@@ -2533,6 +2533,23 @@
      30405
     ]
    }
+  },
+  {
+   "repo": "xIGBClutchIx/ForeverPlusPlus",
+   "name": "ForeverPlusPlus",
+   "description": "A World of Warcraft addon for WoW: Forever that adds to and changes the default UI in small, separate modules. It doesn't replace the UI: every change is meant to look like Blizzard shipped it, needs no setup, and can be turned off on its own.",
+   "stars": 9,
+   "updated": "2026-11-25T23:52:28Z",
+   "version": "v1.9.1",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
   },
   {
    "repo": "p3lim-wow/InteractiveWormholes",
@@ -2736,29 +2753,12 @@
    }
   },
   {
-   "repo": "xIGBClutchIx/ForeverPlusPlus",
-   "name": "ForeverPlusPlus",
-   "description": "A World of Warcraft addon for WoW: Forever that adds to and changes the default UI in small, separate modules. It doesn't replace the UI: every change is meant to look like Blizzard shipped it, needs no setup, and can be turned off on its own.",
-   "stars": 8,
-   "updated": "2026-11-25T23:52:28Z",
-   "version": "v1.9.1",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
-  },
-  {
    "repo": "sfmict/HidingBar",
    "name": "HidingBar",
    "description": "Adds a custom panel for easy add-on management.",
    "stars": 8,
-   "updated": "2026-10-24T21:54:49Z",
-   "version": "v12.1.9",
+   "updated": "2026-11-27T19:09:24Z",
+   "version": "v12.1.10",
    "games": [
     "forever"
    ],
@@ -2828,8 +2828,8 @@
    "name": "super-tweaks",
    "description": "Opinionated and highly optimized quality-of-life tweaks for WoW Forever in one neat package.",
    "stars": 8,
-   "updated": "2026-11-24T23:58:24Z",
-   "version": "v4.15.0",
+   "updated": "2026-11-27T20:48:21Z",
+   "version": "v5.0.0",
    "games": [
     "forever"
    ],
@@ -3610,8 +3610,8 @@
    "name": "Krowi_ExtendedVendorUI",
    "description": "Merchant Frame Extended is a small addon that lets you extend the default 5 rows, 2 columns merchant frame up to 10 rows and 6 columns. The direction in which the items fill the window is also adjustable.",
    "stars": 5,
-   "updated": "2026-11-25T22:05:48Z",
-   "version": "24.5",
+   "updated": "2026-11-27T21:59:07Z",
+   "version": "24.6",
    "games": [
     "forever"
    ],
@@ -3644,8 +3644,8 @@
    "name": "MelloUI",
    "description": "All-in-one UI for World of Warcraft: Forever: one clean look, a seamless world map, voiced quest givers, and frames, nameplates and bars with live designers. Quests come from Questie (install it too). Works with RestedXP, Zygor, RareScanner, HandyNotes, Clique and more. Voice pack: https://github.com/MelloCro/MelloUI/releases/tag/v0.18.3",
    "stars": 5,
-   "updated": "2026-11-27T06:08:35Z",
-   "version": "v2.1.91",
+   "updated": "2026-11-28T11:46:49Z",
+   "version": "v2.1.97",
    "games": [
     "forever"
    ],
@@ -4024,6 +4024,23 @@
    }
   },
   {
+   "repo": "Darth-Pie/ForeverSettings",
+   "name": "ForeverSettings",
+   "description": "Finds good graphics settings for your PC and keeps them. An addon for WoW Forever.",
+   "stars": 4,
+   "updated": "2026-11-17T16:48:43Z",
+   "version": "v0.11.2",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
    "repo": "thewoolfi/ForeverTrading",
    "name": "ForeverTrading",
    "description": "Exchange-style trading terminal for the WoW Forever auction house: price and profit charts, order books, craft profitability and buy/sell signals.",
@@ -4303,8 +4320,8 @@
    "name": "skillup-forever",
    "description": "Classic profession-levelling numbers (required skill, thresholds, skill-up chance) in WoW: Forever's Professions window",
    "stars": 4,
-   "updated": "2026-11-27T05:30:54Z",
-   "version": "v1.15.3",
+   "updated": "2026-11-27T22:31:44Z",
+   "version": "v1.15.4",
    "games": [
     "forever"
    ],
@@ -4943,16 +4960,20 @@
    "name": "Scotty",
    "description": "Scotty is your personal transportation assistant for WoW.",
    "stars": 3,
-   "updated": "2026-10-15T17:16:01Z",
-   "version": "42",
+   "updated": "2026-11-28T09:58:33Z",
+   "version": "43",
    "games": [
     "classic",
+    "forever",
     "retail"
    ],
    "flavors": {
+    "forever": [
+     16001
+    ],
     "mainline": [
-     120100,
-     120105
+     120105,
+     120107
     ],
     "mists": [
      50504
@@ -6178,6 +6199,22 @@
    "source": "toc"
   },
   {
+   "repo": "DukulWoW/Duskfall",
+   "name": "Duskfall",
+   "description": "Duskfall sets gamma, brightness, contrast and bloom for every place you go: a cave, a city, a dungeon, indoors or out, day or night. Changes glide in, or adapt like real eyes do.",
+   "stars": 1,
+   "updated": "2026-11-28T11:02:30Z",
+   "version": "v1.3.0",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   }
+  },
+  {
    "repo": "Myrroddin/feedtillers",
    "name": "feedtillers",
    "description": "LDB plugin showing which food each Tiller eats, quantity per day fed, and where to find each Tiller",
@@ -6235,8 +6272,8 @@
    "name": "FullManaForever",
    "description": "Mana addon for World of Warcraft: Forever (WoW Forever, Classic+): the right mana potion, rune, mana gem or own mana spell lights up when it is ready and fits your missing mana. Mana bar with the five-second rule, live regen, time to full mana and low mana alerts for your party. 9 languages.",
    "stars": 1,
-   "updated": "2026-11-19T07:10:18Z",
-   "version": "v0.9.15",
+   "updated": "2026-11-28T09:39:36Z",
+   "version": "v0.9.16",
    "games": [
     "forever"
    ],
@@ -6546,8 +6583,8 @@
    "name": "MouseShift",
    "description": "WoW Addon: Bind SHIFT/ALT/CTRL to a mouse button",
    "stars": 1,
-   "updated": "2026-11-27T12:39:29Z",
-   "version": "v0.3.3",
+   "updated": "2026-11-28T09:14:14Z",
+   "version": "v0.4.0",
    "games": [
     "forever",
     "retail"
@@ -6592,8 +6629,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 1,
-   "updated": "2026-11-26T18:31:34Z",
-   "version": "v2.4.82",
+   "updated": "2026-11-27T19:36:23Z",
+   "version": "v2.4.83",
    "games": [
     "classic",
     "forever",
@@ -6628,8 +6665,8 @@
    "name": "price-answer",
    "description": "Sends gold values of items in response to a trigger",
    "stars": 1,
-   "updated": "2026-11-11T00:38:50Z",
-   "version": "1.48",
+   "updated": "2026-11-28T01:39:00Z",
+   "version": "1.49",
    "games": [
     "classic",
     "forever",
@@ -6767,10 +6804,10 @@
   {
    "repo": "KesaObscura/VertiCrop",
    "name": "VertiCrop",
-   "description": "World of Warcraft addon for content creators: an in-game 9:16 crop frame with YouTube Shorts, TikTok and Instagram Reels safe zones. Lay out your UI for vertical video before you hit record. Retail, Classic and WoW Forever. 9 languages.",
+   "description": "World of Warcraft addon for content creators: an in-game 9:16 crop frame with YouTube Shorts, TikTok and Instagram Reels safe zones. Lay out your UI for vertical video, record a clean frame, get exact OBS crop values. Retail, Classic and WoW Forever. 9 languages.",
    "stars": 1,
-   "updated": "2026-11-03T17:00:12Z",
-   "version": "v1.5.0",
+   "updated": "2026-11-28T10:24:06Z",
+   "version": "v1.5.2",
    "games": [
     "forever"
    ],
@@ -7110,8 +7147,8 @@
    "name": "flow-wow",
    "description": "Flow (unfettered): levelling companion addon for World of Warcraft: Forever. Rotation helper, route planner and arrow, gear scores, bag sorting, profession plans.",
    "stars": 0,
-   "updated": "2026-11-21T00:56:34Z",
-   "version": "v0.35.377",
+   "updated": "2026-11-27T23:41:12Z",
+   "version": "v0.35.417",
    "games": [
     "forever"
    ],
