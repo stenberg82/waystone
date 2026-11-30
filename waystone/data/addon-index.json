@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:26:52+00:00",
+ "generated": "2026-11-30T15:31:03+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
@@ -33,7 +33,7 @@
    "repo": "Questie/Questie",
    "name": "Questie",
    "description": "Questie: The WoW Classic quest helper",
-   "stars": 1176,
+   "stars": 1177,
    "updated": "2026-11-28T09:49:40Z",
    "version": "bundle/v12.16.0+v1.1.7",
    "games": [
@@ -64,7 +64,7 @@
    "repo": "DeadlyBossMods/DeadlyBossMods",
    "name": "DeadlyBossMods",
    "description": "The ultimate encounter helper to give you fight info that's easy to process at a glance. DBM aims to focus on what's happening to you, and what YOU need to do about it.",
-   "stars": 284,
+   "stars": 285,
    "updated": "2026-11-27T02:51:11Z",
    "version": "12.1.26",
    "games": [
@@ -358,8 +358,8 @@
    "name": "Dominos",
    "description": "A main actionbar replacement",
    "stars": 84,
-   "updated": "2026-11-21T22:32:25Z",
-   "version": "12.1.0",
+   "updated": "2026-11-29T21:32:35Z",
+   "version": "12.1.2",
    "games": [
     "classic",
     "forever",
@@ -754,40 +754,10 @@
    }
   },
   {
-   "repo": "Snakybo/Clicked",
-   "name": "Clicked",
-   "description": "A keybind management addon for World of Warcraft.",
-   "stars": 46,
-   "updated": "2026-11-26T09:16:40Z",
-   "version": "v1.19.2",
-   "games": [
-    "classic",
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "bcc": [
-     20506
-    ],
-    "classic": [
-     11509
-    ],
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120105
-    ],
-    "mists": [
-     50504
-    ]
-   }
-  },
-  {
    "repo": "Bodify/BetterBlizzPlates",
    "name": "BetterBlizzPlates",
    "description": "Standard Blizzard nameplates with more features and easy settings",
-   "stars": 45,
+   "stars": 46,
    "updated": "2026-11-29T08:21:09Z",
    "version": "v2.2.6c",
    "games": [
@@ -827,12 +797,42 @@
    }
   },
   {
+   "repo": "Snakybo/Clicked",
+   "name": "Clicked",
+   "description": "A keybind management addon for World of Warcraft.",
+   "stars": 46,
+   "updated": "2026-11-26T09:16:40Z",
+   "version": "v1.19.2",
+   "games": [
+    "classic",
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "bcc": [
+     20506
+    ],
+    "classic": [
+     11509
+    ],
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120105
+    ],
+    "mists": [
+     50504
+    ]
+   }
+  },
+  {
    "repo": "RaiderIO/raiderio-addon",
    "name": "raiderio-addon",
    "description": "RaiderIO AddOn",
    "stars": 44,
-   "updated": "2026-11-29T07:15:56Z",
-   "version": "v202611290600",
+   "updated": "2026-11-30T07:45:28Z",
+   "version": "v202611300600",
    "games": [
     "retail"
    ],
@@ -899,8 +899,8 @@
    "name": "Pawn",
    "description": "Pawn: find upgrades, do more damage, win. (Download releases and ask questions at CurseForge.)",
    "stars": 35,
-   "updated": "2026-11-21T17:03:12Z",
-   "version": "Pawn-2.14.8",
+   "updated": "2026-11-29T19:50:05Z",
+   "version": "Pawn-2.14.9",
    "games": [
     "forever"
    ],
@@ -996,6 +996,23 @@
    }
   },
   {
+   "repo": "Geraldlol/witchcraft",
+   "name": "witchcraft",
+   "description": "Claude Code, Codex, Copilot, and Antigravity terminals inside WoW Forever, with a local WoW MCP server for live character context, quests, and Lua errors.",
+   "stars": 33,
+   "updated": "2026-11-26T16:38:57Z",
+   "version": "v0.5.2",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
    "repo": "spartanui-wow/SpartanUI",
    "name": "SpartanUI",
    "description": "SpartanUI",
@@ -1028,23 +1045,6 @@
      38002
     ]
    }
-  },
-  {
-   "repo": "Geraldlol/witchcraft",
-   "name": "witchcraft",
-   "description": "Claude Code, Codex, Copilot, and Antigravity terminals inside WoW Forever, with a local WoW MCP server for live character context, quests, and Lua errors.",
-   "stars": 32,
-   "updated": "2026-11-26T16:38:57Z",
-   "version": "v0.5.2",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
   },
   {
    "repo": "Kiatra/BlizzMove",
@@ -1570,14 +1570,15 @@
    "name": "TwintopInsanityBar",
    "description": "Twintop's Resource Bar (formerly Twintop's Insanity Bar), a multi-class resource addon for World of Warcraft",
    "stars": 19,
-   "updated": "2026-11-18T14:14:39Z",
-   "version": "12.1.5.15-release",
+   "updated": "2026-11-30T11:36:14Z",
+   "version": "12.1.7.0-release",
    "games": [
     "retail"
    ],
    "flavors": {
     "mainline": [
-     120105
+     120105,
+     120107
     ]
    }
   },
@@ -1609,6 +1610,22 @@
     ],
     "mists": [
      50504
+    ]
+   }
+  },
+  {
+   "repo": "catubba/twinmap-forever",
+   "name": "twinmap-forever",
+   "description": "An interactive map of World of Warcraft: Forever for your second screen, with your position in real time.",
+   "stars": 18,
+   "updated": "2026-11-30T01:40:25Z",
+   "version": "v1.3.1",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
     ]
    }
   },
@@ -1680,34 +1697,19 @@
    "name": "MountJournalEnhanced",
    "description": "This is an interface addon for World of Warcraft, which extends the ingame mount journal with some cool stuff.",
    "stars": 17,
-   "updated": "2026-11-01T16:52:39Z",
-   "version": "2.56.2",
+   "updated": "2026-11-29T16:47:56Z",
+   "version": "2.57.0",
    "games": [
     "classic",
     "retail"
    ],
    "flavors": {
     "mainline": [
-     120105
+     120105,
+     120107
     ],
     "mists": [
      50504
-    ]
-   }
-  },
-  {
-   "repo": "catubba/twinmap-forever",
-   "name": "twinmap-forever",
-   "description": "An interactive map of World of Warcraft: Forever for your second screen, with your position in real time.",
-   "stars": 17,
-   "updated": "2026-11-29T02:27:51Z",
-   "version": "v1.1.0",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
     ]
    }
   },
@@ -2075,8 +2077,8 @@
    "name": "EasyControllerWowForever",
    "description": "Play WoW Forever comfortably with a gamepad: a chat keyboard with word prediction, extra functions on back paddles and free buttons, and quest items you can't sell by mistake.",
    "stars": 13,
-   "updated": "2026-11-28T11:55:47Z",
-   "version": "v1.27.0",
+   "updated": "2026-11-30T12:06:36Z",
+   "version": "v1.28.0",
    "games": [
     "forever"
    ],
@@ -2163,8 +2165,8 @@
    "name": "shortest-path-forever",
    "description": "The fastest way anywhere in WoW: Forever: walks, flight paths, boats, zeppelins, lifts, the tram and portals, guided turn by turn",
    "stars": 13,
-   "updated": "2026-11-29T04:13:55Z",
-   "version": "v1.50.4",
+   "updated": "2026-11-30T13:49:27Z",
+   "version": "v1.51.4",
    "games": [
     "forever"
    ],
@@ -2245,8 +2247,8 @@
    "name": "BlizzHUDTweaks",
    "description": "World of Warcraft addon for WoW: Forever and Retail: fade the default Blizzard HUD by situation (combat, mouseover, target, resting) and tweak it, without replacing it.",
    "stars": 11,
-   "updated": "2026-11-27T11:19:19Z",
-   "version": "v3.10.0",
+   "updated": "2026-11-29T14:20:34Z",
+   "version": "v3.10.1",
    "games": [
     "forever",
     "retail"
@@ -2433,8 +2435,8 @@
    "name": "XIV_Databar-Continued",
    "description": "Continuation of XIV_Databar addon",
    "stars": 10,
-   "updated": "2026-10-15T07:42:57Z",
-   "version": "5.9-fix1",
+   "updated": "2026-11-29T23:50:10Z",
+   "version": "5.10",
    "games": [
     "classic",
     "forever",
@@ -2539,8 +2541,8 @@
    "name": "ForeverPlusPlus",
    "description": "A World of Warcraft addon for WoW: Forever that adds to and changes the default UI in small, separate modules. It doesn't replace the UI: every change is meant to look like Blizzard shipped it, needs no setup, and can be turned off on its own.",
    "stars": 9,
-   "updated": "2026-11-25T23:52:28Z",
-   "version": "v1.9.1",
+   "updated": "2026-11-30T03:18:44Z",
+   "version": "v1.10.0",
    "games": [
     "forever"
    ],
@@ -2753,6 +2755,46 @@
    }
   },
   {
+   "repo": "DeadlyBossMods/DBM-PvP",
+   "name": "DBM-PvP",
+   "description": "This mod adds support for PvP battlegrounds and arena to Deadly Boss Mods.",
+   "stars": 8,
+   "updated": "2026-11-27T10:50:29Z",
+   "version": "r197",
+   "games": [
+    "classic",
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "bcc": [
+     20506
+    ],
+    "cata": [
+     40402
+    ],
+    "classic": [
+     11509
+    ],
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120105,
+     120107
+    ],
+    "mists": [
+     50504
+    ],
+    "titan": [
+     38002
+    ],
+    "wrath": [
+     30405
+    ]
+   }
+  },
+  {
    "repo": "sfmict/HidingBar",
    "name": "HidingBar",
    "description": "Adds a custom panel for easy add-on management.",
@@ -2801,35 +2843,12 @@
    }
   },
   {
-   "repo": "mooreatv/PixelPerfectAlign",
-   "name": "PixelPerfectAlign",
-   "description": "Pixel perfect alignment and measuring tape WoW addon",
-   "stars": 8,
-   "updated": "2025-08-06T01:02:01Z",
-   "version": "v1.16.0",
-   "games": [
-    "classic",
-    "retail"
-   ],
-   "flavors": {
-    "classic": [
-     11507
-    ],
-    "mainline": [
-     110200
-    ],
-    "mists": [
-     50500
-    ]
-   }
-  },
-  {
    "repo": "hastecraft/super-tweaks",
    "name": "super-tweaks",
    "description": "Opinionated and highly optimized quality-of-life tweaks for WoW Forever in one neat package.",
    "stars": 8,
-   "updated": "2026-11-28T17:20:26Z",
-   "version": "v5.1.0",
+   "updated": "2026-11-29T19:09:31Z",
+   "version": "v5.2.0",
    "games": [
     "forever"
    ],
@@ -2961,6 +2980,26 @@
    }
   },
   {
+   "repo": "zerbiniandrea/BuffReminders",
+   "name": "BuffReminders",
+   "description": "Track missing buffs at a glance",
+   "stars": 7,
+   "updated": "2026-11-29T22:17:06Z",
+   "version": "v7.1.4",
+   "games": [
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120105
+    ]
+   }
+  },
+  {
    "repo": "NoM0Re/DalaranAH",
    "name": "DalaranAH",
    "description": "DalaranAH adds a small, movable button for fast interaction with the Engineering Auction House NPC in Dalaran. Click to target the NPC, open the Auction House using Blizzard Interact keybinds, and select the gossip. Lightweight and unobtrusive.",
@@ -2976,46 +3015,6 @@
     ],
     "wrath": [
      30300
-    ]
-   }
-  },
-  {
-   "repo": "DeadlyBossMods/DBM-PvP",
-   "name": "DBM-PvP",
-   "description": "This mod adds support for PvP battlegrounds and arena to Deadly Boss Mods.",
-   "stars": 7,
-   "updated": "2026-11-27T10:50:29Z",
-   "version": "r197",
-   "games": [
-    "classic",
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "bcc": [
-     20506
-    ],
-    "cata": [
-     40402
-    ],
-    "classic": [
-     11509
-    ],
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120105,
-     120107
-    ],
-    "mists": [
-     50504
-    ],
-    "titan": [
-     38002
-    ],
-    "wrath": [
-     30405
     ]
    }
   },
@@ -3148,6 +3147,29 @@
    }
   },
   {
+   "repo": "mooreatv/PixelPerfectAlign",
+   "name": "PixelPerfectAlign",
+   "description": "Pixel perfect alignment and measuring tape WoW addon",
+   "stars": 7,
+   "updated": "2025-08-06T01:02:01Z",
+   "version": "v1.16.0",
+   "games": [
+    "classic",
+    "retail"
+   ],
+   "flavors": {
+    "classic": [
+     11507
+    ],
+    "mainline": [
+     110200
+    ],
+    "mists": [
+     50500
+    ]
+   }
+  },
+  {
    "repo": "martinbjeldbak/Shotta",
    "name": "Shotta",
    "description": "World of Warcraft addon to take screenshots at specific events",
@@ -3215,8 +3237,8 @@
    "name": "CompassHUD",
    "description": "A configurable compass strip showing player's heading along with questmarkers including distance and time to arive.",
    "stars": 6,
-   "updated": "2026-11-25T05:42:43Z",
-   "version": "v2.1.2",
+   "updated": "2026-11-29T19:58:21Z",
+   "version": "v2.1.3",
    "games": [
     "forever"
    ],
@@ -3316,8 +3338,8 @@
    "name": "ItemRack-Universal",
    "description": "Universal ItemRack addon for WoW Classic Era, Hardcore, Season of Discovery, TBC Anniversary, and Forever/Camelot—gear sets, events, quick swaps, and AutoQueue.",
    "stars": 6,
-   "updated": "2026-11-24T05:57:24Z",
-   "version": "v4.59",
+   "updated": "2026-11-30T02:02:09Z",
+   "version": "v4.60",
    "games": [
     "forever"
    ],
@@ -3545,22 +3567,23 @@
    }
   },
   {
-   "repo": "zerbiniandrea/BuffReminders",
-   "name": "BuffReminders",
-   "description": "Track missing buffs at a glance",
+   "repo": "DeadlyBossMods/DBM-MoP",
+   "name": "DBM-MoP",
+   "description": "Deadly Boss Mods (DBM) - MoP mods",
    "stars": 5,
-   "updated": "2026-11-28T20:49:57Z",
-   "version": "v7.1.3",
+   "updated": "2026-10-14T19:38:59Z",
+   "version": "r192",
    "games": [
-    "forever",
+    "classic",
     "retail"
    ],
    "flavors": {
-    "forever": [
-     16001
-    ],
     "mainline": [
+     120100,
      120105
+    ],
+    "mists": [
+     50504
     ]
    }
   },
@@ -3644,8 +3667,8 @@
    "name": "MelloUI",
    "description": "All-in-one UI for World of Warcraft: Forever: one clean look, a seamless world map, voiced quest givers, and frames, nameplates and bars with live designers. Quests come from Questie (install it too). Works with RestedXP, Zygor, RareScanner, HandyNotes, Clique and more. Voice pack: https://github.com/MelloCro/MelloUI/releases/tag/v0.18.3",
    "stars": 5,
-   "updated": "2026-11-29T01:46:16Z",
-   "version": "v2.1.98",
+   "updated": "2026-11-30T15:26:27Z",
+   "version": "v2.1.105",
    "games": [
     "forever"
    ],
@@ -3893,27 +3916,6 @@
     "mainline": [
      120105,
      120107
-    ]
-   }
-  },
-  {
-   "repo": "DeadlyBossMods/DBM-MoP",
-   "name": "DBM-MoP",
-   "description": "Deadly Boss Mods (DBM) - MoP mods",
-   "stars": 4,
-   "updated": "2026-10-14T19:38:59Z",
-   "version": "r192",
-   "games": [
-    "classic",
-    "retail"
-   ],
-   "flavors": {
-    "mainline": [
-     120100,
-     120105
-    ],
-    "mists": [
-     50504
     ]
    }
   },
@@ -4321,29 +4323,12 @@
    }
   },
   {
-   "repo": "solocommand/Scoreboard",
-   "name": "Scoreboard",
-   "description": "Scoreboard (formerly TitanPoints) is an interface add-on for World of Warcraft that displays in-game currency amounts.",
-   "stars": 4,
-   "updated": "2026-01-21T21:03:59Z",
-   "version": "12.0.0",
-   "games": [
-    "retail"
-   ],
-   "flavors": {
-    "mainline": [
-     120000,
-     120001
-    ]
-   }
-  },
-  {
    "repo": "cjber/skillup-forever",
    "name": "skillup-forever",
    "description": "Classic profession-levelling numbers (required skill, thresholds, skill-up chance) in WoW: Forever's Professions window",
    "stars": 4,
-   "updated": "2026-11-29T06:59:06Z",
-   "version": "v1.15.6",
+   "updated": "2026-11-30T11:47:19Z",
+   "version": "v1.15.8",
    "games": [
     "forever"
    ],
@@ -4741,8 +4726,8 @@
    "name": "Lyorune",
    "description": "Healing frames for WoW Forever: click-casting at the rank you choose, live incoming heals and heals over time on the bar, missing buffs, dispels, healer mana. Every feature optional, in English and French.",
    "stars": 3,
-   "updated": "2026-11-29T01:38:37Z",
-   "version": "v1.56.1",
+   "updated": "2026-11-30T00:55:25Z",
+   "version": "v1.59.0",
    "games": [
     "forever"
    ],
@@ -4905,8 +4890,8 @@
    "name": "murgle",
    "description": "WoW Forever QOL Addon",
    "stars": 3,
-   "updated": "2026-11-23T16:42:50Z",
-   "version": "v1.4.0",
+   "updated": "2026-11-30T12:47:44Z",
+   "version": "v1.4.2",
    "games": [
     "forever"
    ],
@@ -5966,8 +5951,8 @@
    "name": "bgnext",
    "description": "BGNext：基于 BGLite 2.4.0 的非官方社区维护与原创增强项目",
    "stars": 1,
-   "updated": "2026-11-26T02:43:32Z",
-   "version": "v0.8.25",
+   "updated": "2026-11-29T21:34:19Z",
+   "version": "v0.8.26",
    "games": [
     "forever"
    ],
@@ -6221,6 +6206,23 @@
    "source": "toc"
   },
   {
+   "repo": "nutiler/dandymapdata",
+   "name": "dandymapdata",
+   "description": "Additional Resources for DandyMap, a World of Warcraft: Forever AddOn.",
+   "stars": 1,
+   "updated": "2026-10-11T21:42:59Z",
+   "version": "v1.2",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
    "repo": "DukulWoW/Duskfall",
    "name": "Duskfall",
    "description": "Duskfall sets gamma, brightness, contrast and bloom for every place you go: a cave, a city, a dungeon, indoors or out, day or night. Changes glide in, or adapt like real eyes do.",
@@ -6294,8 +6296,8 @@
    "name": "FullManaForever",
    "description": "Mana addon for World of Warcraft: Forever (WoW Forever, Classic+): the right mana potion, rune, mana gem or own mana spell lights up when it is ready and fits your missing mana. Mana bar with the five-second rule, live regen, time to full mana and low mana alerts for your party. 9 languages.",
    "stars": 1,
-   "updated": "2026-11-29T11:46:10Z",
-   "version": "v0.9.17",
+   "updated": "2026-11-30T10:45:37Z",
+   "version": "v0.9.18",
    "games": [
     "forever"
    ],
@@ -6651,8 +6653,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 1,
-   "updated": "2026-11-28T21:00:45Z",
-   "version": "v2.4.84",
+   "updated": "2026-11-29T15:32:14Z",
+   "version": "v2.4.85",
    "games": [
     "classic",
     "forever",
@@ -6826,10 +6828,10 @@
   {
    "repo": "KesaObscura/VertiCrop",
    "name": "VertiCrop",
-   "description": "World of Warcraft addon for content creators: an in-game 9:16 crop frame with YouTube Shorts, TikTok and Instagram Reels safe zones. Lay out your UI for vertical video, record a clean frame, get exact OBS crop values. Retail, Classic and WoW Forever. 9 languages.",
+   "description": "9:16 crop frame with YouTube Shorts, TikTok and Instagram Reels safe zones in World of Warcraft (Retail, Classic, WoW Forever). A WoW addon for creators and streamers: lay out your UI for vertical video, record a clean frame, get the OBS crop values and safe zone templates for your editor. 9 languages.",
    "stars": 1,
-   "updated": "2026-11-29T08:07:28Z",
-   "version": "v1.5.4",
+   "updated": "2026-11-30T09:20:56Z",
+   "version": "v1.5.6",
    "games": [
     "forever"
    ],
