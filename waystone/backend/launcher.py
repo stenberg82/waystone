@@ -244,7 +244,11 @@ class Launcher:
         args = [*fixes.BATTLENET_ARGS, *(extra or [])]
         self._shown_at = time.monotonic()
         if self.battlenet_running():
+            # A second Battle.net.exe passes its arguments (--game=…) on to
+            # the running one, but does not bring back a window hidden to the
+            # tray under Wine; the helper does that.
             self.runner.spawn(paths.BNET_EXE, args, env=self._verb_env())
+            self._bnet_window("show")
             return
         if self._opener and self._opener.is_alive():
             return
@@ -514,13 +518,16 @@ class Launcher:
 
         Only the main window may get the close: `taskkill /IM` closes every
         top-level window, hidden ones too, and Battle.net then quits. The
-        small bnet-hide helper picks the main window inside the prefix."""
-        if not self.battlenet_running():
+        small bnet-window helper picks the main window inside the prefix."""
+        if self.battlenet_running():
+            self._bnet_window("hide")
+
+    def _bnet_window(self, action: str) -> None:
+        """Run the bnet-window helper (``hide`` or ``show``) in the prefix."""
+        if not paths.BNET_WINDOW.is_file():
+            process.Log.write(f"Cannot {action} Battle.net: {paths.BNET_WINDOW} is missing (run make)")
             return
-        if not paths.BNET_HIDE.is_file():
-            process.Log.write(f"Cannot hide Battle.net: {paths.BNET_HIDE} is missing (run make)")
-            return
-        self.runner.spawn(paths.BNET_HIDE, [], env={"PROTON_VERB": "runinprefix"})
+        self.runner.spawn(paths.BNET_WINDOW, [action], env={"PROTON_VERB": "runinprefix"})
 
     def auto_hide(self, game_running: bool) -> None:
         """Hide Battle.net's window a while after it came up: after Open

@@ -8,10 +8,10 @@ APPDIR = $(DESTDIR)$(PREFIX)/lib/waystone
 .PHONY: run install uninstall helper
 
 MINGW_CC ?= x86_64-w64-mingw32-gcc
-HELPER = waystone/data/bnet-hide.exe
+HELPER = waystone/data/bnet-window.exe
 
-# A tiny Windows program that hides Battle.net's window inside its prefix.
-$(HELPER): tools/bnet-hide/bnet-hide.c
+# A tiny Windows program that hides and shows Battle.net's window in its prefix.
+$(HELPER): tools/bnet-window/bnet-window.c
 	$(MINGW_CC) -O2 -s -Wall -o $@ $<
 
 helper: $(HELPER)
