@@ -4,3 +4,4 @@ __pycache__/
 build-dir/
 repo/
 *.flatpak
+waystone/data/bnet-hide.exe

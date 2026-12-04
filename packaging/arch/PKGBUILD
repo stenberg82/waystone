@@ -12,7 +12,7 @@ license=('GPL-3.0-or-later')
 depends=('python' 'python-gobject' 'python-cairo' 'glib2' 'gtk4' 'libadwaita' 'librsvg'
          'hicolor-icon-theme' 'vulkan-icd-loader')
 optdepends=('umu-launcher: use the system umu instead of the bundled download')
-makedepends=('make')
+makedepends=('make' 'mingw-w64-gcc')
 conflicts=('waystone')
 source=("$_name-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
 sha256sums=('6f2af75413f41ed5e42cf6e8242a0c6d1df7ad16450dc04912fd930488951a0f')

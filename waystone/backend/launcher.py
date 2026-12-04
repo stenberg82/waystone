@@ -510,10 +510,17 @@ class Launcher:
         Works on every desktop, unlike minimising, which some Wayland
         compositors ignore. Waystone keeps Battle.net's HideOnClose on, so it
         hides and keeps running (and updating) in the background. A running
-        game is unaffected."""
-        if self.battlenet_running():
-            self.runner.spawn(Path("taskkill"), ["/IM", "Battle.net.exe"],
-                              env={"PROTON_VERB": "runinprefix"})
+        game is unaffected.
+
+        Only the main window may get the close: `taskkill /IM` closes every
+        top-level window, hidden ones too, and Battle.net then quits. The
+        small bnet-hide helper picks the main window inside the prefix."""
+        if not self.battlenet_running():
+            return
+        if not paths.BNET_HIDE.is_file():
+            process.Log.write(f"Cannot hide Battle.net: {paths.BNET_HIDE} is missing (run make)")
+            return
+        self.runner.spawn(paths.BNET_HIDE, [], env={"PROTON_VERB": "runinprefix"})
 
     def auto_hide(self, game_running: bool) -> None:
         """Hide Battle.net's window a while after it came up: after Open

@@ -95,7 +95,7 @@ sudo pacman -S python-gobject python-cairo gtk4 libadwaita librsvg
 - **Arch (AUR):** `packaging/arch/PKGBUILD`
 - **Fedora (COPR):** `packaging/fedora/waystone.spec`
 - **Releasing:** see [packaging/RELEASING.md](packaging/RELEASING.md)
-- **Manual:** `make install PREFIX=~/.local` (just you) or `sudo make install` (system-wide). Uninstall the same way. Your Wine prefix and games in `~/.local/share/waystone` are never touched.
+- **Manual:** `make install PREFIX=~/.local` (just you) or `sudo make install` (system-wide). Building needs `x86_64-w64-mingw32-gcc` (Fedora: `mingw64-gcc`, Arch: `mingw-w64-gcc`) for a tiny helper that hides Battle.net's window. Uninstall the same way. Your Wine prefix and games in `~/.local/share/waystone` are never touched.
 
 
 ## Requirements

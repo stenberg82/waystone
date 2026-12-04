@@ -22,6 +22,9 @@ UMU_DIR = DATA / "umu"
 LOG_DIR = DATA / "logs"
 LOG_FILE = LOG_DIR / "waystone.log"
 
+# Built from tools/bnet-hide by `make`; runs inside the prefix.
+BNET_HIDE = Path(__file__).resolve().parent.parent / "data" / "bnet-hide.exe"
+
 DRIVE_C = PREFIX / "drive_c"
 PROGRAM_FILES = DRIVE_C / "Program Files (x86)"
 BNET_DIR = PROGRAM_FILES / "Battle.net"

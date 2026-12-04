@@ -5,12 +5,21 @@ SHARE = $(DESTDIR)$(PREFIX)/share
 # its Wine prefix and games when PREFIX is ~/.local, and uninstall removes it.
 APPDIR = $(DESTDIR)$(PREFIX)/lib/waystone
 
-.PHONY: run install uninstall
+.PHONY: run install uninstall helper
 
-run:
+MINGW_CC ?= x86_64-w64-mingw32-gcc
+HELPER = waystone/data/bnet-hide.exe
+
+# A tiny Windows program that hides Battle.net's window inside its prefix.
+$(HELPER): tools/bnet-hide/bnet-hide.c
+	$(MINGW_CC) -O2 -s -Wall -o $@ $<
+
+helper: $(HELPER)
+
+run: $(HELPER)
 	./bin/waystone
 
-install:
+install: $(HELPER)
 	rm -rf $(APPDIR)
 	install -d $(APPDIR)
 	cp -r waystone $(APPDIR)/
