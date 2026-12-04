@@ -527,7 +527,17 @@ class Launcher:
         if not paths.BNET_WINDOW.is_file():
             process.Log.write(f"Cannot {action} Battle.net: {paths.BNET_WINDOW} is missing (run make)")
             return
-        self.runner.spawn(paths.BNET_WINDOW, [action], env={"PROTON_VERB": "runinprefix"})
+        # umu's container cannot see /usr (where a package installs the
+        # helper), so it runs from a copy in Waystone's data folder.
+        helper = paths.DATA / paths.BNET_WINDOW.name
+        try:
+            if not helper.is_file() or helper.read_bytes() != paths.BNET_WINDOW.read_bytes():
+                paths.ensure_dirs()
+                shutil.copyfile(paths.BNET_WINDOW, helper)
+        except OSError as exc:
+            process.Log.write(f"Cannot {action} Battle.net: copying the helper failed: {exc}")
+            return
+        self.runner.spawn(helper, [action], env={"PROTON_VERB": "runinprefix"})
 
     def auto_hide(self, game_running: bool) -> None:
         """Hide Battle.net's window a while after it came up: after Open
