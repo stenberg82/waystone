@@ -1,5 +1,5 @@
 Name:           waystone
-Version:        0.1.6
+Version:        0.1.7
 Release:        1%{?dist}
 Summary:        Simple, good-looking launcher for World of Warcraft on Linux
 License:        GPL-3.0-or-later
@@ -32,6 +32,12 @@ make install DESTDIR=%{buildroot} PREFIX=%{_prefix}
 %{_datadir}/icons/hicolor/scalable/apps/app.waystone.Waystone.svg
 
 %changelog
+* Fri Dec 04 2026 Thomas <id+22034981+stenberg82@users.noreply.github.com> - 0.1.7-1
+- Hide Battle.net again a set time after it is shown (5 minutes by default)
+- Hide only Battle.net's main window, so it keeps running instead of quitting
+- Open Battle.net brings the window back from the tray
+- Build a small mingw helper (bnet-window.exe) for hiding and showing
+
 * Tue Nov 24 2026 Thomas <id+22034981+stenberg82@users.noreply.github.com> - 0.1.6-1
 - Hide Battle.net while it updates a game before launch; keep its
   HideOnClose on so it stays in the background instead of quitting
