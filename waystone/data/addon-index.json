@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T03:53:25+00:00",
+ "generated": "2026-12-04T05:16:53+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
@@ -33,7 +33,7 @@
    "repo": "Questie/Questie",
    "name": "Questie",
    "description": "Questie: The WoW Classic quest helper",
-   "stars": 1180,
+   "stars": 1181,
    "updated": "2026-12-02T23:47:41Z",
    "version": "bundle/v12.18.0+v1.1.10",
    "games": [
@@ -64,7 +64,7 @@
    "repo": "DeadlyBossMods/DeadlyBossMods",
    "name": "DeadlyBossMods",
    "description": "The ultimate encounter helper to give you fight info that's easy to process at a glance. DBM aims to focus on what's happening to you, and what YOU need to do about it.",
-   "stars": 285,
+   "stars": 284,
    "updated": "2026-11-27T02:51:11Z",
    "version": "12.1.26",
    "games": [
@@ -831,8 +831,8 @@
    "name": "raiderio-addon",
    "description": "RaiderIO AddOn",
    "stars": 44,
-   "updated": "2026-12-02T07:31:44Z",
-   "version": "v202612020600",
+   "updated": "2026-12-03T07:12:04Z",
+   "version": "v202612030600",
    "games": [
     "retail"
    ],
@@ -901,6 +901,23 @@
    "stars": 35,
    "updated": "2026-12-01T03:06:06Z",
    "version": "Pawn-2.14.11",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
+   "repo": "Geraldlol/witchcraft",
+   "name": "witchcraft",
+   "description": "Claude Code, Codex, Copilot, and Antigravity terminals inside WoW Forever, with a local WoW MCP server for live character context, quests, and Lua errors.",
+   "stars": 35,
+   "updated": "2026-11-26T16:38:57Z",
+   "version": "v0.5.2",
    "games": [
     "forever"
    ],
@@ -994,23 +1011,6 @@
      30405
     ]
    }
-  },
-  {
-   "repo": "Geraldlol/witchcraft",
-   "name": "witchcraft",
-   "description": "Claude Code, Codex, Copilot, and Antigravity terminals inside WoW Forever, with a local WoW MCP server for live character context, quests, and Lua errors.",
-   "stars": 33,
-   "updated": "2026-11-26T16:38:57Z",
-   "version": "v0.5.2",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
   },
   {
    "repo": "spartanui-wow/SpartanUI",
@@ -1479,8 +1479,8 @@
    "name": "MAMA-multiboxing",
    "description": "not so Minimal anymore yet Awesome Multiboxing Assistant - WoW addon",
    "stars": 20,
-   "updated": "2026-12-02T03:44:00Z",
-   "version": "v2.21.5",
+   "updated": "2026-12-04T01:33:16Z",
+   "version": "v2.21.7",
    "games": [
     "forever",
     "retail"
@@ -1785,15 +1785,15 @@
    "name": "Instance-Achievement-Tracker",
    "description": "Track the completion and failure of achievements in raids and dungeons",
    "stars": 16,
-   "updated": "2026-10-18T20:08:50Z",
-   "version": "V6.13.0-Release",
+   "updated": "2026-12-03T21:53:35Z",
+   "version": "V6.14.0-Release",
    "games": [
     "classic",
     "retail"
    ],
    "flavors": {
     "mainline": [
-     120105
+     120107
     ],
     "mists": [
      50504
@@ -2251,8 +2251,8 @@
    "name": "BlizzHUDTweaks",
    "description": "World of Warcraft addon for WoW: Forever and Retail: fade the default Blizzard HUD by situation (combat, mouseover, target, resting) and tweak it, without replacing it.",
    "stars": 11,
-   "updated": "2026-11-29T14:20:34Z",
-   "version": "v3.10.1",
+   "updated": "2026-12-03T20:52:07Z",
+   "version": "v3.11.0",
    "games": [
     "forever",
     "retail"
@@ -2906,8 +2906,8 @@
    "name": "AccWideUILayoutSelection",
    "description": "WoW Addon - Synchronises various Character-Specific Interface Settings Account Wide.",
    "stars": 7,
-   "updated": "2026-12-02T06:00:58Z",
-   "version": "v2.5.3",
+   "updated": "2026-12-03T23:27:12Z",
+   "version": "v2.5.4",
    "games": [
     "classic",
     "forever",
@@ -3401,8 +3401,8 @@
    "name": "PersonalPlayerNotes",
    "description": "Set a personal comment on players and adding it to player information tooltip.",
    "stars": 6,
-   "updated": "2026-11-18T22:59:00Z",
-   "version": "1.1.8",
+   "updated": "2026-12-03T09:33:05Z",
+   "version": "1.1.9",
    "games": [
     "classic",
     "forever",
@@ -3419,7 +3419,7 @@
      16001
     ],
     "mainline": [
-     120105
+     120107
     ],
     "mists": [
      50504
@@ -3670,8 +3670,8 @@
    "name": "MelloUI",
    "description": "All-in-one UI for World of Warcraft: Forever: one clean look, a seamless world map, voiced quest givers, and frames, nameplates and bars with live designers. Quests come from Questie (install it too). Works with RestedXP, Zygor, RareScanner, HandyNotes, Clique and more. Voice pack: https://github.com/MelloCro/MelloUI/releases/tag/v0.18.3",
    "stars": 5,
-   "updated": "2026-12-02T23:45:09Z",
-   "version": "v2.1.113",
+   "updated": "2026-12-03T07:38:46Z",
+   "version": "v2.1.115",
    "games": [
     "forever"
    ],
@@ -4347,8 +4347,8 @@
    "name": "skillup-forever",
    "description": "Classic profession-levelling numbers (required skill, thresholds, skill-up chance) in WoW: Forever's Professions window",
    "stars": 4,
-   "updated": "2026-12-02T09:01:36Z",
-   "version": "v1.16.1",
+   "updated": "2026-12-03T12:12:32Z",
+   "version": "v1.18.0",
    "games": [
     "forever"
    ],
@@ -4363,14 +4363,14 @@
    "name": "WeeklyRewards",
    "description": "WoW addon for keeping track of the weekly rewards progress accross all your characters.",
    "stars": 4,
-   "updated": "2026-12-02T12:56:30Z",
-   "version": "v1.100",
+   "updated": "2026-12-03T14:10:37Z",
+   "version": "v1.101",
    "games": [
     "retail"
    ],
    "flavors": {
     "mainline": [
-     120105
+     120107
     ]
    }
   },
@@ -4746,8 +4746,8 @@
    "name": "Lyorune",
    "description": "Healing frames for WoW Forever: click-casting at the rank you choose, live incoming heals and heals over time on the bar, missing buffs, dispels, healer mana, and a living test mode where your clicks cast your real spells. Every feature optional, in English and French.",
    "stars": 3,
-   "updated": "2026-12-02T23:33:05Z",
-   "version": "v1.64.0",
+   "updated": "2026-12-04T01:50:16Z",
+   "version": "v1.65.3",
    "games": [
     "forever"
    ],
@@ -5598,8 +5598,8 @@
    "name": "PetXPBarPlus",
    "description": "A World of Warcraft: Classic addon that displays a mini XP bar and current level of a Hunter's active pet in the PetFrame.",
    "stars": 2,
-   "updated": "2026-10-07T05:24:29Z",
-   "version": "v1.3.1",
+   "updated": "2026-12-03T22:44:32Z",
+   "version": "v1.4.0",
    "games": [
     "classic",
     "forever"
@@ -5862,45 +5862,6 @@
    }
   },
   {
-   "repo": "SFX-WoW/AceGUI-3.0_SFX-Widgets",
-   "name": "AceGUI-3.0_SFX-Widgets",
-   "description": "Custom widgets for AceGUI-3.0 and AceConfigDialog-3.0.",
-   "stars": 1,
-   "updated": "2026-10-14T23:32:11Z",
-   "version": "12.1.5",
-   "games": [
-    "classic",
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "bcc": [
-     20506
-    ],
-    "cata": [
-     40402
-    ],
-    "classic": [
-     11509
-    ],
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120105
-    ],
-    "mists": [
-     50504
-    ],
-    "titan": [
-     38002
-    ],
-    "wrath": [
-     30405
-    ]
-   }
-  },
-  {
    "repo": "AvyAddons/AdiBags_Dragonflight_Crafting",
    "name": "AdiBags_Dragonflight_Crafting",
    "description": "Filters for Dragonflight Crafting categories in AdiBags.",
@@ -5965,8 +5926,8 @@
    "name": "bgnext",
    "description": "BGNext：基于 BGLite 2.4.0 的非官方社区维护与原创增强项目",
    "stars": 1,
-   "updated": "2026-12-02T15:18:49Z",
-   "version": "v0.8.28",
+   "updated": "2026-12-03T15:02:51Z",
+   "version": "v0.8.29",
    "games": [
     "forever"
    ],
@@ -6241,8 +6202,8 @@
    "name": "Duskfall",
    "description": "Duskfall sets gamma, brightness, contrast and bloom for every place you go: a cave, a city, a dungeon, indoors or out, day or night. Changes glide in, or adapt like real eyes do.",
    "stars": 1,
-   "updated": "2026-12-01T18:57:00Z",
-   "version": "v1.3.4",
+   "updated": "2026-12-03T18:29:30Z",
+   "version": "v1.4.0",
    "games": [
     "forever"
    ],
@@ -6257,15 +6218,15 @@
    "name": "feedtillers",
    "description": "LDB plugin showing which food each Tiller eats, quantity per day fed, and where to find each Tiller",
    "stars": 1,
-   "updated": "2026-10-28T07:10:56Z",
-   "version": "2.1.7",
+   "updated": "2026-12-04T02:05:35Z",
+   "version": "2.1.8",
    "games": [
     "classic",
     "retail"
    ],
    "flavors": {
     "mainline": [
-     120105
+     120107
     ],
     "mists": [
      50504
@@ -6277,8 +6238,8 @@
    "name": "forever-shortroyalty",
    "description": "Short Royalty: a World of Warcraft: Forever addon for our guild. Browse guildmates' gear, talents, professions and recipes in game, find crafters, level your professions with Forever's own skill-up data, and plan reagents with a shopping list. Shares data only over the guild addon channel.",
    "stars": 1,
-   "updated": "2026-11-25T10:44:56Z",
-   "version": "v0.16.8",
+   "updated": "2026-12-03T18:29:46Z",
+   "version": "v0.18.0",
    "games": [
     "forever"
    ],
@@ -6312,23 +6273,6 @@
    "stars": 1,
    "updated": "2026-12-02T15:52:58Z",
    "version": "v0.9.20",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
-  },
-  {
-   "repo": "Estasleyendoesto/GhostUI",
-   "name": "GhostUI",
-   "description": "Smart opacity for the stock Blizzard UI. Reduces clutter with smooth fades and event-based visibility, keeping your screen clean but functional.",
-   "stars": 1,
-   "updated": "2026-11-15T17:33:57Z",
-   "version": "GhostUI-1.2.0",
    "games": [
     "forever"
    ],
@@ -6421,42 +6365,6 @@
     ],
     "titan": [
      38000
-    ]
-   }
-  },
-  {
-   "repo": "Snakybo/LogSink-Table",
-   "name": "LogSink-Table",
-   "description": "A custom sink for LibLog-1.0, adds a table view that allows you to see and filter live logs",
-   "stars": 1,
-   "updated": "2026-09-28T11:53:43Z",
-   "version": "1.0.6",
-   "games": [
-    "classic",
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "bcc": [
-     20506
-    ],
-    "cata": [
-     40402
-    ],
-    "classic": [
-     11509
-    ],
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120100
-    ],
-    "mists": [
-     50504
-    ],
-    "wrath": [
-     30405
     ]
    }
   },
@@ -6599,8 +6507,8 @@
    "name": "MidnightHelper",
    "description": "A free World of Warcraft addon that explains why, not just what: weekly planning, Great Vault advice, Delves coaching, a beginner professions course and a class keybind coach. Seven languages built in, no dependencies.",
    "stars": 1,
-   "updated": "2026-12-02T21:09:42Z",
-   "version": "v5.16.0",
+   "updated": "2026-12-03T16:35:26Z",
+   "version": "v5.17.0",
    "games": [
     "forever",
     "retail"
@@ -6668,8 +6576,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 1,
-   "updated": "2026-12-02T13:36:08Z",
-   "version": "v2.4.90",
+   "updated": "2026-12-03T19:09:34Z",
+   "version": "v2.4.92",
    "games": [
     "classic",
     "forever",
@@ -6692,7 +6600,8 @@
      110100,
      120007,
      120100,
-     120105
+     120105,
+     120107
     ],
     "wrath": [
      30403
@@ -6825,22 +6734,6 @@
    "source": "toc"
   },
   {
-   "repo": "valkyrnstudios/TankBuddy",
-   "name": "TankBuddy",
-   "description": "",
-   "stars": 1,
-   "updated": "2026-05-10T01:59:40Z",
-   "version": "v3.1.3",
-   "games": [
-    "classic"
-   ],
-   "flavors": {
-    "bcc": [
-     20505
-    ]
-   }
-  },
-  {
    "repo": "KesaObscura/VertiCrop",
    "name": "VertiCrop",
    "description": "9:16 crop frame with YouTube Shorts, TikTok and Instagram Reels safe zones in World of Warcraft (Retail, Classic, WoW Forever). A WoW addon for creators and streamers: lay out your UI for vertical video, record a clean frame, get the OBS crop values and safe zone templates for your editor. 9 languages.",
@@ -6896,6 +6789,23 @@
    "stars": 1,
    "updated": "2026-10-20T11:37:39Z",
    "version": "v1.0.0",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
+   "repo": "SiquiL/wow-tally",
+   "name": "wow-tally",
+   "description": "Tally Add-On for World of Warcraft",
+   "stars": 1,
+   "updated": "2026-10-19T17:37:17Z",
+   "version": "v1.3.0",
    "games": [
     "forever"
    ],
@@ -7169,8 +7079,8 @@
    "name": "elvui_progressive_databars_colours",
    "description": "Customizable colours for ElvUI's databars (Azerite, Honor, Reputation, Experience)",
    "stars": 0,
-   "updated": "2026-11-04T01:21:37Z",
-   "version": "2.61",
+   "updated": "2026-12-04T00:38:50Z",
+   "version": "2.62",
    "games": [
     "classic",
     "forever",
@@ -7187,7 +7097,7 @@
      16001
     ],
     "mainline": [
-     120105
+     120107
     ],
     "mists": [
      50504
@@ -7202,8 +7112,8 @@
    "name": "flow-wow",
    "description": "Flow (unfettered): levelling companion addon for World of Warcraft: Forever. Rotation helper, route planner and arrow, gear scores, bag sorting, profession plans.",
    "stars": 0,
-   "updated": "2026-11-28T22:08:56Z",
-   "version": "v0.35.455",
+   "updated": "2026-12-04T01:08:18Z",
+   "version": "v0.35.670",
    "games": [
     "forever"
    ],
@@ -7391,8 +7301,8 @@
    "name": "MrBigglesworthDeath",
    "description": "Prints to chat who killed Kel'Thuzad's cat in Naxxramas",
    "stars": 0,
-   "updated": "2026-10-22T19:30:43Z",
-   "version": "2.1.81",
+   "updated": "2026-12-04T01:40:21Z",
+   "version": "2.1.82",
    "games": [
     "classic",
     "retail"
@@ -7405,7 +7315,7 @@
      11509
     ],
     "mainline": [
-     120105
+     120107
     ],
     "mists": [
      50504
