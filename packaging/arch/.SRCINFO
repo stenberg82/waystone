@@ -1,6 +1,6 @@
 pkgbase = waystone-launcher
 	pkgdesc = Simple, good-looking launcher for World of Warcraft on Linux
-	pkgver = 0.1.8
+	pkgver = 0.1.9
 	pkgrel = 1
 	url = https://github.com/stenberg82/waystone
 	arch = any
@@ -18,7 +18,7 @@ pkgbase = waystone-launcher
 	depends = vulkan-icd-loader
 	optdepends = umu-launcher: use the system umu instead of the bundled download
 	conflicts = waystone
-	source = waystone-0.1.8.tar.gz::https://github.com/stenberg82/waystone/archive/v0.1.8.tar.gz
-	sha256sums = dd7e315749db588a871f659a1e2384bc4bfd60c3486135806cfd24ffaa9ffd2b
+	source = waystone-0.1.9.tar.gz::https://github.com/stenberg82/waystone/archive/v0.1.9.tar.gz
+	sha256sums = a8cf929042b54b04e16f66e2a0d6bd96400d7ae9de67d13ee8ff10a01177577b
 
 pkgname = waystone-launcher
