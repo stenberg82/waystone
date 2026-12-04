@@ -1,5 +1,5 @@
 Name:           waystone
-Version:        0.1.8
+Version:        0.1.9
 Release:        1%{?dist}
 Summary:        Simple, good-looking launcher for World of Warcraft on Linux
 License:        GPL-3.0-or-later
@@ -32,6 +32,9 @@ make install DESTDIR=%{buildroot} PREFIX=%{_prefix}
 %{_datadir}/icons/hicolor/scalable/apps/app.waystone.Waystone.svg
 
 %changelog
+* Fri Dec 04 2026 Thomas <id+22034981+stenberg82@users.noreply.github.com> - 0.1.9-1
+- Force quit also stops a running game, even one an earlier Waystone started
+
 * Fri Dec 04 2026 Thomas <id+22034981+stenberg82@users.noreply.github.com> - 0.1.8-1
 - Run the Battle.net window helper from the data folder: umu's container
   cannot see /usr, so 0.1.7 from a package never hid Battle.net
