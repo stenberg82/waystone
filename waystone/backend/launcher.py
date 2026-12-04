@@ -688,9 +688,20 @@ class Launcher:
         return {"PROTON_VERB": "runinprefix"} if process.prefix_active(paths.PREFIX) else {}
 
     def stop(self) -> None:
+        """Force quit: cancel what Waystone is doing and stop its processes,
+        and any running game, also one an earlier Waystone started (that one
+        is not among the runner's processes)."""
         self._cancel.set()
         self.launch_status = None
         self.runner.stop_all()
+        running = [g for g in games.GAMES if process.process_running(g.folder)]
+        if running:
+            def kill() -> None:
+                for game in running:
+                    process.Log.write(f"Force quit: stopping {game.short}")
+                    if not process.kill_processes(game.folder):
+                        self.launch_error = f"{game.short} would not quit. See the log for details."
+            threading.Thread(target=kill, daemon=True).start()
 
     def reset_prefix(self) -> None:
         self.stop()
