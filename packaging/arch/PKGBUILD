@@ -15,7 +15,7 @@ optdepends=('umu-launcher: use the system umu instead of the bundled download')
 makedepends=('make' 'mingw-w64-gcc')
 conflicts=('waystone')
 source=("$_name-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
-sha256sums=('c27cfde8ec2acf06e8fb954a6910375e917cbc53a01caf4e41b87dae8dadb5ba')
+sha256sums=('dd7e315749db588a871f659a1e2384bc4bfd60c3486135806cfd24ffaa9ffd2b')
 
 package() {
   cd "$_name-$pkgver"
