@@ -88,6 +88,20 @@ class PreferencesDialog(Adw.PreferencesDialog):
                            lambda r, _p: settings.__setitem__("close_battlenet", r.get_active()))
         compat.add(close_bnet)
 
+        hide_choices = [(0, "Never"), (2, "After 2 minutes"), (5, "After 5 minutes"),
+                        (10, "After 10 minutes"), (30, "After 30 minutes")]
+        current = settings["hide_battlenet_after"]
+        if current not in [m for m, _ in hide_choices]:
+            hide_choices.append((current, f"After {current} minutes"))
+        hide = Adw.ComboRow(title="Hide Battle.net",
+                            subtitle="Hides its window a while after it opens or a game closes. "
+                                     "It keeps running, and Open Battle.net brings it back.",
+                            model=Gtk.StringList.new([label for _, label in hide_choices]))
+        hide.set_selected([m for m, _ in hide_choices].index(current))
+        hide.connect("notify::selected", lambda r, _p: settings.__setitem__(
+            "hide_battlenet_after", hide_choices[r.get_selected()][0]))
+        compat.add(hide)
+
         lib = Adw.PreferencesGroup(
             title="Game library",
             description="Where Battle.net installs new games. Pick a folder on any disk "

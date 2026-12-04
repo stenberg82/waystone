@@ -17,7 +17,7 @@ The theme changes with the selected game: background, ambient particles, accent 
 | **Install** | Opens Battle.net on the selected game so it can download it. |
 | **Play** | Applies per-game fixes, then runs `Battle.net.exe --exec="launch <code>"`. If Battle.net updates the game first, Waystone shows the progress and starts the game when the update is done. |
 
-Battle.net stays out of sight: Waystone hides its window while it updates a game and once the game starts. It keeps running in the background, so the next start is quick, and you can open it from the menu at any time. For this Waystone keeps Battle.net's *HideOnClose* setting on. You can turn this off in Preferences (**Keep Battle.net out of sight**).
+Battle.net stays out of sight: Waystone hides its window while it updates a game and once the game starts. It keeps running in the background, so the next start is quick, and you can open it from the menu at any time. For this Waystone keeps Battle.net's *HideOnClose* setting on. You can turn this off in Preferences (**Keep Battle.net out of sight**). When you open Battle.net yourself, or a game closes and Battle.net comes back up, Waystone hides it again after 5 minutes once it is signed in. Change the time or turn it off in Preferences (**Hide Battle.net**).
 
 Everything lives in `~/.local/share/waystone/` (Flatpak: `~/.var/app/app.waystone.Waystone/data/waystone/`).
 

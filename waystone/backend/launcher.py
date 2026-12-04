@@ -69,6 +69,8 @@ class Launcher:
         self._cancel = threading.Event()
         self.install_requested: set[str] = set()
         self._calibration: dict[str, tuple[float, int]] = {}
+        self._shown_at: float | None = None  # when Battle.net's window last came up
+        self._game_was_running = False
 
     # ---------- detection ----------
 
@@ -240,6 +242,7 @@ class Launcher:
         """Show Battle.net. A cold start is watched from a thread, like Play
         does, so a Battle.net that hangs while signing in is restarted."""
         args = [*fixes.BATTLENET_ARGS, *(extra or [])]
+        self._shown_at = time.monotonic()
         if self.battlenet_running():
             self.runner.spawn(paths.BNET_EXE, args, env=self._verb_env())
             return
@@ -511,6 +514,34 @@ class Launcher:
         if self.battlenet_running():
             self.runner.spawn(Path("taskkill"), ["/IM", "Battle.net.exe"],
                               env={"PROTON_VERB": "runinprefix"})
+
+    def auto_hide(self, game_running: bool) -> None:
+        """Hide Battle.net's window a while after it came up: after Open
+        Battle.net (or anything else that shows it) and after a game closes,
+        when Battle.net tends to pop up again. Called from the UI's refresh.
+
+        Waystone cannot tell whether the window is in use, so the clock simply
+        starts again each time it is shown. It never hides a Battle.net that
+        is not signed in, so signing in is never cut short, and leaves Play to
+        handle the window while it works."""
+        if self._game_was_running and not game_running:
+            self._shown_at = time.monotonic()
+        self._game_was_running = game_running
+        minutes = self.settings["hide_battlenet_after"]
+        if not minutes or self._shown_at is None or self.launching:
+            return
+        if time.monotonic() - self._shown_at < minutes * 60:
+            return
+        if self._opener and self._opener.is_alive():
+            return
+        if not self.battlenet_running():
+            self._shown_at = None
+            return
+        if not self.battlenet_signed_in():
+            return
+        self._shown_at = None
+        process.Log.write(f"Hiding Battle.net after {minutes} minutes")
+        self.close_battlenet()
 
     @staticmethod
     def _session_log(since: float = 0.0) -> Path | None:

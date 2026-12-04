@@ -29,6 +29,9 @@ DEFAULTS: dict[str, Any] = {
     # server-side sync (no esync), which is slower.
     "fsync": True,
     "close_battlenet": True,
+    # Minutes after Battle.net's window was shown (or a game closed) before
+    # Waystone hides it again; 0 turns it off. Open Battle.net shows it again.
+    "hide_battlenet_after": 5,
     "settings_version": SETTINGS_VERSION,
     # Linux folder mapped as drive W: for game installs (None = inside the prefix).
     "library": None,

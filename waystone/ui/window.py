@@ -10,7 +10,7 @@ import traceback
 from gi.repository import Adw, Gio, GLib, Gtk
 
 from .. import games
-from ..backend import library, paths
+from ..backend import library, paths, process
 from ..backend.config import Settings
 from ..backend.launcher import Launcher, State
 from .landscape import Landscape
@@ -349,6 +349,10 @@ class MainWindow(Adw.ApplicationWindow):
 
     def _tick(self) -> bool:
         self.refresh()
+        try:
+            self.launcher.auto_hide(getattr(self, "state", None) == State.RUNNING)
+        except Exception as exc:  # never let the timer stop the refresh loop
+            process.Log.write(f"auto-hide failed: {exc}")
         return GLib.SOURCE_CONTINUE
 
     def refresh(self) -> None:
