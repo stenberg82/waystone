@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-04T05:16:53+00:00",
+ "generated": "2026-12-05T13:24:09+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
    "name": "WeakAuras2",
    "description": "World of Warcraft addon that provides a powerful framework to display customizable graphics on your screen.",
-   "stars": 1450,
+   "stars": 1451,
    "updated": "2026-10-10T17:21:31Z",
    "version": "5.22.1",
    "games": [
@@ -278,8 +278,8 @@
    "name": "TellMeWhen",
    "description": "TellMeWhen is a combat tracking AddOn for World of Warcraft Retail and Classic",
    "stars": 108,
-   "updated": "2026-10-12T16:28:50Z",
-   "version": "12.1.5",
+   "updated": "2026-12-05T07:40:55Z",
+   "version": "12.1.6",
    "games": [
     "classic",
     "forever",
@@ -296,8 +296,8 @@
      16001
     ],
     "mainline": [
-     120100,
-     120105
+     120107,
+     120200
     ],
     "mists": [
      50504
@@ -488,8 +488,8 @@
    "name": "RatingBuster",
    "description": "An item comparison tool for WoW Classic.",
    "stars": 61,
-   "updated": "2026-11-28T17:52:26Z",
-   "version": "2.10.2",
+   "updated": "2026-12-04T22:56:19Z",
+   "version": "2.10.3",
    "games": [
     "classic",
     "forever"
@@ -714,8 +714,8 @@
    "name": "BugSack",
    "description": "A simple display for collected errors in World of Warcraft.",
    "stars": 48,
-   "updated": "2026-10-26T19:16:41Z",
-   "version": "v12.1.9",
+   "updated": "2026-12-04T12:29:23Z",
+   "version": "v12.1.10",
    "games": [
     "classic",
     "forever",
@@ -737,9 +737,9 @@
      16001
     ],
     "mainline": [
-     120100,
      120105,
-     120107
+     120107,
+     120200
     ],
     "mists": [
      50503,
@@ -754,10 +754,40 @@
    }
   },
   {
+   "repo": "Snakybo/Clicked",
+   "name": "Clicked",
+   "description": "A keybind management addon for World of Warcraft.",
+   "stars": 46,
+   "updated": "2026-11-26T09:16:40Z",
+   "version": "v1.19.2",
+   "games": [
+    "classic",
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "bcc": [
+     20506
+    ],
+    "classic": [
+     11509
+    ],
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120105
+    ],
+    "mists": [
+     50504
+    ]
+   }
+  },
+  {
    "repo": "Bodify/BetterBlizzPlates",
    "name": "BetterBlizzPlates",
    "description": "Standard Blizzard nameplates with more features and easy settings",
-   "stars": 46,
+   "stars": 45,
    "updated": "2026-12-03T02:57:21Z",
    "version": "v2.2.6e",
    "games": [
@@ -797,42 +827,12 @@
    }
   },
   {
-   "repo": "Snakybo/Clicked",
-   "name": "Clicked",
-   "description": "A keybind management addon for World of Warcraft.",
-   "stars": 46,
-   "updated": "2026-11-26T09:16:40Z",
-   "version": "v1.19.2",
-   "games": [
-    "classic",
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "bcc": [
-     20506
-    ],
-    "classic": [
-     11509
-    ],
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120105
-    ],
-    "mists": [
-     50504
-    ]
-   }
-  },
-  {
    "repo": "RaiderIO/raiderio-addon",
    "name": "raiderio-addon",
    "description": "RaiderIO AddOn",
    "stars": 44,
-   "updated": "2026-12-03T07:12:04Z",
-   "version": "v202612030600",
+   "updated": "2026-12-04T07:16:06Z",
+   "version": "v202612040600",
    "games": [
     "retail"
    ],
@@ -848,8 +848,8 @@
    "name": "idTip",
    "description": "WoW Addon: Adds IDs to the ingame tooltips",
    "stars": 43,
-   "updated": "2026-11-11T22:22:17Z",
-   "version": "12.1.10",
+   "updated": "2026-12-04T08:06:10Z",
+   "version": "12.1.11",
    "games": [
     "classic",
     "forever",
@@ -867,8 +867,8 @@
     ],
     "mainline": [
      120001,
-     120105,
-     120107
+     120107,
+     120200
     ],
     "mists": [
      50504
@@ -899,8 +899,8 @@
    "name": "Pawn",
    "description": "Pawn: find upgrades, do more damage, win. (Download releases and ask questions at CurseForge.)",
    "stars": 35,
-   "updated": "2026-12-01T03:06:06Z",
-   "version": "Pawn-2.14.11",
+   "updated": "2026-12-04T20:14:44Z",
+   "version": "Pawn-2.14.12",
    "games": [
     "forever"
    ],
@@ -1258,8 +1258,8 @@
    "name": "ShestakUI",
    "description": "Repositories for ShestakUI",
    "stars": 25,
-   "updated": "2026-12-01T13:27:16Z",
-   "version": "11.2.7",
+   "updated": "2026-12-04T15:05:35Z",
+   "version": "11.2.8",
    "games": [
     "retail"
    ],
@@ -1479,8 +1479,8 @@
    "name": "MAMA-multiboxing",
    "description": "not so Minimal anymore yet Awesome Multiboxing Assistant - WoW addon",
    "stars": 20,
-   "updated": "2026-12-04T01:33:16Z",
-   "version": "v2.21.7",
+   "updated": "2026-12-04T17:35:14Z",
+   "version": "v2.22.0",
    "games": [
     "forever",
     "retail"
@@ -1966,8 +1966,8 @@
    "name": "ImprovedForever",
    "description": "WoW Forever addon: quality-of-life tweaks for playing with a gamepad (wheels, touchpad, vibration, button overrides)",
    "stars": 14,
-   "updated": "2026-11-28T14:25:29Z",
-   "version": "Auction-v0.10.3",
+   "updated": "2026-12-04T10:01:12Z",
+   "version": "Core-v0.21.1",
    "games": [
     "forever"
    ],
@@ -1979,6 +1979,53 @@
     ]
    },
    "source": "toc"
+  },
+  {
+   "repo": "1onar/KeyUI",
+   "name": "KeyUI",
+   "description": "World of Warcraft addon that visualizes and manages keyboard, mouse and controller key configurations.",
+   "stars": 14,
+   "updated": "2026-11-15T18:35:46Z",
+   "version": "v4.4.0",
+   "games": [
+    "classic",
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "bcc": [
+     20506
+    ],
+    "classic": [
+     11509
+    ],
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120100,
+     120105
+    ],
+    "mists": [
+     50504
+    ]
+   }
+  },
+  {
+   "repo": "cjber/shortest-path-forever",
+   "name": "shortest-path-forever",
+   "description": "The fastest way anywhere in WoW: Forever: walks, flight paths, boats, zeppelins, lifts, the tram and portals, guided turn by turn",
+   "stars": 14,
+   "updated": "2026-12-04T20:47:16Z",
+   "version": "v1.52.3",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   }
   },
   {
    "repo": "Bodify/BetterBlizzFrames",
@@ -2113,37 +2160,6 @@
    "source": "toc"
   },
   {
-   "repo": "1onar/KeyUI",
-   "name": "KeyUI",
-   "description": "World of Warcraft addon that visualizes and manages keyboard, mouse and controller key configurations.",
-   "stars": 13,
-   "updated": "2026-11-15T18:35:46Z",
-   "version": "v4.4.0",
-   "games": [
-    "classic",
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "bcc": [
-     20506
-    ],
-    "classic": [
-     11509
-    ],
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120100,
-     120105
-    ],
-    "mists": [
-     50504
-    ]
-   }
-  },
-  {
    "repo": "p3lim-wow/QuickQuest",
    "name": "QuickQuest",
    "description": "Quest automation wizardry",
@@ -2161,22 +2177,6 @@
     "mainline": [
      120105,
      120107
-    ]
-   }
-  },
-  {
-   "repo": "cjber/shortest-path-forever",
-   "name": "shortest-path-forever",
-   "description": "The fastest way anywhere in WoW: Forever: walks, flight paths, boats, zeppelins, lifts, the tram and portals, guided turn by turn",
-   "stars": 13,
-   "updated": "2026-12-02T09:18:50Z",
-   "version": "v1.51.5",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
     ]
    }
   },
@@ -2435,6 +2435,42 @@
    "source": "toc"
   },
   {
+   "repo": "paradosi/postal-community-edition",
+   "name": "postal-community-edition",
+   "description": "Enhanced mailbox tools for World of Warcraft.",
+   "stars": 10,
+   "updated": "2026-11-09T21:05:40Z",
+   "version": "v4.4.6",
+   "games": [
+    "classic",
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "bcc": [
+     20506
+    ],
+    "cata": [
+     40402
+    ],
+    "classic": [
+     11509
+    ],
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120105
+    ],
+    "mists": [
+     50502
+    ],
+    "wrath": [
+     30403
+    ]
+   }
+  },
+  {
    "repo": "ZelionGG/XIV_Databar-Continued",
    "name": "XIV_Databar-Continued",
    "description": "Continuation of XIV_Databar addon",
@@ -2590,42 +2626,6 @@
    "flavors": {
     "mainline": [
      120100
-    ]
-   }
-  },
-  {
-   "repo": "paradosi/postal-community-edition",
-   "name": "postal-community-edition",
-   "description": "Enhanced mailbox tools for World of Warcraft.",
-   "stars": 9,
-   "updated": "2026-11-09T21:05:40Z",
-   "version": "v4.4.6",
-   "games": [
-    "classic",
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "bcc": [
-     20506
-    ],
-    "cata": [
-     40402
-    ],
-    "classic": [
-     11509
-    ],
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120105
-    ],
-    "mists": [
-     50502
-    ],
-    "wrath": [
-     30403
     ]
    }
   },
@@ -2906,8 +2906,8 @@
    "name": "AccWideUILayoutSelection",
    "description": "WoW Addon - Synchronises various Character-Specific Interface Settings Account Wide.",
    "stars": 7,
-   "updated": "2026-12-03T23:27:12Z",
-   "version": "v2.5.4",
+   "updated": "2026-12-04T21:52:30Z",
+   "version": "v2.5.5",
    "games": [
     "classic",
     "forever",
@@ -2986,8 +2986,8 @@
    "name": "BuffReminders",
    "description": "Track missing buffs at a glance",
    "stars": 7,
-   "updated": "2026-12-02T12:39:25Z",
-   "version": "v7.2.0",
+   "updated": "2026-12-04T10:53:42Z",
+   "version": "v7.2.1",
    "games": [
     "forever",
     "retail"
@@ -3207,8 +3207,8 @@
    "name": "Baud-Bag",
    "description": "WoW bag addon",
    "stars": 6,
-   "updated": "2026-11-13T20:41:26Z",
-   "version": "v12.1.5.1",
+   "updated": "2026-12-04T19:12:19Z",
+   "version": "v12.1.7.1",
    "games": [
     "classic",
     "forever",
@@ -3225,7 +3225,7 @@
      16001
     ],
     "mainline": [
-     120105
+     120107
     ],
     "mists": [
      50504
@@ -3636,8 +3636,8 @@
    "name": "Krowi_ExtendedVendorUI",
    "description": "Merchant Frame Extended is a small addon that lets you extend the default 5 rows, 2 columns merchant frame up to 10 rows and 6 columns. The direction in which the items fill the window is also adjustable.",
    "stars": 5,
-   "updated": "2026-11-27T21:59:07Z",
-   "version": "24.6",
+   "updated": "2026-12-04T20:43:53Z",
+   "version": "24.8",
    "games": [
     "forever"
    ],
@@ -4100,6 +4100,22 @@
    }
   },
   {
+   "repo": "goldwrightapp/goldwright-addon",
+   "name": "goldwright-addon",
+   "description": "Goldwright: auction house prices for WoW Forever. The add-on's source, and the place to report bugs.",
+   "stars": 4,
+   "updated": "2026-12-02T17:18:05Z",
+   "version": "v0.7.13",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   }
+  },
+  {
    "repo": "CruelDrool/GuildRosterExport",
    "name": "GuildRosterExport",
    "description": "World of Warcraft addon for exporting the guild roster to CSV, HTML, JSON, MD, XML or YAML.",
@@ -4347,8 +4363,8 @@
    "name": "skillup-forever",
    "description": "Classic profession-levelling numbers (required skill, thresholds, skill-up chance) in WoW: Forever's Professions window",
    "stars": 4,
-   "updated": "2026-12-03T12:12:32Z",
-   "version": "v1.18.0",
+   "updated": "2026-12-04T20:16:31Z",
+   "version": "v1.19.3",
    "games": [
     "forever"
    ],
@@ -4375,36 +4391,6 @@
    }
   },
   {
-   "repo": "nrpieper/wow-misspelled",
-   "name": "wow-misspelled",
-   "description": "World of Warcraft addon: Misspelled is a chat spell-checker addon. Misspelled watches the chat messages you type, highlighting any misspellings and offering suggestions for any misspelled words it finds.",
-   "stars": 4,
-   "updated": "2026-01-25T18:24:16Z",
-   "version": "1.20.0",
-   "games": [
-    "classic",
-    "retail"
-   ],
-   "flavors": {
-    "cata": [
-     40402
-    ],
-    "classic": [
-     11508
-    ],
-    "mainline": [
-     120000,
-     120001
-    ],
-    "mists": [
-     50503
-    ],
-    "wrath": [
-     30405
-    ]
-   }
-  },
-  {
    "repo": "Eyal-WowHub/WowInfo",
    "name": "WowInfo",
    "description": "Provides game and character information.",
@@ -4425,8 +4411,8 @@
    "name": "AddUI",
    "description": "",
    "stars": 3,
-   "updated": "2026-12-01T22:37:06Z",
-   "version": "20261202",
+   "updated": "2026-12-05T00:27:59Z",
+   "version": "20261205",
    "games": [
     "forever",
     "retail"
@@ -5621,8 +5607,8 @@
    "name": "PlateColor",
    "description": "魔兽世界姓名板插件",
    "stars": 2,
-   "updated": "2026-12-02T21:00:40Z",
-   "version": "20261203",
+   "updated": "2026-12-05T00:28:52Z",
+   "version": "20261205",
    "games": [
     "classic",
     "forever",
@@ -5822,6 +5808,23 @@
      120007
     ]
    }
+  },
+  {
+   "repo": "puenteur/Wow-traducteur",
+   "name": "Wow-traducteur",
+   "description": "Live chat translator for WoW Forever — read and reply in any language (FR/EN app) · Traduction en direct du tchat de WoW Forever",
+   "stars": 2,
+   "updated": "2026-12-05T09:24:59Z",
+   "version": "v2.0.8",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
   },
   {
    "repo": "hmbanan666/wow-unbored",
@@ -6202,8 +6205,8 @@
    "name": "Duskfall",
    "description": "Duskfall sets gamma, brightness, contrast and bloom for every place you go: a cave, a city, a dungeon, indoors or out, day or night. Changes glide in, or adapt like real eyes do.",
    "stars": 1,
-   "updated": "2026-12-03T18:29:30Z",
-   "version": "v1.4.0",
+   "updated": "2026-12-04T21:41:00Z",
+   "version": "v1.4.2",
    "games": [
     "forever"
    ],
@@ -6271,8 +6274,8 @@
    "name": "FullManaForever",
    "description": "Mana addon for World of Warcraft: Forever (WoW Forever, Classic+): the right mana potion, rune, mana gem or own mana spell lights up when it is ready and fits your missing mana. Mana bar with the five-second rule, live regen, time to full mana and low mana alerts for your party. 9 languages.",
    "stars": 1,
-   "updated": "2026-12-02T15:52:58Z",
-   "version": "v0.9.20",
+   "updated": "2026-12-04T21:36:48Z",
+   "version": "v1.0.0",
    "games": [
     "forever"
    ],
@@ -6507,8 +6510,8 @@
    "name": "MidnightHelper",
    "description": "A free World of Warcraft addon that explains why, not just what: weekly planning, Great Vault advice, Delves coaching, a beginner professions course and a class keybind coach. Seven languages built in, no dependencies.",
    "stars": 1,
-   "updated": "2026-12-03T16:35:26Z",
-   "version": "v5.17.0",
+   "updated": "2026-12-05T12:06:34Z",
+   "version": "v5.18.0",
    "games": [
     "forever",
     "retail"
@@ -6546,6 +6549,23 @@
    }
   },
   {
+   "repo": "NerdyTeK/NerdyTeK-WoW-Addons",
+   "name": "NerdyTeK-WoW-Addons",
+   "description": "Free addons for World of Warcraft: Forever only: crit and kill alerts, an emote wheel, a journal that writes your story, and flight-path games.",
+   "stars": 1,
+   "updated": "2026-12-03T20:23:03Z",
+   "version": "release-2026-12-03-2023",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
    "repo": "NoobTaco/NoobTacoUI",
    "name": "NoobTacoUI",
    "description": "The complete UI configuration, profile, and media framework, ready for Midnight.",
@@ -6576,8 +6596,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 1,
-   "updated": "2026-12-03T19:09:34Z",
-   "version": "v2.4.92",
+   "updated": "2026-12-04T18:32:04Z",
+   "version": "v2.4.93",
    "games": [
     "classic",
     "forever",
@@ -6734,6 +6754,22 @@
    "source": "toc"
   },
   {
+   "repo": "valkyrnstudios/TankBuddy",
+   "name": "TankBuddy",
+   "description": "",
+   "stars": 1,
+   "updated": "2026-05-10T01:59:40Z",
+   "version": "v3.1.3",
+   "games": [
+    "classic"
+   ],
+   "flavors": {
+    "bcc": [
+     20505
+    ]
+   }
+  },
+  {
    "repo": "KesaObscura/VertiCrop",
    "name": "VertiCrop",
    "description": "9:16 crop frame with YouTube Shorts, TikTok and Instagram Reels safe zones in World of Warcraft (Retail, Classic, WoW Forever). A WoW addon for creators and streamers: lay out your UI for vertical video, record a clean frame, get the OBS crop values and safe zone templates for your editor. 9 languages.",
@@ -6781,40 +6817,6 @@
      100100
     ]
    }
-  },
-  {
-   "repo": "SiquiL/wow-quill",
-   "name": "wow-quill",
-   "description": "Quill Add-On for World of Warcraft",
-   "stars": 1,
-   "updated": "2026-10-20T11:37:39Z",
-   "version": "v1.0.0",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
-  },
-  {
-   "repo": "SiquiL/wow-tally",
-   "name": "wow-tally",
-   "description": "Tally Add-On for World of Warcraft",
-   "stars": 1,
-   "updated": "2026-10-19T17:37:17Z",
-   "version": "v1.3.0",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
   },
   {
    "repo": "GTSavvy/Wowdle",
