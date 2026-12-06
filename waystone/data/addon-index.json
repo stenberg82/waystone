@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-05T13:24:09+00:00",
+ "generated": "2026-12-06T13:33:28+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
    "name": "WeakAuras2",
    "description": "World of Warcraft addon that provides a powerful framework to display customizable graphics on your screen.",
-   "stars": 1451,
+   "stars": 1452,
    "updated": "2026-10-10T17:21:31Z",
    "version": "5.22.1",
    "games": [
@@ -33,7 +33,7 @@
    "repo": "Questie/Questie",
    "name": "Questie",
    "description": "Questie: The WoW Classic quest helper",
-   "stars": 1181,
+   "stars": 1182,
    "updated": "2026-12-02T23:47:41Z",
    "version": "bundle/v12.18.0+v1.1.10",
    "games": [
@@ -338,8 +338,8 @@
    "name": "RealUI",
    "description": "A minimalistic UI for World of Warcraft designed to be functional, yet also efficient and elegant.",
    "stars": 86,
-   "updated": "2026-12-02T09:07:43Z",
-   "version": "4.2.9",
+   "updated": "2026-12-05T15:59:59Z",
+   "version": "4.3.0",
    "games": [
     "forever",
     "retail"
@@ -788,8 +788,8 @@
    "name": "BetterBlizzPlates",
    "description": "Standard Blizzard nameplates with more features and easy settings",
    "stars": 45,
-   "updated": "2026-12-03T02:57:21Z",
-   "version": "v2.2.6e",
+   "updated": "2026-12-05T17:19:35Z",
+   "version": "v2.2.7",
    "games": [
     "classic",
     "forever",
@@ -831,8 +831,8 @@
    "name": "raiderio-addon",
    "description": "RaiderIO AddOn",
    "stars": 44,
-   "updated": "2026-12-04T07:16:06Z",
-   "version": "v202612040600",
+   "updated": "2026-12-06T07:41:10Z",
+   "version": "v202612060600",
    "games": [
     "retail"
    ],
@@ -895,44 +895,10 @@
    }
   },
   {
-   "repo": "VgerMods/Pawn",
-   "name": "Pawn",
-   "description": "Pawn: find upgrades, do more damage, win. (Download releases and ask questions at CurseForge.)",
-   "stars": 35,
-   "updated": "2026-12-04T20:14:44Z",
-   "version": "Pawn-2.14.12",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
-  },
-  {
-   "repo": "Geraldlol/witchcraft",
-   "name": "witchcraft",
-   "description": "Claude Code, Codex, Copilot, and Antigravity terminals inside WoW Forever, with a local WoW MCP server for live character context, quests, and Lua errors.",
-   "stars": 35,
-   "updated": "2026-11-26T16:38:57Z",
-   "version": "v0.5.2",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
-  },
-  {
    "repo": "BigWigsMods/Capping",
    "name": "Capping",
    "description": "Battleground timers and other PvP features.",
-   "stars": 34,
+   "stars": 35,
    "updated": "2026-11-27T16:04:34Z",
    "version": "v12.1.18",
    "games": [
@@ -971,6 +937,40 @@
      30405
     ]
    }
+  },
+  {
+   "repo": "VgerMods/Pawn",
+   "name": "Pawn",
+   "description": "Pawn: find upgrades, do more damage, win. (Download releases and ask questions at CurseForge.)",
+   "stars": 35,
+   "updated": "2026-12-04T20:14:44Z",
+   "version": "Pawn-2.14.12",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
+   "repo": "Geraldlol/witchcraft",
+   "name": "witchcraft",
+   "description": "Claude Code, Codex, Copilot, and Antigravity terminals inside WoW Forever, with a local WoW MCP server for live character context, quests, and Lua errors.",
+   "stars": 35,
+   "updated": "2026-11-26T16:38:57Z",
+   "version": "v0.5.2",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
   },
   {
    "repo": "DeadlyBossMods/DBM-Dungeons",
@@ -1180,6 +1180,22 @@
    }
   },
   {
+   "repo": "Wetxius/ShestakUI",
+   "name": "ShestakUI",
+   "description": "Repositories for ShestakUI",
+   "stars": 26,
+   "updated": "2026-12-04T15:05:35Z",
+   "version": "11.2.8",
+   "games": [
+    "retail"
+   ],
+   "flavors": {
+    "mainline": [
+     120107
+    ]
+   }
+  },
+  {
    "repo": "mooreatv/AuctionDB",
    "name": "AuctionDB",
    "description": "Wow (classic) Auction Database addon",
@@ -1250,22 +1266,6 @@
     ],
     "titan": [
      38002
-    ]
-   }
-  },
-  {
-   "repo": "Wetxius/ShestakUI",
-   "name": "ShestakUI",
-   "description": "Repositories for ShestakUI",
-   "stars": 25,
-   "updated": "2026-12-04T15:05:35Z",
-   "version": "11.2.8",
-   "games": [
-    "retail"
-   ],
-   "flavors": {
-    "mainline": [
-     120107
     ]
    }
   },
@@ -1367,8 +1367,8 @@
    "name": "Cell-WotLK",
    "description": "A World of Warcraft raid frame addon",
    "stars": 23,
-   "updated": "2026-12-02T00:25:23Z",
-   "version": "r279-7dfbbf8",
+   "updated": "2026-12-05T21:50:15Z",
+   "version": "r279-137d380",
    "games": [
     "classic"
    ],
@@ -1479,8 +1479,8 @@
    "name": "MAMA-multiboxing",
    "description": "not so Minimal anymore yet Awesome Multiboxing Assistant - WoW addon",
    "stars": 20,
-   "updated": "2026-12-04T17:35:14Z",
-   "version": "v2.22.0",
+   "updated": "2026-12-06T01:30:06Z",
+   "version": "v2.22.1",
    "games": [
     "forever",
     "retail"
@@ -1622,8 +1622,8 @@
    "name": "twinmap-forever",
    "description": "An interactive map of World of Warcraft: Forever for your second screen, with your position in real time.",
    "stars": 18,
-   "updated": "2026-12-02T20:02:40Z",
-   "version": "v1.4.1",
+   "updated": "2026-12-05T14:48:43Z",
+   "version": "v1.5.0",
    "games": [
     "forever"
    ],
@@ -1754,8 +1754,8 @@
    "name": "Dejunk",
    "description": "Configurable junk seller and destroyer for World of Warcraft.",
    "stars": 16,
-   "updated": "2026-11-05T00:39:05Z",
-   "version": "3.5.1",
+   "updated": "2026-12-06T08:09:14Z",
+   "version": "3.6.0",
    "games": [
     "classic",
     "forever",
@@ -1985,8 +1985,8 @@
    "name": "KeyUI",
    "description": "World of Warcraft addon that visualizes and manages keyboard, mouse and controller key configurations.",
    "stars": 14,
-   "updated": "2026-11-15T18:35:46Z",
-   "version": "v4.4.0",
+   "updated": "2026-12-06T10:50:38Z",
+   "version": "v4.5.0",
    "games": [
     "classic",
     "forever",
@@ -2003,8 +2003,8 @@
      16001
     ],
     "mainline": [
-     120100,
-     120105
+     120105,
+     120107
     ],
     "mists": [
      50504
@@ -2016,8 +2016,8 @@
    "name": "shortest-path-forever",
    "description": "The fastest way anywhere in WoW: Forever: walks, flight paths, boats, zeppelins, lifts, the tram and portals, guided turn by turn",
    "stars": 14,
-   "updated": "2026-12-04T20:47:16Z",
-   "version": "v1.52.3",
+   "updated": "2026-12-06T05:13:29Z",
+   "version": "v1.54.0",
    "games": [
     "forever"
    ],
@@ -2032,8 +2032,8 @@
    "name": "BetterBlizzFrames",
    "description": "Standard Blizzard unit frames with more features and easy settings",
    "stars": 13,
-   "updated": "2026-12-03T02:59:19Z",
-   "version": "v2.2.4d",
+   "updated": "2026-12-05T17:19:09Z",
+   "version": "v2.2.5",
    "games": [
     "classic",
     "forever",
@@ -2849,8 +2849,8 @@
    "name": "super-tweaks",
    "description": "Opinionated and highly optimized quality-of-life tweaks for WoW Forever in one neat package.",
    "stars": 8,
-   "updated": "2026-12-03T02:08:19Z",
-   "version": "v5.4.0",
+   "updated": "2026-12-05T21:32:07Z",
+   "version": "v5.5.0",
    "games": [
     "forever"
    ],
@@ -3595,8 +3595,8 @@
    "name": "GuildGreet-Extended",
    "description": "A Greeting Addon for WoW",
    "stars": 5,
-   "updated": "2026-11-29T09:19:32Z",
-   "version": "v13.2.3",
+   "updated": "2026-12-06T12:39:56Z",
+   "version": "v13.2.4",
    "games": [
     "classic",
     "forever",
@@ -3712,8 +3712,8 @@
    "name": "PetWalker",
    "description": "WoW Retail addon. Automatically restores your lost companion pet or/and periodically auto-summons a new one from a configurable pool. Can be set to work globally (same pet(s) for all alts), or per char.",
    "stars": 5,
-   "updated": "2026-11-28T13:59:20Z",
-   "version": "3.1.4",
+   "updated": "2026-12-05T21:54:06Z",
+   "version": "3.1.5",
    "games": [
     "forever",
     "retail"
@@ -4104,8 +4104,8 @@
    "name": "goldwright-addon",
    "description": "Goldwright: auction house prices for WoW Forever. The add-on's source, and the place to report bugs.",
    "stars": 4,
-   "updated": "2026-12-02T17:18:05Z",
-   "version": "v0.7.13",
+   "updated": "2026-12-06T06:52:16Z",
+   "version": "v0.7.14",
    "games": [
     "forever"
    ],
@@ -4273,8 +4273,8 @@
    "name": "NodeSight",
    "description": "See what every herb and ore on your minimap is, and make the ones near you sparkle. WoW Forever addon",
    "stars": 4,
-   "updated": "2026-11-27T07:41:19Z",
-   "version": "v4.0.6",
+   "updated": "2026-12-05T17:18:18Z",
+   "version": "v4.0.8",
    "games": [
     "forever"
    ],
@@ -4363,8 +4363,8 @@
    "name": "skillup-forever",
    "description": "Classic profession-levelling numbers (required skill, thresholds, skill-up chance) in WoW: Forever's Professions window",
    "stars": 4,
-   "updated": "2026-12-04T20:16:31Z",
-   "version": "v1.19.3",
+   "updated": "2026-12-06T02:23:46Z",
+   "version": "v1.21.0",
    "games": [
     "forever"
    ],
@@ -5929,8 +5929,8 @@
    "name": "bgnext",
    "description": "BGNext：基于 BGLite 2.4.0 的非官方社区维护与原创增强项目",
    "stars": 1,
-   "updated": "2026-12-03T15:02:51Z",
-   "version": "v0.8.29",
+   "updated": "2026-12-05T17:23:15Z",
+   "version": "v0.8.30",
    "games": [
     "forever"
    ],
@@ -6241,8 +6241,8 @@
    "name": "forever-shortroyalty",
    "description": "Short Royalty: a World of Warcraft: Forever addon for our guild. Browse guildmates' gear, talents, professions and recipes in game, find crafters, level your professions with Forever's own skill-up data, and plan reagents with a shopping list. Shares data only over the guild addon channel.",
    "stars": 1,
-   "updated": "2026-12-03T18:29:46Z",
-   "version": "v0.18.0",
+   "updated": "2026-12-05T18:23:04Z",
+   "version": "v0.18.1",
    "games": [
     "forever"
    ],
@@ -6510,8 +6510,8 @@
    "name": "MidnightHelper",
    "description": "A free World of Warcraft addon that explains why, not just what: weekly planning, Great Vault advice, Delves coaching, a beginner professions course and a class keybind coach. Seven languages built in, no dependencies.",
    "stars": 1,
-   "updated": "2026-12-05T12:06:34Z",
-   "version": "v5.18.0",
+   "updated": "2026-12-06T11:23:02Z",
+   "version": "v5.18.1",
    "games": [
     "forever",
     "retail"
@@ -6596,8 +6596,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 1,
-   "updated": "2026-12-04T18:32:04Z",
-   "version": "v2.4.93",
+   "updated": "2026-12-05T20:27:52Z",
+   "version": "v2.4.94",
    "games": [
     "classic",
     "forever",
@@ -6817,6 +6817,23 @@
      100100
     ]
    }
+  },
+  {
+   "repo": "SiquiL/wow-quill",
+   "name": "wow-quill",
+   "description": "Quill Add-On for World of Warcraft",
+   "stars": 1,
+   "updated": "2026-10-20T11:37:39Z",
+   "version": "v1.0.0",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
   },
   {
    "repo": "GTSavvy/Wowdle",
@@ -7114,8 +7131,8 @@
    "name": "flow-wow",
    "description": "Flow (unfettered): levelling companion addon for World of Warcraft: Forever. Rotation helper, route planner and arrow, gear scores, bag sorting, profession plans.",
    "stars": 0,
-   "updated": "2026-12-04T01:08:18Z",
-   "version": "v0.35.670",
+   "updated": "2026-12-05T22:12:56Z",
+   "version": "v0.35.745",
    "games": [
     "forever"
    ],
@@ -7174,6 +7191,23 @@
      50504
     ]
    }
+  },
+  {
+   "repo": "javiergusart/hold-the-pull",
+   "name": "hold-the-pull",
+   "description": "Drinking? Hold the pull. A lightweight WoW Forever addon that tells your group to wait while the healer drinks.",
+   "stars": 0,
+   "updated": "2026-12-05T19:05:42Z",
+   "version": "v1.0.0",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
   },
   {
    "repo": "pranavius/Incognito2",
