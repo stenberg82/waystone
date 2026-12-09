@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T15:33:14+00:00",
+ "generated": "2026-12-09T17:57:37+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
@@ -33,9 +33,9 @@
    "repo": "Questie/Questie",
    "name": "Questie",
    "description": "Questie: The WoW Classic quest helper",
-   "stars": 1184,
-   "updated": "2026-12-02T23:47:41Z",
-   "version": "bundle/v12.18.0+v1.1.10",
+   "stars": 1185,
+   "updated": "2026-12-09T13:42:55Z",
+   "version": "bundle/v12.19.0+v1.1.12",
    "games": [
     "classic",
     "forever"
@@ -65,8 +65,8 @@
    "name": "DeadlyBossMods",
    "description": "The ultimate encounter helper to give you fight info that's easy to process at a glance. DBM aims to focus on what's happening to you, and what YOU need to do about it.",
    "stars": 284,
-   "updated": "2026-11-27T02:51:11Z",
-   "version": "12.1.26",
+   "updated": "2026-12-09T04:49:22Z",
+   "version": "12.1.27",
    "games": [
     "classic",
     "forever",
@@ -86,8 +86,8 @@
      16001
     ],
     "mainline": [
-     120105,
-     120107
+     120107,
+     120200
     ],
     "mists": [
      50504
@@ -234,8 +234,8 @@
    "name": "LittleWigs",
    "description": "Boss warnings for 5-man dungeons & scenarios.",
    "stars": 116,
-   "updated": "2026-12-07T01:14:36Z",
-   "version": "v12.1.27",
+   "updated": "2026-12-09T00:02:05Z",
+   "version": "v12.1.29",
    "games": [
     "classic",
     "forever",
@@ -338,8 +338,8 @@
    "name": "RealUI",
    "description": "A minimalistic UI for World of Warcraft designed to be functional, yet also efficient and elegant.",
    "stars": 86,
-   "updated": "2026-12-05T15:59:59Z",
-   "version": "4.3.0",
+   "updated": "2026-12-08T23:38:31Z",
+   "version": "4.3.1",
    "games": [
     "forever",
     "retail"
@@ -557,7 +557,7 @@
    "repo": "IrcDirk/Carbonite-All-in-One-Retail-Classic",
    "name": "Carbonite-All-in-One-Retail-Classic",
    "description": "Carbonite + Modules for WoW Retail and Classic",
-   "stars": 58,
+   "stars": 59,
    "updated": "2026-12-08T09:59:30Z",
    "version": "v12.1.0-00027",
    "games": [
@@ -831,8 +831,8 @@
    "name": "raiderio-addon",
    "description": "RaiderIO AddOn",
    "stars": 44,
-   "updated": "2026-12-08T07:11:57Z",
-   "version": "v202612080600",
+   "updated": "2026-12-09T07:17:52Z",
+   "version": "v202612090600",
    "games": [
     "retail"
    ],
@@ -899,8 +899,8 @@
    "name": "Capping",
    "description": "Battleground timers and other PvP features.",
    "stars": 35,
-   "updated": "2026-11-27T16:04:34Z",
-   "version": "v12.1.18",
+   "updated": "2026-12-09T17:31:43Z",
+   "version": "v12.1.22",
    "games": [
     "classic",
     "forever",
@@ -922,9 +922,9 @@
      16001
     ],
     "mainline": [
-     120100,
      120105,
-     120107
+     120107,
+     120200
     ],
     "mists": [
      50503,
@@ -977,8 +977,8 @@
    "name": "DBM-Dungeons",
    "description": "This mod will add support for 5 man Dungeons and World Events, spanning Classic all the way to Dragonflight, to Deadly Boss Mods (DBM).",
    "stars": 33,
-   "updated": "2026-11-22T09:52:19Z",
-   "version": "r273",
+   "updated": "2026-12-09T04:50:09Z",
+   "version": "r274",
    "games": [
     "classic",
     "forever",
@@ -998,8 +998,8 @@
      16001
     ],
     "mainline": [
-     120105,
-     120107
+     120107,
+     120200
     ],
     "mists": [
      50504
@@ -1429,8 +1429,8 @@
    "name": "RCLootCouncil2",
    "description": "RCLootCouncil - addon for World of Warcraft",
    "stars": 23,
-   "updated": "2026-12-02T11:19:19Z",
-   "version": "3.26.1",
+   "updated": "2026-12-09T15:09:52Z",
+   "version": "3.26.2",
    "games": [
     "forever",
     "retail"
@@ -1479,8 +1479,8 @@
    "name": "MAMA-multiboxing",
    "description": "not so Minimal anymore yet Awesome Multiboxing Assistant - WoW addon",
    "stars": 20,
-   "updated": "2026-12-06T19:11:23Z",
-   "version": "v2.22.2",
+   "updated": "2026-12-08T21:35:47Z",
+   "version": "v2.22.3",
    "games": [
     "forever",
     "retail"
@@ -1622,8 +1622,8 @@
    "name": "twinmap-forever",
    "description": "An interactive map of World of Warcraft: Forever for your second screen, with your position in real time.",
    "stars": 18,
-   "updated": "2026-12-06T17:37:56Z",
-   "version": "v1.6.0",
+   "updated": "2026-12-08T21:53:13Z",
+   "version": "v1.7.2",
    "games": [
     "forever"
    ],
@@ -1896,8 +1896,8 @@
    "name": "ImprovedForever",
    "description": "WoW Forever addon: quality-of-life tweaks for playing with a gamepad (wheels, touchpad, vibration, button overrides)",
    "stars": 15,
-   "updated": "2026-12-04T10:01:12Z",
-   "version": "Core-v0.21.1",
+   "updated": "2026-12-09T13:07:49Z",
+   "version": "QuestTracker-v0.6.8",
    "games": [
     "forever"
    ],
@@ -1945,8 +1945,8 @@
    "name": "shortest-path-forever",
    "description": "The fastest way anywhere in WoW: Forever: walks, flight paths, boats, zeppelins, lifts, the tram and portals, guided turn by turn",
    "stars": 15,
-   "updated": "2026-12-07T08:29:51Z",
-   "version": "v1.54.2",
+   "updated": "2026-12-09T11:58:54Z",
+   "version": "v1.55.0",
    "games": [
     "forever"
    ],
@@ -2594,6 +2594,22 @@
    }
   },
   {
+   "repo": "hubeiqiao/foreverlink",
+   "name": "foreverlink",
+   "description": "ChatGPT and Claude see your whole WoW Forever character (gear, bags, quests, professions, auctions) and answer from it.",
+   "stars": 9,
+   "updated": "2026-12-09T05:22:46Z",
+   "version": "v0.4.5",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   }
+  },
+  {
    "repo": "p3lim-wow/InteractiveWormholes",
    "name": "InteractiveWormholes",
    "description": "Shows clickable locations on the World Map when using engineering wormholes",
@@ -2849,8 +2865,8 @@
    "name": "super-tweaks",
    "description": "Opinionated and highly optimized quality-of-life tweaks for WoW Forever in one neat package.",
    "stars": 8,
-   "updated": "2026-12-07T15:34:07Z",
-   "version": "v6.1.0",
+   "updated": "2026-12-09T14:33:42Z",
+   "version": "v6.2.0",
    "games": [
     "forever"
    ],
@@ -2889,8 +2905,8 @@
    "name": "Waymark",
    "description": "Addon for Wow Era Battlefield Map. (and wow Forever when it releases)",
    "stars": 8,
-   "updated": "2026-11-25T09:51:54Z",
-   "version": "v1.3.3",
+   "updated": "2026-12-09T00:11:18Z",
+   "version": "v1.4.0",
    "games": [
     "forever"
    ],
@@ -2986,8 +3002,8 @@
    "name": "BuffReminders",
    "description": "Track missing buffs at a glance",
    "stars": 7,
-   "updated": "2026-12-07T15:25:17Z",
-   "version": "v7.2.4",
+   "updated": "2026-12-09T15:28:19Z",
+   "version": "v7.2.7",
    "games": [
     "forever",
     "retail"
@@ -3240,8 +3256,8 @@
    "name": "CompassHUD",
    "description": "A configurable compass strip showing player's heading along with questmarkers including distance and time to arive.",
    "stars": 6,
-   "updated": "2026-12-07T15:29:12Z",
-   "version": "v2.3.0",
+   "updated": "2026-12-08T17:33:56Z",
+   "version": "v2.4.0",
    "games": [
     "forever"
    ],
@@ -3587,6 +3603,22 @@
     ],
     "mists": [
      50504
+    ]
+   }
+  },
+  {
+   "repo": "thewoolfi/ForeverTrading",
+   "name": "ForeverTrading",
+   "description": "Exchange-style trading terminal for the WoW Forever auction house: price and profit charts, order books, craft profitability and buy/sell signals.",
+   "stars": 5,
+   "updated": "2026-11-23T08:03:17Z",
+   "version": "v1.1.4",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
     ]
    }
   },
@@ -4068,22 +4100,6 @@
    "source": "toc"
   },
   {
-   "repo": "thewoolfi/ForeverTrading",
-   "name": "ForeverTrading",
-   "description": "Exchange-style trading terminal for the WoW Forever auction house: price and profit charts, order books, craft profitability and buy/sell signals.",
-   "stars": 4,
-   "updated": "2026-11-23T08:03:17Z",
-   "version": "v1.1.4",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   }
-  },
-  {
    "repo": "Torhal/Frenemy",
    "name": "Frenemy",
    "description": "A combined Friends List and Guild display for World of Warcraft",
@@ -4096,6 +4112,22 @@
    "flavors": {
     "mainline": [
      120100
+    ]
+   }
+  },
+  {
+   "repo": "goldwrightapp/goldwright-addon",
+   "name": "goldwright-addon",
+   "description": "Goldwright: auction house prices for WoW Forever. The add-on's source, and the place to report bugs.",
+   "stars": 4,
+   "updated": "2026-12-06T06:52:16Z",
+   "version": "v0.7.14",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
     ]
    }
   },
@@ -6311,8 +6343,8 @@
    "name": "forever-shortroyalty",
    "description": "Short Royalty: a World of Warcraft: Forever addon for our guild. Browse guildmates' gear, talents, professions and recipes in game, find crafters, level your professions with Forever's own skill-up data, and plan reagents with a shopping list. Shares data only over the guild addon channel.",
    "stars": 1,
-   "updated": "2026-12-08T11:41:50Z",
-   "version": "v0.18.11",
+   "updated": "2026-12-09T12:41:46Z",
+   "version": "v0.18.19",
    "games": [
     "forever"
    ],
@@ -6344,8 +6376,25 @@
    "name": "FullManaForever",
    "description": "Mana addon for World of Warcraft: Forever (WoW Forever, Classic+): the right mana potion, rune, mana gem or own mana spell lights up when it is ready and fits your missing mana. Mana bar with the five-second rule, live regen, time to full mana and low mana alerts for your party. 9 languages.",
    "stars": 1,
-   "updated": "2026-12-08T13:44:52Z",
-   "version": "v1.0.1",
+   "updated": "2026-12-09T11:03:12Z",
+   "version": "v1.0.2",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
+   "repo": "Estasleyendoesto/GhostUI",
+   "name": "GhostUI",
+   "description": "Smart opacity for the stock Blizzard UI. Reduces clutter with smooth fades and event-based visibility, keeping your screen clean but functional.",
+   "stars": 1,
+   "updated": "2026-11-15T17:33:57Z",
+   "version": "GhostUI-1.2.0",
    "games": [
     "forever"
    ],
@@ -6616,8 +6665,8 @@
    "name": "MidnightHelper",
    "description": "A free World of Warcraft addon that explains why, not just what: weekly planning, Great Vault advice, Delves coaching, a beginner professions course and a class keybind coach. Seven languages built in, no dependencies.",
    "stars": 1,
-   "updated": "2026-12-07T20:00:08Z",
-   "version": "v5.18.3",
+   "updated": "2026-12-08T20:04:52Z",
+   "version": "v5.18.4",
    "games": [
     "forever",
     "retail"
@@ -6702,8 +6751,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 1,
-   "updated": "2026-12-06T17:40:32Z",
-   "version": "v2.4.95",
+   "updated": "2026-12-08T20:39:21Z",
+   "version": "v2.4.97",
    "games": [
     "classic",
     "forever",
@@ -7622,14 +7671,14 @@
    "name": "TheGrimRepair",
    "description": "Automates repairs and sells poor quality items for you",
    "stars": 0,
-   "updated": "2026-10-14T14:26:07Z",
-   "version": "1.4.6",
+   "updated": "2026-12-08T19:21:20Z",
+   "version": "1.4.7",
    "games": [
     "retail"
    ],
    "flavors": {
     "mainline": [
-     120105
+     120107
     ]
    }
   },
