@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T19:45:19+00:00",
+ "generated": "2026-12-11T20:57:55+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
@@ -33,7 +33,7 @@
    "repo": "Questie/Questie",
    "name": "Questie",
    "description": "Questie: The WoW Classic quest helper",
-   "stars": 1186,
+   "stars": 1187,
    "updated": "2026-12-10T14:24:46Z",
    "version": "bundle/v12.19.1+v1.1.13",
    "games": [
@@ -105,8 +105,8 @@
    "name": "BigWigs",
    "description": "Modular and lightweight approach to providing you with the tools you need to beat any boss encounter.",
    "stars": 279,
-   "updated": "2026-12-09T19:28:42Z",
-   "version": "v430",
+   "updated": "2026-12-11T07:25:55Z",
+   "version": "v430.1",
    "games": [
     "classic",
     "forever",
@@ -149,8 +149,8 @@
    "name": "oUF",
    "description": "WoW AddOn - Unit frame framework.",
    "stars": 239,
-   "updated": "2026-11-14T16:10:54Z",
-   "version": "14.3.1",
+   "updated": "2026-12-10T22:19:44Z",
+   "version": "14.3.2",
    "games": [
     "forever",
     "retail"
@@ -160,8 +160,8 @@
      16001
     ],
     "mainline": [
-     120105,
-     120107
+     120107,
+     120200
     ]
    }
   },
@@ -354,6 +354,26 @@
    }
   },
   {
+   "repo": "0xbs/premade-groups-filter",
+   "name": "premade-groups-filter",
+   "description": "A World of Warcraft addon for powerful filtering of premade group listings.",
+   "stars": 85,
+   "updated": "2026-12-10T21:43:55Z",
+   "version": "7.6.6",
+   "games": [
+    "classic",
+    "retail"
+   ],
+   "flavors": {
+    "mainline": [
+     120107
+    ],
+    "mists": [
+     50504
+    ]
+   }
+  },
+  {
    "repo": "tullamods/Dominos",
    "name": "Dominos",
    "description": "A main actionbar replacement",
@@ -409,26 +429,6 @@
     ],
     "mists": [
      50500
-    ]
-   }
-  },
-  {
-   "repo": "0xbs/premade-groups-filter",
-   "name": "premade-groups-filter",
-   "description": "A World of Warcraft addon for powerful filtering of premade group listings.",
-   "stars": 84,
-   "updated": "2026-10-19T18:16:34Z",
-   "version": "7.6.5",
-   "games": [
-    "classic",
-    "retail"
-   ],
-   "flavors": {
-    "mainline": [
-     120105
-    ],
-    "mists": [
-     50504
     ]
    }
   },
@@ -714,8 +714,8 @@
    "name": "BugSack",
    "description": "A simple display for collected errors in World of Warcraft.",
    "stars": 48,
-   "updated": "2026-12-10T10:27:07Z",
-   "version": "v12.1.11",
+   "updated": "2026-12-11T13:25:33Z",
+   "version": "v12.1.12",
    "games": [
     "classic",
     "forever",
@@ -831,8 +831,8 @@
    "name": "raiderio-addon",
    "description": "RaiderIO AddOn",
    "stars": 44,
-   "updated": "2026-12-10T07:16:17Z",
-   "version": "v202612100600",
+   "updated": "2026-12-11T07:21:08Z",
+   "version": "v202612110600",
    "games": [
     "retail"
    ],
@@ -899,8 +899,8 @@
    "name": "Capping",
    "description": "Battleground timers and other PvP features.",
    "stars": 36,
-   "updated": "2026-12-10T04:14:07Z",
-   "version": "v12.1.24",
+   "updated": "2026-12-11T12:56:57Z",
+   "version": "v12.1.27",
    "games": [
     "classic",
     "forever",
@@ -1104,8 +1104,8 @@
    "name": "MacroToolkit",
    "description": "https://www.curseforge.com/wow/addons/macro-toolkit",
    "stars": 29,
-   "updated": "2026-12-10T18:47:56Z",
-   "version": "v2.4.0",
+   "updated": "2026-12-10T21:15:18Z",
+   "version": "v2.4.1",
    "games": [
     "classic",
     "forever",
@@ -1237,12 +1237,12 @@
    }
   },
   {
-   "repo": "parnic/ice-hud",
-   "name": "ice-hud",
-   "description": "IceHUD addon for World of Warcraft",
+   "repo": "eltreum0/eltruism",
+   "name": "eltruism",
+   "description": "An ElvUI Plugin containing many features not available in ElvUI alongside DPS/Tank/Healer profiles and settings for other addons",
    "stars": 25,
-   "updated": "2026-12-02T05:44:57Z",
-   "version": "v1.17.34",
+   "updated": "2026-12-02T19:06:58Z",
+   "version": "v5.2.3.3",
    "games": [
     "classic",
     "forever",
@@ -1271,12 +1271,12 @@
    }
   },
   {
-   "repo": "eltreum0/eltruism",
-   "name": "eltruism",
-   "description": "An ElvUI Plugin containing many features not available in ElvUI alongside DPS/Tank/Healer profiles and settings for other addons",
-   "stars": 24,
-   "updated": "2026-12-02T19:06:58Z",
-   "version": "v5.2.3.3",
+   "repo": "parnic/ice-hud",
+   "name": "ice-hud",
+   "description": "IceHUD addon for World of Warcraft",
+   "stars": 25,
+   "updated": "2026-12-02T05:44:57Z",
+   "version": "v1.17.34",
    "games": [
     "classic",
     "forever",
@@ -1480,8 +1480,8 @@
    "name": "MAMA-multiboxing",
    "description": "not so Minimal anymore yet Awesome Multiboxing Assistant - WoW addon",
    "stars": 20,
-   "updated": "2026-12-08T21:35:47Z",
-   "version": "v2.22.3",
+   "updated": "2026-12-10T19:45:08Z",
+   "version": "v2.22.4",
    "games": [
     "forever",
     "retail"
@@ -1588,6 +1588,40 @@
    }
   },
   {
+   "repo": "p3lim-wow/Molinari",
+   "name": "Molinari",
+   "description": "One-click Milling, Prospecting, Disenchanting and Lockpicking!",
+   "stars": 18,
+   "updated": "2026-11-23T22:18:27Z",
+   "version": "120100.152-Release",
+   "games": [
+    "classic",
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "bcc": [
+     20506
+    ],
+    "classic": [
+     11509
+    ],
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120105,
+     120107
+    ],
+    "mists": [
+     50504
+    ],
+    "titan": [
+     38002
+    ]
+   }
+  },
+  {
    "repo": "tullamods/tullaCTC",
    "name": "tullaCTC",
    "description": "Cooldown Text Customizer",
@@ -1664,53 +1698,22 @@
    }
   },
   {
-   "repo": "p3lim-wow/Molinari",
-   "name": "Molinari",
-   "description": "One-click Milling, Prospecting, Disenchanting and Lockpicking!",
+   "repo": "exochron/MountJournalEnhanced",
+   "name": "MountJournalEnhanced",
+   "description": "This is an interface addon for World of Warcraft, which extends the ingame mount journal with some cool stuff.",
    "stars": 17,
-   "updated": "2026-11-23T22:18:27Z",
-   "version": "120100.152-Release",
+   "updated": "2026-12-10T22:56:21Z",
+   "version": "2.58.0",
    "games": [
     "classic",
     "forever",
     "retail"
    ],
    "flavors": {
-    "bcc": [
-     20506
-    ],
-    "classic": [
-     11509
-    ],
     "forever": [
      16001
     ],
     "mainline": [
-     120105,
-     120107
-    ],
-    "mists": [
-     50504
-    ],
-    "titan": [
-     38002
-    ]
-   }
-  },
-  {
-   "repo": "exochron/MountJournalEnhanced",
-   "name": "MountJournalEnhanced",
-   "description": "This is an interface addon for World of Warcraft, which extends the ingame mount journal with some cool stuff.",
-   "stars": 17,
-   "updated": "2026-11-29T16:47:56Z",
-   "version": "2.57.0",
-   "games": [
-    "classic",
-    "retail"
-   ],
-   "flavors": {
-    "mainline": [
-     120105,
      120107
     ],
     "mists": [
@@ -1897,8 +1900,8 @@
    "name": "ImprovedForever",
    "description": "WoW Forever addon: quality-of-life tweaks for playing with a gamepad (wheels, touchpad, vibration, button overrides)",
    "stars": 15,
-   "updated": "2026-12-09T13:07:49Z",
-   "version": "QuestTracker-v0.6.8",
+   "updated": "2026-12-11T13:49:51Z",
+   "version": "Core-v0.21.3",
    "games": [
     "forever"
    ],
@@ -1946,8 +1949,8 @@
    "name": "shortest-path-forever",
    "description": "The fastest way anywhere in WoW: Forever: walks, flight paths, boats, zeppelins, lifts, the tram and portals, guided turn by turn",
    "stars": 15,
-   "updated": "2026-12-10T15:45:39Z",
-   "version": "v1.57.1",
+   "updated": "2026-12-11T04:56:39Z",
+   "version": "v1.58.1",
    "games": [
     "forever"
    ],
@@ -2108,8 +2111,8 @@
    "name": "DBM-Vanilla",
    "description": "Deadly Boss Mods (DBM) - Vanilla and Season of Discovery mods (Classic and Retail)",
    "stars": 13,
-   "updated": "2026-12-10T15:50:34Z",
-   "version": "r839",
+   "updated": "2026-12-10T23:23:27Z",
+   "version": "r840",
    "games": [
     "classic",
     "forever",
@@ -2379,8 +2382,8 @@
    "name": "Transcriptor",
    "description": "Logging utility for boss encounters.",
    "stars": 11,
-   "updated": "2026-12-09T22:04:09Z",
-   "version": "v12.1.6",
+   "updated": "2026-12-10T23:55:57Z",
+   "version": "v12.1.7",
    "games": [
     "classic",
     "forever",
@@ -2434,22 +2437,6 @@
     ]
    },
    "source": "toc"
-  },
-  {
-   "repo": "hubeiqiao/foreverlink",
-   "name": "foreverlink",
-   "description": "ChatGPT and Claude see your whole WoW Forever character (gear, bags, quests, professions, auctions) and answer from it.",
-   "stars": 10,
-   "updated": "2026-12-10T14:53:06Z",
-   "version": "v0.4.9",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   }
   },
   {
    "repo": "xIGBClutchIx/ForeverPlusPlus",
@@ -2531,6 +2518,39 @@
     ],
     "mists": [
      50504
+    ]
+   }
+  },
+  {
+   "repo": "KyrosKrane/AnnoyingPopupRemover",
+   "name": "AnnoyingPopupRemover",
+   "description": "World of Warcraft addon to remove some annoying popups in the game",
+   "stars": 9,
+   "updated": "2026-12-02T19:32:35Z",
+   "version": "v28.3.1",
+   "games": [
+    "classic",
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "bcc": [
+     20506
+    ],
+    "classic": [
+     11509
+    ],
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120107
+    ],
+    "mists": [
+     50504
+    ],
+    "wrath": [
+     30403
     ]
    }
   },
@@ -2663,39 +2683,6 @@
    }
   },
   {
-   "repo": "KyrosKrane/AnnoyingPopupRemover",
-   "name": "AnnoyingPopupRemover",
-   "description": "World of Warcraft addon to remove some annoying popups in the game",
-   "stars": 8,
-   "updated": "2026-12-02T19:32:35Z",
-   "version": "v28.3.1",
-   "games": [
-    "classic",
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "bcc": [
-     20506
-    ],
-    "classic": [
-     11509
-    ],
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120107
-    ],
-    "mists": [
-     50504
-    ],
-    "wrath": [
-     30403
-    ]
-   }
-  },
-  {
    "repo": "BujuArena/AutoGear",
    "name": "AutoGear",
    "description": "WoW convenience addon that automatically handles gear looting and equipping",
@@ -2810,6 +2797,39 @@
     ],
     "wrath": [
      30405
+    ]
+   }
+  },
+  {
+   "repo": "HizurosWoWAddOns/FarmHud",
+   "name": "FarmHud",
+   "description": "Turn your minimap into a hud for farming ore / herb.",
+   "stars": 8,
+   "updated": "2026-11-07T20:16:04Z",
+   "version": "11.0.0-release",
+   "games": [
+    "classic",
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "bcc": [
+     20506
+    ],
+    "classic": [
+     11509
+    ],
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120105
+    ],
+    "mists": [
+     50504
+    ],
+    "titan": [
+     38002
     ]
    }
   },
@@ -3064,39 +3084,6 @@
    }
   },
   {
-   "repo": "HizurosWoWAddOns/FarmHud",
-   "name": "FarmHud",
-   "description": "Turn your minimap into a hud for farming ore / herb.",
-   "stars": 7,
-   "updated": "2026-11-07T20:16:04Z",
-   "version": "11.0.0-release",
-   "games": [
-    "classic",
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "bcc": [
-     20506
-    ],
-    "classic": [
-     11509
-    ],
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120105
-    ],
-    "mists": [
-     50504
-    ],
-    "titan": [
-     38002
-    ]
-   }
-  },
-  {
    "repo": "Oppzippy/GlobalSearch",
    "name": "GlobalSearch",
    "description": "World of Warcraft addon that provides a global search, similar to what you'd find in an IDE.",
@@ -3257,8 +3244,8 @@
    "name": "CompassHUD",
    "description": "A configurable compass strip showing player's heading along with questmarkers including distance and time to arive.",
    "stars": 6,
-   "updated": "2026-12-08T17:33:56Z",
-   "version": "v2.4.0",
+   "updated": "2026-12-11T18:15:35Z",
+   "version": "v2.5.0",
    "games": [
     "forever"
    ],
@@ -3319,8 +3306,8 @@
    "name": "ForeverTrading",
    "description": "Exchange-style trading terminal for the WoW Forever auction house: price and profit charts, order books, craft profitability and buy/sell signals.",
    "stars": 6,
-   "updated": "2026-11-23T08:03:17Z",
-   "version": "v1.1.4",
+   "updated": "2026-12-11T11:17:35Z",
+   "version": "v1.1.5",
    "games": [
     "forever"
    ],
@@ -3704,8 +3691,8 @@
    "name": "MelloUI",
    "description": "All-in-one UI for World of Warcraft: Forever: one clean look, a seamless world map, voiced quest givers, and frames, nameplates and bars with live designers. Quests come from Questie (install it too). Works with RestedXP, Zygor, RareScanner, HandyNotes, Clique and more. Voice pack: https://github.com/MelloCro/MelloUI/releases/tag/v0.18.3",
    "stars": 5,
-   "updated": "2026-12-09T22:19:40Z",
-   "version": "v2.1.118",
+   "updated": "2026-12-11T18:28:22Z",
+   "version": "v2.1.121",
    "games": [
     "forever"
    ],
@@ -4122,8 +4109,8 @@
    "name": "goldwright-addon",
    "description": "Goldwright: auction house prices for WoW Forever. The add-on's source, and the place to report bugs.",
    "stars": 4,
-   "updated": "2026-12-06T06:52:16Z",
-   "version": "v0.7.14",
+   "updated": "2026-12-11T04:30:30Z",
+   "version": "v0.7.15",
    "games": [
     "forever"
    ],
@@ -4291,8 +4278,8 @@
    "name": "NodeSight",
    "description": "See what every herb and ore on your minimap is, and make the ones near you sparkle. WoW Forever addon",
    "stars": 4,
-   "updated": "2026-12-07T01:37:58Z",
-   "version": "v4.0.8.1",
+   "updated": "2026-12-11T06:41:12Z",
+   "version": "v4.1.0",
    "games": [
     "forever"
    ],
@@ -4381,8 +4368,8 @@
    "name": "skillup-forever",
    "description": "Classic profession-levelling numbers (required skill, thresholds, skill-up chance) in WoW: Forever's Professions window",
    "stars": 4,
-   "updated": "2026-12-10T15:07:59Z",
-   "version": "v1.22.0",
+   "updated": "2026-12-11T09:16:46Z",
+   "version": "v1.22.3",
    "games": [
     "forever"
    ],
@@ -5312,6 +5299,23 @@
    }
   },
   {
+   "repo": "markoleptic/EncounterPlanner",
+   "name": "EncounterPlanner",
+   "description": "Assignment planning and reminder tool for mythic dungeon and raid boss encounters.",
+   "stars": 2,
+   "updated": "2026-04-22T00:19:42Z",
+   "version": "3.6.1",
+   "games": [
+    "retail"
+   ],
+   "flavors": {
+    "mainline": [
+     120001,
+     120005
+    ]
+   }
+  },
+  {
    "repo": "arcane-wizard-dev/Expositum",
    "name": "Expositum",
    "description": "This is a World of Warcraft addon that makes item tooltips more informative.",
@@ -6016,8 +6020,8 @@
    "name": "bgnext",
    "description": "BGNext：基于 BGLite 2.4.0 的非官方社区维护与原创增强项目",
    "stars": 1,
-   "updated": "2026-12-10T16:25:30Z",
-   "version": "v0.8.32",
+   "updated": "2026-12-11T13:12:32Z",
+   "version": "v0.8.33",
    "games": [
     "forever"
    ],
@@ -6328,8 +6332,8 @@
    "name": "forever-shortroyalty",
    "description": "Short Royalty: a World of Warcraft: Forever addon for our guild. Browse guildmates' gear, talents, professions and recipes in game, find crafters, level your professions with Forever's own skill-up data, and plan reagents with a shopping list. Shares data only over the guild addon channel.",
    "stars": 1,
-   "updated": "2026-12-10T15:33:30Z",
-   "version": "v0.18.24",
+   "updated": "2026-12-11T10:22:00Z",
+   "version": "v0.18.25",
    "games": [
     "forever"
    ],
@@ -6344,8 +6348,8 @@
    "name": "ForeverNet",
    "description": "Professions, cooperative crafting, and item requests for World of Warcraft: Forever",
    "stars": 1,
-   "updated": "2026-11-06T15:35:18Z",
-   "version": "v1.3.0",
+   "updated": "2026-12-11T13:39:11Z",
+   "version": "v1.3.1",
    "games": [
     "forever"
    ],
@@ -6361,8 +6365,8 @@
    "name": "FullManaForever",
    "description": "Mana addon for World of Warcraft: Forever (WoW Forever, Classic+): the right mana potion, rune, mana gem or own mana spell lights up when it is ready and fits your missing mana. Mana bar with the five-second rule, live regen, time to full mana and low mana alerts for your party. 9 languages.",
    "stars": 1,
-   "updated": "2026-12-10T06:11:52Z",
-   "version": "v1.0.3",
+   "updated": "2026-12-11T06:42:17Z",
+   "version": "v1.0.5",
    "games": [
     "forever"
    ],
@@ -6633,8 +6637,8 @@
    "name": "MidnightHelper",
    "description": "A free World of Warcraft addon that explains why, not just what: weekly planning, Great Vault advice, Delves coaching, a beginner professions course and a class keybind coach. Seven languages built in, no dependencies.",
    "stars": 1,
-   "updated": "2026-12-08T20:04:52Z",
-   "version": "v5.18.4",
+   "updated": "2026-12-10T21:08:05Z",
+   "version": "v5.18.5",
    "games": [
     "forever",
     "retail"
@@ -6719,8 +6723,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 1,
-   "updated": "2026-12-10T19:16:44Z",
-   "version": "v2.4.100",
+   "updated": "2026-12-11T19:44:13Z",
+   "version": "v2.5.1",
    "games": [
     "classic",
     "forever",
@@ -7318,10 +7322,10 @@
   {
    "repo": "javiergusart/hold-the-pull",
    "name": "hold-the-pull",
-   "description": "Drinking? Hold the pull. A lightweight WoW Forever addon that tells your group to wait while the healer drinks.",
+   "description": "Hold the Pull lets your WoW Forever group know when you stop to eat or drink and when your break ends. Everyone can read the alerts in group chat. Groupmates who also use the addon can see a banner with your name.",
    "stars": 0,
-   "updated": "2026-12-10T05:37:56Z",
-   "version": "v1.1.0",
+   "updated": "2026-12-11T18:02:54Z",
+   "version": "v1.2.0",
    "games": [
     "forever"
    ],
