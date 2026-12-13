@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:42:17+00:00",
+ "generated": "2026-12-13T19:08:51+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
@@ -34,8 +34,8 @@
    "name": "Questie",
    "description": "Questie: The WoW Classic quest helper",
    "stars": 1187,
-   "updated": "2026-12-10T14:24:46Z",
-   "version": "bundle/v12.19.1+v1.1.13",
+   "updated": "2026-12-12T20:34:26Z",
+   "version": "bundle/v12.20.0+v1.1.14",
    "games": [
     "classic",
     "forever"
@@ -65,8 +65,8 @@
    "name": "DeadlyBossMods",
    "description": "The ultimate encounter helper to give you fight info that's easy to process at a glance. DBM aims to focus on what's happening to you, and what YOU need to do about it.",
    "stars": 284,
-   "updated": "2026-12-12T06:40:28Z",
-   "version": "12.1.28",
+   "updated": "2026-12-13T02:07:15Z",
+   "version": "12.1.29",
    "games": [
     "classic",
     "forever",
@@ -234,8 +234,8 @@
    "name": "LittleWigs",
    "description": "Boss warnings for 5-man dungeons & scenarios.",
    "stars": 116,
-   "updated": "2026-12-09T19:19:33Z",
-   "version": "v12.1.30",
+   "updated": "2026-12-13T02:47:43Z",
+   "version": "v12.1.31",
    "games": [
     "classic",
     "forever",
@@ -714,8 +714,8 @@
    "name": "BugSack",
    "description": "A simple display for collected errors in World of Warcraft.",
    "stars": 48,
-   "updated": "2026-12-11T13:25:33Z",
-   "version": "v12.1.12",
+   "updated": "2026-12-13T04:46:34Z",
+   "version": "v12.1.13",
    "games": [
     "classic",
     "forever",
@@ -831,8 +831,8 @@
    "name": "raiderio-addon",
    "description": "RaiderIO AddOn",
    "stars": 44,
-   "updated": "2026-12-12T07:24:25Z",
-   "version": "v202612120600",
+   "updated": "2026-12-13T07:57:17Z",
+   "version": "v202612130600",
    "games": [
     "retail"
    ],
@@ -899,8 +899,8 @@
    "name": "Capping",
    "description": "Battleground timers and other PvP features.",
    "stars": 36,
-   "updated": "2026-12-12T09:26:18Z",
-   "version": "v12.1.28",
+   "updated": "2026-12-12T21:45:45Z",
+   "version": "v12.1.29",
    "games": [
     "classic",
     "forever",
@@ -977,8 +977,8 @@
    "name": "DBM-Dungeons",
    "description": "This mod will add support for 5 man Dungeons and World Events, spanning Classic all the way to Dragonflight, to Deadly Boss Mods (DBM).",
    "stars": 34,
-   "updated": "2026-12-09T04:50:09Z",
-   "version": "r274",
+   "updated": "2026-12-13T02:09:18Z",
+   "version": "r275",
    "games": [
     "classic",
     "forever",
@@ -1384,8 +1384,8 @@
    "name": "LibEditMode",
    "description": "Library that allows integration with the Edit Mode",
    "stars": 23,
-   "updated": "2026-11-03T15:23:56Z",
-   "version": "19",
+   "updated": "2026-12-13T13:45:18Z",
+   "version": "20",
    "games": [
     "classic",
     "forever",
@@ -1399,8 +1399,8 @@
      16001
     ],
     "mainline": [
-     120105,
-     120107
+     120107,
+     120200
     ],
     "mists": [
      50504
@@ -1660,8 +1660,8 @@
    "name": "twinmap-forever",
    "description": "An interactive map of World of Warcraft: Forever for your second screen, with your position in real time.",
    "stars": 18,
-   "updated": "2026-12-10T00:42:17Z",
-   "version": "v1.8.0",
+   "updated": "2026-12-12T22:53:01Z",
+   "version": "v1.9.0",
    "games": [
     "forever"
    ],
@@ -1852,6 +1852,26 @@
    }
   },
   {
+   "repo": "DanderBot/DandersFrames",
+   "name": "DandersFrames",
+   "description": "Customizable party and raid frame addon for World of Warcraft",
+   "stars": 15,
+   "updated": "2026-12-12T11:40:49Z",
+   "version": "v6.3.0",
+   "games": [
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120107
+    ]
+   }
+  },
+  {
    "repo": "mooreatv/DynamicBoxer",
    "name": "DynamicBoxer",
    "description": "Multiboxing with dynamic teams wow addon",
@@ -1903,8 +1923,8 @@
    "name": "ImprovedForever",
    "description": "WoW Forever addon: quality-of-life tweaks for playing with a gamepad (wheels, touchpad, vibration, button overrides)",
    "stars": 15,
-   "updated": "2026-12-11T13:49:51Z",
-   "version": "Core-v0.21.3",
+   "updated": "2026-12-12T23:17:13Z",
+   "version": "Vibration-v0.7.1",
    "games": [
     "forever"
    ],
@@ -1952,8 +1972,8 @@
    "name": "shortest-path-forever",
    "description": "The fastest way anywhere in WoW: Forever: walks, flight paths, boats, zeppelins, lifts, the tram and portals, guided turn by turn",
    "stars": 15,
-   "updated": "2026-12-12T10:24:21Z",
-   "version": "v1.59.1",
+   "updated": "2026-12-13T05:07:10Z",
+   "version": "v1.59.2",
    "games": [
     "forever"
    ],
@@ -2026,26 +2046,6 @@
    }
   },
   {
-   "repo": "DanderBot/DandersFrames",
-   "name": "DandersFrames",
-   "description": "Customizable party and raid frame addon for World of Warcraft",
-   "stars": 14,
-   "updated": "2026-12-12T11:40:49Z",
-   "version": "v6.3.0",
-   "games": [
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120107
-    ]
-   }
-  },
-  {
    "repo": "1onar/KeyUI",
    "name": "KeyUI",
    "description": "World of Warcraft addon that visualizes and manages keyboard, mouse and controller key configurations.",
@@ -2114,8 +2114,8 @@
    "name": "DBM-Vanilla",
    "description": "Deadly Boss Mods (DBM) - Vanilla and Season of Discovery mods (Classic and Retail)",
    "stars": 13,
-   "updated": "2026-12-12T06:42:46Z",
-   "version": "r841",
+   "updated": "2026-12-13T18:48:35Z",
+   "version": "r843",
    "games": [
     "classic",
     "forever",
@@ -2154,8 +2154,8 @@
    "name": "EasyControllerWowForever",
    "description": "Play WoW Forever comfortably with a gamepad: a chat keyboard with word prediction, extra functions on back paddles and free buttons, and quest items you can't sell by mistake.",
    "stars": 13,
-   "updated": "2026-12-01T17:24:20Z",
-   "version": "v1.28.1",
+   "updated": "2026-12-13T16:05:53Z",
+   "version": "v1.28.3",
    "games": [
     "forever"
    ],
@@ -2580,8 +2580,8 @@
    "name": "CaerdonWardrobe",
    "description": "",
    "stars": 9,
-   "updated": "2026-11-27T20:38:09Z",
-   "version": "v6.2.0",
+   "updated": "2026-12-13T09:32:01Z",
+   "version": "v7.0.1",
    "games": [
     "forever",
     "retail"
@@ -2889,8 +2889,8 @@
    "name": "super-tweaks",
    "description": "Opinionated and highly optimized quality-of-life tweaks for WoW Forever in one neat package.",
    "stars": 8,
-   "updated": "2026-12-09T19:34:25Z",
-   "version": "v6.3.0",
+   "updated": "2026-12-12T20:13:25Z",
+   "version": "v6.4.0",
    "games": [
     "forever"
    ],
@@ -3005,16 +3005,16 @@
    "name": "BonusRollPreview",
    "description": "Easily see what the bonus loot roll can yield",
    "stars": 7,
-   "updated": "2026-06-13T17:38:23Z",
-   "version": "120000.54-Release",
+   "updated": "2026-12-13T10:02:56Z",
+   "version": "120107.55-Release",
    "games": [
     "classic",
     "retail"
    ],
    "flavors": {
     "mainline": [
-     120005,
-     120007
+     120107,
+     120200
     ],
     "mists": [
      50504
@@ -3026,8 +3026,8 @@
    "name": "BuffReminders",
    "description": "Track missing buffs at a glance",
    "stars": 7,
-   "updated": "2026-12-10T17:41:09Z",
-   "version": "v7.2.9",
+   "updated": "2026-12-12T21:26:18Z",
+   "version": "v7.3.0",
    "games": [
     "forever",
     "retail"
@@ -3083,6 +3083,22 @@
      120007,
      120100,
      120105
+    ]
+   }
+  },
+  {
+   "repo": "thewoolfi/ForeverTrading",
+   "name": "ForeverTrading",
+   "description": "Exchange-style trading terminal for the WoW Forever auction house: price and profit charts, order books, craft profitability and buy/sell signals.",
+   "stars": 7,
+   "updated": "2026-12-11T11:17:35Z",
+   "version": "v1.1.5",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
     ]
    }
   },
@@ -3301,22 +3317,6 @@
     ],
     "wrath": [
      30405
-    ]
-   }
-  },
-  {
-   "repo": "thewoolfi/ForeverTrading",
-   "name": "ForeverTrading",
-   "description": "Exchange-style trading terminal for the WoW Forever auction house: price and profit charts, order books, craft profitability and buy/sell signals.",
-   "stars": 6,
-   "updated": "2026-12-11T11:17:35Z",
-   "version": "v1.1.5",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
     ]
    }
   },
@@ -3619,8 +3619,8 @@
    "name": "goldwright-addon",
    "description": "Goldwright: auction house prices for WoW Forever. The add-on's source, and the place to report bugs.",
    "stars": 5,
-   "updated": "2026-12-11T04:30:30Z",
-   "version": "v0.7.15",
+   "updated": "2026-12-12T23:20:24Z",
+   "version": "v0.7.16",
    "games": [
     "forever"
    ],
@@ -4091,23 +4091,6 @@
    }
   },
   {
-   "repo": "Everloot/everloot",
-   "name": "everloot",
-   "description": "Player-built database and tools for WoW: Forever: the in-game addon, everloot.app, the desktop app and the MCP server. AGPL-3.0 code, CC BY-SA 4.0 data.",
-   "stars": 4,
-   "updated": "2026-12-12T09:30:53Z",
-   "version": "addon-v0.3.45",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
-  },
-  {
    "repo": "Darth-Pie/ForeverSettings",
    "name": "ForeverSettings",
    "description": "Finds good graphics settings for your PC and keeps them. An addon for WoW Forever.",
@@ -4384,6 +4367,39 @@
    }
   },
   {
+   "repo": "cjber/skillup-forever",
+   "name": "skillup-forever",
+   "description": "Classic profession-levelling numbers (required skill, thresholds, skill-up chance) in WoW: Forever's Professions window",
+   "stars": 4,
+   "updated": "2026-12-13T05:47:31Z",
+   "version": "v1.22.4",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   }
+  },
+  {
+   "repo": "Zudryx/Tactara",
+   "name": "Tactara",
+   "description": "One-button rotations and a next-spell helper for every class in WoW Forever. You press every key.",
+   "stars": 4,
+   "updated": "2026-12-09T13:26:38Z",
+   "version": "v0.19.7",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
    "repo": "cybertk/WeeklyRewards",
    "name": "WeeklyRewards",
    "description": "WoW addon for keeping track of the weekly rewards progress accross all your characters.",
@@ -4396,36 +4412,6 @@
    "flavors": {
     "mainline": [
      120107
-    ]
-   }
-  },
-  {
-   "repo": "nrpieper/wow-misspelled",
-   "name": "wow-misspelled",
-   "description": "World of Warcraft addon: Misspelled is a chat spell-checker addon. Misspelled watches the chat messages you type, highlighting any misspellings and offering suggestions for any misspelled words it finds.",
-   "stars": 4,
-   "updated": "2026-01-25T18:24:16Z",
-   "version": "1.20.0",
-   "games": [
-    "classic",
-    "retail"
-   ],
-   "flavors": {
-    "cata": [
-     40402
-    ],
-    "classic": [
-     11508
-    ],
-    "mainline": [
-     120000,
-     120001
-    ],
-    "mists": [
-     50503
-    ],
-    "wrath": [
-     30405
     ]
    }
   },
@@ -4771,8 +4757,8 @@
    "name": "Lyorune",
    "description": "Healing frames for WoW Forever: click-casting at the rank you choose, live incoming heals and heals over time on the bar, missing buffs, dispels, healer mana, and a living test mode where your clicks cast your real spells. Every feature optional, in English and French.",
    "stars": 3,
-   "updated": "2026-12-12T01:41:59Z",
-   "version": "v1.67.1",
+   "updated": "2026-12-13T00:55:21Z",
+   "version": "v1.67.3",
    "games": [
     "forever"
    ],
@@ -4904,8 +4890,8 @@
    "name": "Memento",
    "description": "This is a World of Warcraft addon that automatically takes screenshots of selected gameplay moments.",
    "stars": 3,
-   "updated": "2026-12-07T13:44:20Z",
-   "version": "v2.55",
+   "updated": "2026-12-13T13:12:42Z",
+   "version": "v2.56",
    "games": [
     "classic",
     "forever",
@@ -5076,8 +5062,8 @@
    "name": "Aurarium",
    "description": "This is a World of Warcraft addon that tracks gold and currencies across characters.",
    "stars": 2,
-   "updated": "2026-12-07T13:44:18Z",
-   "version": "v2.54",
+   "updated": "2026-12-13T13:12:52Z",
+   "version": "v2.55",
    "games": [
     "classic",
     "forever",
@@ -5324,8 +5310,8 @@
    "name": "Expositum",
    "description": "This is a World of Warcraft addon that makes item tooltips more informative.",
    "stars": 2,
-   "updated": "2026-12-07T13:44:15Z",
-   "version": "v2.48",
+   "updated": "2026-12-13T13:12:59Z",
+   "version": "v2.49",
    "games": [
     "classic",
     "forever",
@@ -5390,8 +5376,8 @@
    "name": "Horatum",
    "description": "This is a World of Warcraft addon that records the duration and results of supported boss encounters.",
    "stars": 2,
-   "updated": "2026-12-07T13:44:24Z",
-   "version": "v2.51",
+   "updated": "2026-12-13T13:12:49Z",
+   "version": "v2.52",
    "games": [
     "forever",
     "retail"
@@ -5429,8 +5415,8 @@
    "name": "Library",
    "description": "This is a World of Warcraft addon that provides the shared foundation for all Arcane Wizard addons.",
    "stars": 2,
-   "updated": "2026-12-07T13:44:23Z",
-   "version": "v1.61",
+   "updated": "2026-12-13T13:12:52Z",
+   "version": "v1.62",
    "games": [
     "classic",
     "forever",
@@ -5608,8 +5594,8 @@
    "name": "Percursus",
    "description": "This is a World of Warcraft addon that tracks times in supported races, including Skyriding, Skyrocketing, and Breakneck (D.R.I.V.E.).",
    "stars": 2,
-   "updated": "2026-12-07T13:44:21Z",
-   "version": "v2.51",
+   "updated": "2026-12-13T13:12:50Z",
+   "version": "v2.52",
    "games": [
     "retail"
    ],
@@ -5985,8 +5971,8 @@
    "name": "bgnext",
    "description": "BGNext：基于 BGLite 2.4.0 的非官方社区维护与原创增强项目",
    "stars": 1,
-   "updated": "2026-12-11T13:12:32Z",
-   "version": "v0.8.33",
+   "updated": "2026-12-13T03:59:55Z",
+   "version": "v0.8.34",
    "games": [
     "forever"
    ],
@@ -6297,8 +6283,8 @@
    "name": "forever-shortroyalty",
    "description": "Short Royalty: a World of Warcraft: Forever addon for our guild. Browse guildmates' gear, talents, professions and recipes in game, find crafters, level your professions with Forever's own skill-up data, and plan reagents with a shopping list. Shares data only over the guild addon channel.",
    "stars": 1,
-   "updated": "2026-12-12T05:58:36Z",
-   "version": "v0.18.26",
+   "updated": "2026-12-13T13:27:57Z",
+   "version": "v0.18.29",
    "games": [
     "forever"
    ],
@@ -6330,8 +6316,8 @@
    "name": "FullManaForever",
    "description": "Mana addon for World of Warcraft: Forever (WoW Forever, Classic+): the right mana potion, rune, mana gem or own mana spell lights up when it is ready and fits your missing mana. Mana bar with the five-second rule, live regen, time to full mana and low mana alerts for your party. 9 languages.",
    "stars": 1,
-   "updated": "2026-12-11T06:42:17Z",
-   "version": "v1.0.5",
+   "updated": "2026-12-13T12:47:19Z",
+   "version": "v1.0.6",
    "games": [
     "forever"
    ],
@@ -6566,8 +6552,8 @@
    "name": "MidnightHelper",
    "description": "A free World of Warcraft addon that explains why, not just what: weekly planning, Great Vault advice, Delves coaching, a beginner professions course and a class keybind coach. Seven languages built in, no dependencies.",
    "stars": 1,
-   "updated": "2026-12-10T21:08:05Z",
-   "version": "v5.18.5",
+   "updated": "2026-12-12T20:26:35Z",
+   "version": "v5.19.0",
    "games": [
     "forever",
     "retail"
@@ -6719,8 +6705,8 @@
    "name": "ProfessionsForever",
    "description": "A replacement professions window for WoW: Forever that knows your bags, bank, mail and alts, with a crafting queue, a shopping list that follows it, Disenchanting Mode, and optional navigation to vendors, trainers and bankers.  https://www.curseforge.com/wow/addons/professionsforever",
    "stars": 1,
-   "updated": "2026-12-10T16:59:25Z",
-   "version": "v0.11.1",
+   "updated": "2026-12-12T23:29:31Z",
+   "version": "v0.11.2",
    "games": [
     "forever"
    ],
@@ -7268,10 +7254,10 @@
   {
    "repo": "javiergusart/hold-the-pull",
    "name": "hold-the-pull",
-   "description": "Hold the Pull lets your WoW Forever group know when you stop to eat or drink and when your break ends. Everyone can read the alerts in group chat. Groupmates who also use the addon can see a banner with your name.",
+   "description": "A WoW Forever addon that automatically asks your tank and party to wait while you eat or drink, then tells them when you're ready. Groupmates with the addon also see a banner.",
    "stars": 0,
-   "updated": "2026-12-12T18:18:19Z",
-   "version": "v1.2.1",
+   "updated": "2026-12-13T17:09:49Z",
+   "version": "v1.2.2",
    "games": [
     "forever"
    ],
