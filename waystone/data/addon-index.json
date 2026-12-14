@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:08:51+00:00",
+ "generated": "2026-12-14T20:56:31+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
@@ -105,8 +105,8 @@
    "name": "BigWigs",
    "description": "Modular and lightweight approach to providing you with the tools you need to beat any boss encounter.",
    "stars": 279,
-   "updated": "2026-12-11T07:25:55Z",
-   "version": "v430.1",
+   "updated": "2026-12-14T08:12:48Z",
+   "version": "v431.1",
    "games": [
     "classic",
     "forever",
@@ -234,8 +234,8 @@
    "name": "LittleWigs",
    "description": "Boss warnings for 5-man dungeons & scenarios.",
    "stars": 116,
-   "updated": "2026-12-13T02:47:43Z",
-   "version": "v12.1.31",
+   "updated": "2026-12-14T00:09:53Z",
+   "version": "v12.1.32",
    "games": [
     "classic",
     "forever",
@@ -337,9 +337,9 @@
    "repo": "RealUI/RealUI",
    "name": "RealUI",
    "description": "A minimalistic UI for World of Warcraft designed to be functional, yet also efficient and elegant.",
-   "stars": 86,
-   "updated": "2026-12-12T00:57:17Z",
-   "version": "4.3.2",
+   "stars": 87,
+   "updated": "2026-12-13T22:13:17Z",
+   "version": "4.3.3",
    "games": [
     "forever",
     "retail"
@@ -831,8 +831,8 @@
    "name": "raiderio-addon",
    "description": "RaiderIO AddOn",
    "stars": 44,
-   "updated": "2026-12-13T07:57:17Z",
-   "version": "v202612130600",
+   "updated": "2026-12-14T07:44:10Z",
+   "version": "v202612140600",
    "games": [
     "retail"
    ],
@@ -1087,8 +1087,8 @@
    "name": "ls_Toasts",
    "description": "Development repository for LS: Toasts",
    "stars": 30,
-   "updated": "2026-11-28T16:23:46Z",
-   "version": "120105.08",
+   "updated": "2026-12-14T11:41:24Z",
+   "version": "120107.01",
    "games": [
     "forever"
    ],
@@ -1430,18 +1430,14 @@
    "name": "RCLootCouncil2",
    "description": "RCLootCouncil - addon for World of Warcraft",
    "stars": 23,
-   "updated": "2026-12-09T15:09:52Z",
-   "version": "3.26.2",
+   "updated": "2026-12-14T18:19:28Z",
+   "version": "3.26.3",
    "games": [
-    "forever",
-    "retail"
+    "forever"
    ],
    "flavors": {
     "forever": [
      16001
-    ],
-    "mainline": [
-     120107
     ]
    }
   },
@@ -1923,8 +1919,8 @@
    "name": "ImprovedForever",
    "description": "WoW Forever addon: quality-of-life tweaks for playing with a gamepad (wheels, touchpad, vibration, button overrides)",
    "stars": 15,
-   "updated": "2026-12-12T23:17:13Z",
-   "version": "Vibration-v0.7.1",
+   "updated": "2026-12-14T06:33:46Z",
+   "version": "Auction-v0.12.0",
    "games": [
     "forever"
    ],
@@ -1972,8 +1968,8 @@
    "name": "shortest-path-forever",
    "description": "The fastest way anywhere in WoW: Forever: walks, flight paths, boats, zeppelins, lifts, the tram and portals, guided turn by turn",
    "stars": 15,
-   "updated": "2026-12-13T05:07:10Z",
-   "version": "v1.59.2",
+   "updated": "2026-12-14T16:46:31Z",
+   "version": "v1.59.4",
    "games": [
     "forever"
    ],
@@ -2114,8 +2110,8 @@
    "name": "DBM-Vanilla",
    "description": "Deadly Boss Mods (DBM) - Vanilla and Season of Discovery mods (Classic and Retail)",
    "stars": 13,
-   "updated": "2026-12-13T18:48:35Z",
-   "version": "r843",
+   "updated": "2026-12-13T23:56:50Z",
+   "version": "r844",
    "games": [
     "classic",
     "forever",
@@ -2154,8 +2150,8 @@
    "name": "EasyControllerWowForever",
    "description": "Play WoW Forever comfortably with a gamepad: a chat keyboard with word prediction, extra functions on back paddles and free buttons, and quest items you can't sell by mistake.",
    "stars": 13,
-   "updated": "2026-12-13T16:05:53Z",
-   "version": "v1.28.3",
+   "updated": "2026-12-14T09:40:07Z",
+   "version": "v1.28.4",
    "games": [
     "forever"
    ],
@@ -2402,8 +2398,8 @@
    "name": "Transcriptor",
    "description": "Logging utility for boss encounters.",
    "stars": 11,
-   "updated": "2026-12-12T14:07:27Z",
-   "version": "v12.1.8",
+   "updated": "2026-12-13T23:22:33Z",
+   "version": "v12.1.10",
    "games": [
     "classic",
     "forever",
@@ -2889,8 +2885,8 @@
    "name": "super-tweaks",
    "description": "Opinionated and highly optimized quality-of-life tweaks for WoW Forever in one neat package.",
    "stars": 8,
-   "updated": "2026-12-12T20:13:25Z",
-   "version": "v6.4.0",
+   "updated": "2026-12-14T03:39:06Z",
+   "version": "v6.5.0",
    "games": [
     "forever"
    ],
@@ -3026,8 +3022,8 @@
    "name": "BuffReminders",
    "description": "Track missing buffs at a glance",
    "stars": 7,
-   "updated": "2026-12-12T21:26:18Z",
-   "version": "v7.3.0",
+   "updated": "2026-12-14T17:56:53Z",
+   "version": "v7.3.3",
    "games": [
     "forever",
     "retail"
@@ -3263,8 +3259,8 @@
    "name": "CompassHUD",
    "description": "A configurable compass strip showing player's heading along with questmarkers including distance and time to arive.",
    "stars": 6,
-   "updated": "2026-12-11T18:15:35Z",
-   "version": "v2.5.0",
+   "updated": "2026-12-14T06:54:52Z",
+   "version": "v2.6.0",
    "games": [
     "forever"
    ],
@@ -4371,8 +4367,8 @@
    "name": "skillup-forever",
    "description": "Classic profession-levelling numbers (required skill, thresholds, skill-up chance) in WoW: Forever's Professions window",
    "stars": 4,
-   "updated": "2026-12-13T05:47:31Z",
-   "version": "v1.22.4",
+   "updated": "2026-12-14T10:59:14Z",
+   "version": "v1.23.1",
    "games": [
     "forever"
    ],
@@ -4381,23 +4377,6 @@
      16001
     ]
    }
-  },
-  {
-   "repo": "Zudryx/Tactara",
-   "name": "Tactara",
-   "description": "One-button rotations and a next-spell helper for every class in WoW Forever. You press every key.",
-   "stars": 4,
-   "updated": "2026-12-09T13:26:38Z",
-   "version": "v0.19.7",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
   },
   {
    "repo": "cybertk/WeeklyRewards",
@@ -4412,6 +4391,36 @@
    "flavors": {
     "mainline": [
      120107
+    ]
+   }
+  },
+  {
+   "repo": "nrpieper/wow-misspelled",
+   "name": "wow-misspelled",
+   "description": "World of Warcraft addon: Misspelled is a chat spell-checker addon. Misspelled watches the chat messages you type, highlighting any misspellings and offering suggestions for any misspelled words it finds.",
+   "stars": 4,
+   "updated": "2026-01-25T18:24:16Z",
+   "version": "1.20.0",
+   "games": [
+    "classic",
+    "retail"
+   ],
+   "flavors": {
+    "cata": [
+     40402
+    ],
+    "classic": [
+     11508
+    ],
+    "mainline": [
+     120000,
+     120001
+    ],
+    "mists": [
+     50503
+    ],
+    "wrath": [
+     30405
     ]
    }
   },
@@ -4436,8 +4445,8 @@
    "name": "AddUI",
    "description": "",
    "stars": 3,
-   "updated": "2026-12-05T00:27:59Z",
-   "version": "20261205",
+   "updated": "2026-12-14T19:57:43Z",
+   "version": "20261215",
    "games": [
     "forever",
     "retail"
@@ -4755,10 +4764,10 @@
   {
    "repo": "BellaHealFr/Lyorune",
    "name": "Lyorune",
-   "description": "Healing frames for WoW Forever: click-casting at the rank you choose, live incoming heals and heals over time on the bar, missing buffs, dispels, healer mana, and a living test mode where your clicks cast your real spells. Every feature optional, in English and French.",
+   "description": "Healing frames for WoW Forever: click-casting at the rank you choose, live incoming heals and heals over time on the bar, icons laid out without overlap in every cell shape, missing buffs for your class and spec, dispels, healer mana, and a living test mode where your clicks cast your real spells. Every feature optional, in English and French.",
    "stars": 3,
-   "updated": "2026-12-13T00:55:21Z",
-   "version": "v1.67.3",
+   "updated": "2026-12-13T22:36:01Z",
+   "version": "v1.68.1",
    "games": [
     "forever"
    ],
@@ -4918,10 +4927,10 @@
   {
    "repo": "Jordinarily/murgle",
    "name": "murgle",
-   "description": "Lightweight, native-first QoL addon for WoW Forever: zero libraries, zero polling, taint-safe UI cleanup, smart automation, sound mutes, and CVar graphics tuning.",
+   "description": "Zero-library, zero-polling WoW Forever QoL addon: Blizzard-native UI cleanup, persistent micro/bag bar hiding, single-gossip & quest automation, raid/graphics CVar tuning, and selective sound mutes.",
    "stars": 3,
-   "updated": "2026-12-06T23:52:46Z",
-   "version": "v1.4.5",
+   "updated": "2026-12-14T12:29:24Z",
+   "version": "v1.4.6",
    "games": [
     "forever"
    ],
@@ -5022,8 +5031,8 @@
    "name": "TinyTooltip-Retrofit",
    "description": "",
    "stars": 3,
-   "updated": "2026-12-07T18:43:26Z",
-   "version": "5.5.4.2",
+   "updated": "2026-12-14T03:28:38Z",
+   "version": "5.5.4.3",
    "games": [
     "forever"
    ],
@@ -5649,8 +5658,8 @@
    "name": "PlateColor",
    "description": "魔兽世界姓名板插件",
    "stars": 2,
-   "updated": "2026-12-05T00:28:52Z",
-   "version": "20261205",
+   "updated": "2026-12-14T19:57:51Z",
+   "version": "20261215",
    "games": [
     "classic",
     "forever",
@@ -5971,8 +5980,8 @@
    "name": "bgnext",
    "description": "BGNext：基于 BGLite 2.4.0 的非官方社区维护与原创增强项目",
    "stars": 1,
-   "updated": "2026-12-13T03:59:55Z",
-   "version": "v0.8.34",
+   "updated": "2026-12-14T15:52:48Z",
+   "version": "v0.8.37",
    "games": [
     "forever"
    ],
@@ -6283,8 +6292,8 @@
    "name": "forever-shortroyalty",
    "description": "Short Royalty: a World of Warcraft: Forever addon for our guild. Browse guildmates' gear, talents, professions and recipes in game, find crafters, level your professions with Forever's own skill-up data, and plan reagents with a shopping list. Shares data only over the guild addon channel.",
    "stars": 1,
-   "updated": "2026-12-13T13:27:57Z",
-   "version": "v0.18.29",
+   "updated": "2026-12-14T16:11:32Z",
+   "version": "v0.18.36",
    "games": [
     "forever"
    ],
@@ -6638,8 +6647,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 1,
-   "updated": "2026-12-11T19:44:13Z",
-   "version": "v2.5.1",
+   "updated": "2026-12-14T19:25:42Z",
+   "version": "v2.5.3",
    "games": [
     "classic",
     "forever",
@@ -6766,8 +6775,8 @@
    "name": "SlimARK-UI",
    "description": "A slim World of Warcraft UI for Retail (Midnight, 12.x) and WoW Forever, built from scratch on oUF.",
    "stars": 1,
-   "updated": "2026-12-02T12:02:54Z",
-   "version": "v3.2.4",
+   "updated": "2026-12-14T18:15:07Z",
+   "version": "v3.2.5",
    "games": [
     "forever"
    ],
@@ -7201,6 +7210,22 @@
     ]
    },
    "source": "toc"
+  },
+  {
+   "repo": "thewoolfi/ForeverChatBar",
+   "name": "ForeverChatBar",
+   "description": "One-click chat buttons for World of Warcraft: Forever (Say, Party, Guild, whispers, channels), in the spirit of the classic ChatBar.",
+   "stars": 0,
+   "updated": "2026-12-14T12:37:16Z",
+   "version": "v1.0.0",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   }
   },
   {
    "repo": "jamespanter/GladiatorShuffleBlitzWinsTracker",
