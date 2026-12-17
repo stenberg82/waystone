@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T15:27:44+00:00",
+ "generated": "2026-12-17T11:00:00+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
@@ -34,8 +34,8 @@
    "name": "Questie",
    "description": "Questie: The WoW Classic quest helper",
    "stars": 1187,
-   "updated": "2026-12-12T20:34:26Z",
-   "version": "bundle/v12.20.0+v1.1.14",
+   "updated": "2026-12-16T21:48:31Z",
+   "version": "bundle/v12.21.0+v1.1.15",
    "games": [
     "classic",
     "forever"
@@ -831,8 +831,8 @@
    "name": "raiderio-addon",
    "description": "RaiderIO AddOn",
    "stars": 44,
-   "updated": "2026-12-15T07:24:35Z",
-   "version": "v202612150600",
+   "updated": "2026-12-17T07:26:04Z",
+   "version": "v202612170600",
    "games": [
     "retail"
    ],
@@ -1726,8 +1726,8 @@
    "name": "XLoot",
    "description": "World of Warcraft addon enhancing loot related functionality",
    "stars": 17,
-   "updated": "2026-12-12T18:40:35Z",
-   "version": "12.26.1",
+   "updated": "2026-12-16T23:59:33Z",
+   "version": "12.26.2",
    "games": [
     "classic",
     "forever",
@@ -1849,6 +1849,22 @@
    }
   },
   {
+   "repo": "cjber/shortest-path-forever",
+   "name": "shortest-path-forever",
+   "description": "The fastest way anywhere in WoW: Forever: walks, flight paths, boats, zeppelins, lifts, the tram and portals, guided turn by turn",
+   "stars": 16,
+   "updated": "2026-12-15T15:39:51Z",
+   "version": "v1.59.5",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   }
+  },
+  {
    "repo": "DanderBot/DandersFrames",
    "name": "DandersFrames",
    "description": "Customizable party and raid frame addon for World of Warcraft",
@@ -1961,22 +1977,6 @@
     ],
     "mists": [
      50504
-    ]
-   }
-  },
-  {
-   "repo": "cjber/shortest-path-forever",
-   "name": "shortest-path-forever",
-   "description": "The fastest way anywhere in WoW: Forever: walks, flight paths, boats, zeppelins, lifts, the tram and portals, guided turn by turn",
-   "stars": 15,
-   "updated": "2026-12-15T15:39:51Z",
-   "version": "v1.59.5",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
     ]
    }
   },
@@ -2151,8 +2151,8 @@
    "name": "EasyControllerWowForever",
    "description": "Play WoW Forever comfortably with a gamepad: a chat keyboard with word prediction, extra functions on back paddles and free buttons, and quest items you can't sell by mistake.",
    "stars": 13,
-   "updated": "2026-12-16T13:02:41Z",
-   "version": "v1.29.0",
+   "updated": "2026-12-16T16:06:16Z",
+   "version": "v1.29.1",
    "games": [
     "forever"
    ],
@@ -2315,8 +2315,8 @@
    "name": "KeystonePolaris",
    "description": "Addon port of https://wago.io/4pHPrk9NM, and more!",
    "stars": 11,
-   "updated": "2026-12-01T23:54:50Z",
-   "version": "3.12.3",
+   "updated": "2026-12-16T22:56:12Z",
+   "version": "3.12.4",
    "games": [
     "retail"
    ],
@@ -2496,8 +2496,8 @@
    "name": "XIV_Databar-Continued",
    "description": "Continuation of XIV_Databar addon",
    "stars": 10,
-   "updated": "2026-12-01T23:45:03Z",
-   "version": "5.10.1",
+   "updated": "2026-12-16T23:31:34Z",
+   "version": "5.11",
    "games": [
     "classic",
     "forever",
@@ -2635,8 +2635,8 @@
    "name": "InteractiveWormholes",
    "description": "Shows clickable locations on the World Map when using engineering wormholes",
    "stars": 9,
-   "updated": "2026-12-02T19:21:17Z",
-   "version": "120107.89-Release",
+   "updated": "2026-12-16T18:54:29Z",
+   "version": "120107.90-Release",
    "games": [
     "forever",
     "retail"
@@ -2646,7 +2646,8 @@
      16001
     ],
     "mainline": [
-     120107
+     120107,
+     120200
     ]
    }
   },
@@ -3632,8 +3633,8 @@
    "name": "GuildGreet-Extended",
    "description": "A Greeting Addon for WoW",
    "stars": 5,
-   "updated": "2026-12-06T12:39:56Z",
-   "version": "v13.2.4",
+   "updated": "2026-12-16T17:34:51Z",
+   "version": "v13.3.1",
    "games": [
     "classic",
     "forever",
@@ -4341,29 +4342,6 @@
    }
   },
   {
-   "repo": "BrenoLudgero/Recipe_Master",
-   "name": "Recipe_Master",
-   "description": "The ultimate recipe tracking add-on for World of Warcraft",
-   "stars": 4,
-   "updated": "2026-11-14T18:07:28Z",
-   "version": "3.2.0",
-   "games": [
-    "classic",
-    "forever"
-   ],
-   "flavors": {
-    "bcc": [
-     20506
-    ],
-    "classic": [
-     11509
-    ],
-    "forever": [
-     16001
-    ]
-   }
-  },
-  {
    "repo": "cybertk/WeeklyRewards",
    "name": "WeeklyRewards",
    "description": "WoW addon for keeping track of the weekly rewards progress accross all your characters.",
@@ -4430,8 +4408,8 @@
    "name": "AddUI",
    "description": "",
    "stars": 3,
-   "updated": "2026-12-15T21:21:17Z",
-   "version": "20261216",
+   "updated": "2026-12-17T00:01:24Z",
+   "version": "20261217.1",
    "games": [
     "forever",
     "retail"
@@ -4441,7 +4419,8 @@
      16001
     ],
     "mainline": [
-     120105
+     120105,
+     120107
     ]
    }
   },
@@ -5330,6 +5309,23 @@
    }
   },
   {
+   "repo": "KesaObscura/FullManaForever",
+   "name": "FullManaForever",
+   "description": "Mana addon for World of Warcraft: Forever (WoW Forever, Classic+): the right mana potion, rune, mana gem or own mana spell lights up when it is ready and fits your missing mana. Mana bar with the five-second rule, live regen, time to full mana and low mana alerts for your party. 9 languages.",
+   "stars": 2,
+   "updated": "2026-12-16T21:38:44Z",
+   "version": "v1.1.0",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
    "repo": "Ravendwyr/HandyNotes_HallowsEnd",
    "name": "HandyNotes_HallowsEnd",
    "description": "WoW Addon - Marks the locations of Hallow's End candy buckets on the worldmap and minimap.",
@@ -5364,6 +5360,23 @@
      50504
     ]
    }
+  },
+  {
+   "repo": "adbergen/honor-log",
+   "name": "honor-log",
+   "description": "Battleground stats tracker for WoW TBC Classic Anniversary - tracks wins, losses, honor, marks, and gear goals",
+   "stars": 2,
+   "updated": "2026-12-16T20:20:27Z",
+   "version": "v2.0.0",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
   },
   {
    "repo": "arcane-wizard-dev/Horatum",
@@ -5643,8 +5656,8 @@
    "name": "PlateColor",
    "description": "魔兽世界姓名板插件",
    "stars": 2,
-   "updated": "2026-12-14T19:57:51Z",
-   "version": "20261215",
+   "updated": "2026-12-16T19:33:54Z",
+   "version": "20261217",
    "games": [
     "classic",
     "forever",
@@ -5663,7 +5676,8 @@
      120005,
      120007,
      120100,
-     120105
+     120105,
+     120107
     ],
     "titan": [
      38002
@@ -5675,15 +5689,14 @@
    "name": "QuestAutomation",
    "description": "Automation for annoying quests",
    "stars": 2,
-   "updated": "2026-06-30T16:23:52Z",
-   "version": "120000.20-Release",
+   "updated": "2026-12-16T18:56:42Z",
+   "version": "120107.21-Release",
    "games": [
     "retail"
    ],
    "flavors": {
     "mainline": [
-     120007,
-     120100
+     120107
     ]
    }
   },
@@ -5842,6 +5855,22 @@
    "flavors": {
     "mainline": [
      120007
+    ]
+   }
+  },
+  {
+   "repo": "NoM0Re/WeakAuras-MoP",
+   "name": "WeakAuras-MoP",
+   "description": "World of Warcraft addon that provides a powerful framework to display customizable graphics on your screen.",
+   "stars": 2,
+   "updated": "2026-12-16T23:57:26Z",
+   "version": "5.22.1-57b0114",
+   "games": [
+    "classic"
+   ],
+   "flavors": {
+    "mists": [
+     50408
     ]
    }
   },
@@ -6277,8 +6306,8 @@
    "name": "forever-shortroyalty",
    "description": "Short Royalty: a World of Warcraft: Forever addon for our guild. Browse guildmates' gear, talents, professions and recipes in game, find crafters, level your professions with Forever's own skill-up data, and plan reagents with a shopping list. Shares data only over the guild addon channel.",
    "stars": 1,
-   "updated": "2026-12-15T21:51:28Z",
-   "version": "v0.18.38",
+   "updated": "2026-12-16T19:58:35Z",
+   "version": "v0.18.39",
    "games": [
     "forever"
    ],
@@ -6295,23 +6324,6 @@
    "stars": 1,
    "updated": "2026-12-11T13:39:11Z",
    "version": "v1.3.1",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
-  },
-  {
-   "repo": "KesaObscura/FullManaForever",
-   "name": "FullManaForever",
-   "description": "Mana addon for World of Warcraft: Forever (WoW Forever, Classic+): the right mana potion, rune, mana gem or own mana spell lights up when it is ready and fits your missing mana. Mana bar with the five-second rule, live regen, time to full mana and low mana alerts for your party. 9 languages.",
-   "stars": 1,
-   "updated": "2026-12-13T12:47:19Z",
-   "version": "v1.0.6",
    "games": [
     "forever"
    ],
@@ -6546,8 +6558,8 @@
    "name": "MidnightHelper",
    "description": "A free World of Warcraft addon that explains why, not just what: weekly planning, Great Vault advice, Delves coaching, a beginner professions course and a class keybind coach. Seven languages built in, no dependencies.",
    "stars": 1,
-   "updated": "2026-12-12T20:26:35Z",
-   "version": "v5.19.0",
+   "updated": "2026-12-16T21:06:11Z",
+   "version": "v5.20.0",
    "games": [
     "forever",
     "retail"
@@ -6569,8 +6581,8 @@
    "name": "MoonclothForever",
    "description": "Mooncloth cooldown tracker addon for World of Warcraft: Forever (WoW Forever, Classic+): an icon on every character you play when the Tailoring cooldown is over on one of your tailors, with the tailor's name. Mooncloth timer for all your tailors and alts. 9 languages.",
    "stars": 1,
-   "updated": "2026-12-16T12:28:45Z",
-   "version": "v1.0.2",
+   "updated": "2026-12-16T19:06:47Z",
+   "version": "v1.0.3",
    "games": [
     "forever"
    ],
@@ -6649,8 +6661,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 1,
-   "updated": "2026-12-15T08:18:52Z",
-   "version": "v2.5.4",
+   "updated": "2026-12-16T19:02:39Z",
+   "version": "v2.5.5",
    "games": [
     "classic",
     "forever",
