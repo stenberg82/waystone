@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T11:00:00+00:00",
+ "generated": "2026-12-18T10:36:14+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
@@ -33,7 +33,7 @@
    "repo": "Questie/Questie",
    "name": "Questie",
    "description": "Questie: The WoW Classic quest helper",
-   "stars": 1187,
+   "stars": 1189,
    "updated": "2026-12-16T21:48:31Z",
    "version": "bundle/v12.21.0+v1.1.15",
    "games": [
@@ -105,8 +105,8 @@
    "name": "BigWigs",
    "description": "Modular and lightweight approach to providing you with the tools you need to beat any boss encounter.",
    "stars": 279,
-   "updated": "2026-12-14T08:12:48Z",
-   "version": "v431.1",
+   "updated": "2026-12-18T10:17:42Z",
+   "version": "v431.2",
    "games": [
     "classic",
     "forever",
@@ -831,8 +831,8 @@
    "name": "raiderio-addon",
    "description": "RaiderIO AddOn",
    "stars": 44,
-   "updated": "2026-12-17T07:26:04Z",
-   "version": "v202612170600",
+   "updated": "2026-12-18T07:21:32Z",
+   "version": "v202612180600",
    "games": [
     "retail"
    ],
@@ -1726,8 +1726,8 @@
    "name": "XLoot",
    "description": "World of Warcraft addon enhancing loot related functionality",
    "stars": 17,
-   "updated": "2026-12-16T23:59:33Z",
-   "version": "12.26.2",
+   "updated": "2026-12-18T01:19:02Z",
+   "version": "12.26.3",
    "games": [
     "classic",
     "forever",
@@ -1744,9 +1744,9 @@
      16001
     ],
     "mainline": [
-     120007,
-     120100,
-     120105
+     120105,
+     120107,
+     120200
     ],
     "mists": [
      50504
@@ -2047,8 +2047,8 @@
    "name": "DBM-Vanilla",
    "description": "Deadly Boss Mods (DBM) - Vanilla and Season of Discovery mods (Classic and Retail)",
    "stars": 14,
-   "updated": "2026-12-13T23:56:50Z",
-   "version": "r844",
+   "updated": "2026-12-17T23:34:54Z",
+   "version": "r845",
    "games": [
     "classic",
     "forever",
@@ -3261,8 +3261,8 @@
    "name": "CompassHUD",
    "description": "A configurable compass strip showing player's heading along with questmarkers including distance and time to arive.",
    "stars": 6,
-   "updated": "2026-12-14T06:54:52Z",
-   "version": "v2.6.0",
+   "updated": "2026-12-17T13:14:26Z",
+   "version": "v2.6.1",
    "games": [
     "forever"
    ],
@@ -3708,8 +3708,8 @@
    "name": "MelloUI",
    "description": "All-in-one UI for World of Warcraft: Forever: one clean look, a seamless world map, voiced quest givers, and frames, nameplates and bars with live designers. Quests come from Questie (install it too). Works with RestedXP, Zygor, RareScanner, HandyNotes, Clique and more. Voice pack: https://github.com/MelloCro/MelloUI/releases/tag/v0.18.3",
    "stars": 5,
-   "updated": "2026-12-16T04:28:17Z",
-   "version": "v2.1.125",
+   "updated": "2026-12-17T12:38:39Z",
+   "version": "v2.1.126",
    "games": [
     "forever"
    ],
@@ -3765,23 +3765,6 @@
      120107
     ]
    }
-  },
-  {
-   "repo": "ErorNya/AuctionCodex",
-   "name": "AuctionCodex",
-   "description": "Auction house trading assistant addon for WoW Forever: full scans, fast sniper, verified deals, posting rules, accounting and analytics.",
-   "stars": 4,
-   "updated": "2026-12-08T13:45:48Z",
-   "version": "v3.4.0",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
   },
   {
    "repo": "funkydude/BasicBuffs",
@@ -4087,6 +4070,23 @@
      30405
     ]
    }
+  },
+  {
+   "repo": "ErorNya/ForeverFlip",
+   "name": "ForeverFlip",
+   "description": "Auction house trading assistant addon for WoW Forever: full scans, fast sniper, verified deals, posting rules, accounting and analytics.",
+   "stars": 4,
+   "updated": "2026-12-08T13:45:48Z",
+   "version": "v3.4.0",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
   },
   {
    "repo": "Darth-Pie/ForeverSettings",
@@ -4728,10 +4728,10 @@
   {
    "repo": "BellaHealFr/Lyorune",
    "name": "Lyorune",
-   "description": "Healing frames for WoW Forever that stay readable at any size: click-casting at the rank you choose, missing buffs for your spec, dispels, healer mana. Every feature optional, in English and French.",
+   "description": "Healing frames for WoW Forever that stay readable at any size: click-casting at the rank you choose, a crosshair on the player your target hits, missing buffs for your spec, dispels, healer mana. Every feature optional, in English and French.",
    "stars": 3,
-   "updated": "2026-12-15T21:23:55Z",
-   "version": "v1.69.1",
+   "updated": "2026-12-18T03:19:36Z",
+   "version": "v1.70.0",
    "games": [
     "forever"
    ],
@@ -4863,8 +4863,8 @@
    "name": "Memento",
    "description": "This is a World of Warcraft addon that automatically takes screenshots of selected gameplay moments.",
    "stars": 3,
-   "updated": "2026-12-13T13:12:42Z",
-   "version": "v2.56",
+   "updated": "2026-12-17T22:33:43Z",
+   "version": "v2.57",
    "games": [
     "classic",
     "forever",
@@ -4881,7 +4881,8 @@
      16001
     ],
     "mainline": [
-     120107
+     120107,
+     120200
     ],
     "mists": [
      50504
@@ -5035,8 +5036,8 @@
    "name": "Aurarium",
    "description": "This is a World of Warcraft addon that tracks gold and currencies across characters.",
    "stars": 2,
-   "updated": "2026-12-13T13:12:52Z",
-   "version": "v2.55",
+   "updated": "2026-12-17T22:33:42Z",
+   "version": "v2.56",
    "games": [
     "classic",
     "forever",
@@ -5053,7 +5054,8 @@
      16001
     ],
     "mainline": [
-     120107
+     120107,
+     120200
     ],
     "mists": [
      50504
@@ -5153,6 +5155,23 @@
      30405
     ]
    }
+  },
+  {
+   "repo": "pitcn/bgnext",
+   "name": "bgnext",
+   "description": "BGNext：基于 BGLite 2.4.0 的非官方社区维护与原创增强项目",
+   "stars": 2,
+   "updated": "2026-12-17T18:04:27Z",
+   "version": "v0.8.39",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
   },
   {
    "repo": "BigWigsMods/BigWigs_BurningCrusade",
@@ -5283,8 +5302,8 @@
    "name": "Expositum",
    "description": "This is a World of Warcraft addon that makes item tooltips more informative.",
    "stars": 2,
-   "updated": "2026-12-13T13:12:59Z",
-   "version": "v2.49",
+   "updated": "2026-12-17T22:33:57Z",
+   "version": "v2.50",
    "games": [
     "classic",
     "forever",
@@ -5301,7 +5320,8 @@
      16001
     ],
     "mainline": [
-     120107
+     120107,
+     120200
     ],
     "mists": [
      50504
@@ -5313,14 +5333,15 @@
    "name": "FullManaForever",
    "description": "Mana addon for World of Warcraft: Forever (WoW Forever, Classic+): the right mana potion, rune, mana gem or own mana spell lights up when it is ready and fits your missing mana. Mana bar with the five-second rule, live regen, time to full mana and low mana alerts for your party. 9 languages.",
    "stars": 2,
-   "updated": "2026-12-16T21:38:44Z",
-   "version": "v1.1.0",
+   "updated": "2026-12-17T18:33:45Z",
+   "version": "v1.1.1",
    "games": [
     "forever"
    ],
    "flavors": {
     "forever": [
-     16001
+     16001,
+     16002
     ]
    },
    "source": "toc"
@@ -5383,8 +5404,8 @@
    "name": "Horatum",
    "description": "This is a World of Warcraft addon that records the duration and results of supported boss encounters.",
    "stars": 2,
-   "updated": "2026-12-13T13:12:49Z",
-   "version": "v2.52",
+   "updated": "2026-12-17T22:33:42Z",
+   "version": "v2.53",
    "games": [
     "forever",
     "retail"
@@ -5394,7 +5415,8 @@
      16001
     ],
     "mainline": [
-     120107
+     120107,
+     120200
     ]
    }
   },
@@ -5422,8 +5444,8 @@
    "name": "Library",
    "description": "This is a World of Warcraft addon that provides the shared foundation for all Arcane Wizard addons.",
    "stars": 2,
-   "updated": "2026-12-14T22:55:00Z",
-   "version": "v1.63",
+   "updated": "2026-12-17T22:33:37Z",
+   "version": "v1.64",
    "games": [
     "classic",
     "forever",
@@ -5440,7 +5462,8 @@
      16001
     ],
     "mainline": [
-     120107
+     120107,
+     120200
     ],
     "mists": [
      50504
@@ -5601,14 +5624,15 @@
    "name": "Percursus",
    "description": "This is a World of Warcraft addon that tracks times in supported races, including Skyriding, Skyrocketing, and Breakneck (D.R.I.V.E.).",
    "stars": 2,
-   "updated": "2026-12-13T13:12:50Z",
-   "version": "v2.52",
+   "updated": "2026-12-17T22:33:39Z",
+   "version": "v2.53",
    "games": [
     "retail"
    ],
    "flavors": {
     "mainline": [
-     120107
+     120107,
+     120200
     ]
    }
   },
@@ -5930,6 +5954,45 @@
    }
   },
   {
+   "repo": "SFX-WoW/AceGUI-3.0_SFX-Widgets",
+   "name": "AceGUI-3.0_SFX-Widgets",
+   "description": "Custom widgets for AceGUI-3.0 and AceConfigDialog-3.0.",
+   "stars": 1,
+   "updated": "2026-10-14T23:32:11Z",
+   "version": "12.1.5",
+   "games": [
+    "classic",
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "bcc": [
+     20506
+    ],
+    "cata": [
+     40402
+    ],
+    "classic": [
+     11509
+    ],
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120105
+    ],
+    "mists": [
+     50504
+    ],
+    "titan": [
+     38002
+    ],
+    "wrath": [
+     30405
+    ]
+   }
+  },
+  {
    "repo": "AvyAddons/AdiBags_Dragonflight_Crafting",
    "name": "AdiBags_Dragonflight_Crafting",
    "description": "Filters for Dragonflight Crafting categories in AdiBags.",
@@ -5988,23 +6051,6 @@
      30405
     ]
    }
-  },
-  {
-   "repo": "pitcn/bgnext",
-   "name": "bgnext",
-   "description": "BGNext：基于 BGLite 2.4.0 的非官方社区维护与原创增强项目",
-   "stars": 1,
-   "updated": "2026-12-16T14:55:22Z",
-   "version": "v0.8.38",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
   },
   {
    "repo": "DukulWoW/BigChatBox",
@@ -6306,8 +6352,8 @@
    "name": "forever-shortroyalty",
    "description": "Short Royalty: a World of Warcraft: Forever addon for our guild. Browse guildmates' gear, talents, professions and recipes in game, find crafters, level your professions with Forever's own skill-up data, and plan reagents with a shopping list. Shares data only over the guild addon channel.",
    "stars": 1,
-   "updated": "2026-12-16T19:58:35Z",
-   "version": "v0.18.39",
+   "updated": "2026-12-17T16:42:14Z",
+   "version": "v0.18.41",
    "games": [
     "forever"
    ],
@@ -6324,6 +6370,23 @@
    "stars": 1,
    "updated": "2026-12-11T13:39:11Z",
    "version": "v1.3.1",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
+   "repo": "Estasleyendoesto/GhostUI",
+   "name": "GhostUI",
+   "description": "Smart opacity for the stock Blizzard UI. Reduces clutter with smooth fades and event-based visibility, keeping your screen clean but functional.",
+   "stars": 1,
+   "updated": "2026-11-15T17:33:57Z",
+   "version": "GhostUI-1.2.0",
    "games": [
     "forever"
    ],
@@ -6416,6 +6479,42 @@
     ],
     "titan": [
      38000
+    ]
+   }
+  },
+  {
+   "repo": "Snakybo/LogSink-Table",
+   "name": "LogSink-Table",
+   "description": "A custom sink for LibLog-1.0, adds a table view that allows you to see and filter live logs",
+   "stars": 1,
+   "updated": "2026-09-28T11:53:43Z",
+   "version": "1.0.6",
+   "games": [
+    "classic",
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "bcc": [
+     20506
+    ],
+    "cata": [
+     40402
+    ],
+    "classic": [
+     11509
+    ],
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120100
+    ],
+    "mists": [
+     50504
+    ],
+    "wrath": [
+     30405
     ]
    }
   },
@@ -6579,10 +6678,10 @@
   {
    "repo": "KesaObscura/MoonclothForever",
    "name": "MoonclothForever",
-   "description": "Mooncloth cooldown tracker addon for World of Warcraft: Forever (WoW Forever, Classic+): an icon on every character you play when the Tailoring cooldown is over on one of your tailors, with the tailor's name. Mooncloth timer for all your tailors and alts. 9 languages.",
+   "description": "Mooncloth cooldown tracker and reminder for World of Warcraft: Forever (WoW Forever, Classic+): when one of your tailors can make Mooncloth again, an icon with its name shows on every character you play, alts included. /mcf: Mooncloth CD timer for all tailors. 9 languages.",
    "stars": 1,
-   "updated": "2026-12-16T19:06:47Z",
-   "version": "v1.0.3",
+   "updated": "2026-12-17T16:56:03Z",
+   "version": "v1.0.4",
    "games": [
     "forever"
    ],
@@ -6661,8 +6760,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 1,
-   "updated": "2026-12-16T19:02:39Z",
-   "version": "v2.5.5",
+   "updated": "2026-12-17T20:11:49Z",
+   "version": "v2.5.6",
    "games": [
     "classic",
     "forever",
@@ -6692,23 +6791,6 @@
      30403
     ]
    }
-  },
-  {
-   "repo": "MerchantClassGaming/PocketCFO",
-   "name": "PocketCFO",
-   "description": "World of Warcraft addon for improving data and analytics around all things crafting.",
-   "stars": 1,
-   "updated": "2026-11-26T00:50:46Z",
-   "version": "v1.5.0",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
   },
   {
    "repo": "Myrroddin/price-answer",
@@ -6745,8 +6827,8 @@
    "name": "ProfessionsForever",
    "description": "A replacement professions window for WoW: Forever that knows your bags, bank, mail and alts, with a crafting queue, a shopping list that follows it, Disenchanting Mode, and optional navigation to vendors, trainers and bankers.  https://www.curseforge.com/wow/addons/professionsforever",
    "stars": 1,
-   "updated": "2026-12-16T06:21:31Z",
-   "version": "v0.11.3",
+   "updated": "2026-12-17T22:32:45Z",
+   "version": "v0.11.4",
    "games": [
     "forever"
    ],
@@ -6856,8 +6938,8 @@
    "name": "VertiCrop",
    "description": "9:16 crop frame with YouTube Shorts, TikTok and Instagram Reels safe zones in World of Warcraft (Retail, Classic, WoW Forever). A WoW addon for creators and streamers: lay out your UI for vertical video, record a clean frame, get the OBS crop values and safe zone templates for your editor. 9 languages.",
    "stars": 1,
-   "updated": "2026-12-08T09:46:06Z",
-   "version": "v1.5.8",
+   "updated": "2026-12-17T15:48:20Z",
+   "version": "v1.6.2",
    "games": [
     "forever"
    ],
