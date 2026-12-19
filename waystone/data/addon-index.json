@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:36:14+00:00",
+ "generated": "2026-12-19T10:05:23+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
@@ -33,7 +33,7 @@
    "repo": "Questie/Questie",
    "name": "Questie",
    "description": "Questie: The WoW Classic quest helper",
-   "stars": 1189,
+   "stars": 1190,
    "updated": "2026-12-16T21:48:31Z",
    "version": "bundle/v12.21.0+v1.1.15",
    "games": [
@@ -488,8 +488,8 @@
    "name": "RatingBuster",
    "description": "An item comparison tool for WoW Classic.",
    "stars": 61,
-   "updated": "2026-12-04T22:56:19Z",
-   "version": "2.10.3",
+   "updated": "2026-12-19T04:40:01Z",
+   "version": "2.11.0",
    "games": [
     "classic",
     "forever"
@@ -512,6 +512,43 @@
     ],
     "wrath": [
      30404
+    ]
+   }
+  },
+  {
+   "repo": "IrcDirk/Carbonite-All-in-One-Retail-Classic",
+   "name": "Carbonite-All-in-One-Retail-Classic",
+   "description": "Carbonite + Modules for WoW Retail and Classic",
+   "stars": 60,
+   "updated": "2026-12-08T09:59:30Z",
+   "version": "v12.1.0-00027",
+   "games": [
+    "classic",
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "bcc": [
+     20506
+    ],
+    "cata": [
+     40402
+    ],
+    "classic": [
+     11508
+    ],
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120007,
+     120100
+    ],
+    "mists": [
+     50504
+    ],
+    "wrath": [
+     30403
     ]
    }
   },
@@ -550,43 +587,6 @@
     ],
     "wrath": [
      30405
-    ]
-   }
-  },
-  {
-   "repo": "IrcDirk/Carbonite-All-in-One-Retail-Classic",
-   "name": "Carbonite-All-in-One-Retail-Classic",
-   "description": "Carbonite + Modules for WoW Retail and Classic",
-   "stars": 59,
-   "updated": "2026-12-08T09:59:30Z",
-   "version": "v12.1.0-00027",
-   "games": [
-    "classic",
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "bcc": [
-     20506
-    ],
-    "cata": [
-     40402
-    ],
-    "classic": [
-     11508
-    ],
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120007,
-     120100
-    ],
-    "mists": [
-     50504
-    ],
-    "wrath": [
-     30403
     ]
    }
   },
@@ -831,8 +831,8 @@
    "name": "raiderio-addon",
    "description": "RaiderIO AddOn",
    "stars": 44,
-   "updated": "2026-12-18T07:21:32Z",
-   "version": "v202612180600",
+   "updated": "2026-12-19T07:27:57Z",
+   "version": "v202612190600",
    "games": [
     "retail"
    ],
@@ -900,8 +900,8 @@
    "name": "Capping",
    "description": "Battleground timers and other PvP features.",
    "stars": 36,
-   "updated": "2026-12-12T21:45:45Z",
-   "version": "v12.1.29",
+   "updated": "2026-12-18T22:36:36Z",
+   "version": "v12.1.30",
    "games": [
     "classic",
     "forever",
@@ -1186,8 +1186,8 @@
    "name": "ShestakUI",
    "description": "Repositories for ShestakUI",
    "stars": 26,
-   "updated": "2026-12-04T15:05:35Z",
-   "version": "11.2.8",
+   "updated": "2026-12-18T11:59:19Z",
+   "version": "11.2.9",
    "games": [
     "retail"
    ],
@@ -1575,8 +1575,8 @@
    "name": "twinmap-forever",
    "description": "An interactive map of World of Warcraft: Forever for your second screen, with your position in real time.",
    "stars": 19,
-   "updated": "2026-12-12T22:53:01Z",
-   "version": "v1.9.0",
+   "updated": "2026-12-18T22:56:39Z",
+   "version": "v1.9.1",
    "games": [
     "forever"
    ],
@@ -1936,8 +1936,8 @@
    "name": "ImprovedForever",
    "description": "WoW Forever addon: quality-of-life tweaks for playing with a gamepad (wheels, touchpad, vibration, button overrides)",
    "stars": 15,
-   "updated": "2026-12-15T08:19:40Z",
-   "version": "Junk-v0.9.0",
+   "updated": "2026-12-19T00:46:43Z",
+   "version": "Core-v0.21.4",
    "games": [
     "forever"
    ],
@@ -2083,12 +2083,29 @@
    }
   },
   {
+   "repo": "moust4ki/EasyControllerWowForever",
+   "name": "EasyControllerWowForever",
+   "description": "Play WoW Forever comfortably with a gamepad: a chat keyboard with word prediction, extra functions on back paddles and free buttons, and quest items you can't sell by mistake.",
+   "stars": 14,
+   "updated": "2026-12-16T16:06:16Z",
+   "version": "v1.29.1",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
    "repo": "1onar/KeyUI",
    "name": "KeyUI",
    "description": "World of Warcraft addon that visualizes and manages keyboard, mouse and controller key configurations.",
    "stars": 14,
-   "updated": "2026-12-07T20:07:11Z",
-   "version": "v4.7.0",
+   "updated": "2026-12-18T20:18:27Z",
+   "version": "v4.7.1",
    "games": [
     "classic",
     "forever",
@@ -2145,23 +2162,6 @@
      38002
     ]
    }
-  },
-  {
-   "repo": "moust4ki/EasyControllerWowForever",
-   "name": "EasyControllerWowForever",
-   "description": "Play WoW Forever comfortably with a gamepad: a chat keyboard with word prediction, extra functions on back paddles and free buttons, and quest items you can't sell by mistake.",
-   "stars": 13,
-   "updated": "2026-12-16T16:06:16Z",
-   "version": "v1.29.1",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
   },
   {
    "repo": "p3lim-wow/QuickQuest",
@@ -2357,16 +2357,16 @@
    "name": "LegionInvasionTimer",
    "description": "Timer for the Legion Invasion in World of Warcraft.",
    "stars": 11,
-   "updated": "2026-10-22T20:50:05Z",
-   "version": "v12.1.2",
+   "updated": "2026-12-19T09:23:05Z",
+   "version": "v12.1.3",
    "games": [
     "retail"
    ],
    "flavors": {
     "mainline": [
-     120100,
      120105,
-     120107
+     120107,
+     120200
     ]
    }
   },
@@ -3261,8 +3261,8 @@
    "name": "CompassHUD",
    "description": "A configurable compass strip showing player's heading along with questmarkers including distance and time to arive.",
    "stars": 6,
-   "updated": "2026-12-17T13:14:26Z",
-   "version": "v2.6.1",
+   "updated": "2026-12-18T14:39:25Z",
+   "version": "v2.6.2",
    "games": [
     "forever"
    ],
@@ -3811,16 +3811,16 @@
    "name": "BFAInvasionTimer",
    "description": "Timer for the BfA Invasion/Assaults in World of Warcraft.",
    "stars": 4,
-   "updated": "2026-10-22T20:36:14Z",
-   "version": "v12.1.2",
+   "updated": "2026-12-19T09:24:15Z",
+   "version": "v12.1.3",
    "games": [
     "retail"
    ],
    "flavors": {
     "mainline": [
-     120100,
      120105,
-     120107
+     120107,
+     120200
     ]
    }
   },
@@ -4730,8 +4730,8 @@
    "name": "Lyorune",
    "description": "Healing frames for WoW Forever that stay readable at any size: click-casting at the rank you choose, a crosshair on the player your target hits, missing buffs for your spec, dispels, healer mana. Every feature optional, in English and French.",
    "stars": 3,
-   "updated": "2026-12-18T03:19:36Z",
-   "version": "v1.70.0",
+   "updated": "2026-12-19T09:01:49Z",
+   "version": "v1.71.1",
    "games": [
     "forever"
    ],
@@ -5161,8 +5161,8 @@
    "name": "bgnext",
    "description": "BGNext：基于 BGLite 2.4.0 的非官方社区维护与原创增强项目",
    "stars": 2,
-   "updated": "2026-12-17T18:04:27Z",
-   "version": "v0.8.39",
+   "updated": "2026-12-18T14:56:21Z",
+   "version": "v0.8.40",
    "games": [
     "forever"
    ],
@@ -5333,8 +5333,8 @@
    "name": "FullManaForever",
    "description": "Mana addon for World of Warcraft: Forever (WoW Forever, Classic+): the right mana potion, rune, mana gem or own mana spell lights up when it is ready and fits your missing mana. Mana bar with the five-second rule, live regen, time to full mana and low mana alerts for your party. 9 languages.",
    "stars": 2,
-   "updated": "2026-12-17T18:33:45Z",
-   "version": "v1.1.1",
+   "updated": "2026-12-18T19:38:06Z",
+   "version": "v1.1.2",
    "games": [
     "forever"
    ],
@@ -5387,8 +5387,8 @@
    "name": "honor-log",
    "description": "Battleground stats tracker for WoW TBC Classic Anniversary - tracks wins, losses, honor, marks, and gear goals",
    "stars": 2,
-   "updated": "2026-12-16T20:20:27Z",
-   "version": "v2.0.0",
+   "updated": "2026-12-18T17:46:29Z",
+   "version": "v2.0.1",
    "games": [
     "forever"
    ],
@@ -5887,8 +5887,8 @@
    "name": "WeakAuras-MoP",
    "description": "World of Warcraft addon that provides a powerful framework to display customizable graphics on your screen.",
    "stars": 2,
-   "updated": "2026-12-16T23:57:26Z",
-   "version": "5.22.1-57b0114",
+   "updated": "2026-12-18T18:58:18Z",
+   "version": "5.22.1-20f6be7",
    "games": [
     "classic"
    ],
@@ -6352,8 +6352,8 @@
    "name": "forever-shortroyalty",
    "description": "Short Royalty: a World of Warcraft: Forever addon for our guild. Browse guildmates' gear, talents, professions and recipes in game, find crafters, level your professions with Forever's own skill-up data, and plan reagents with a shopping list. Shares data only over the guild addon channel.",
    "stars": 1,
-   "updated": "2026-12-17T16:42:14Z",
-   "version": "v0.18.41",
+   "updated": "2026-12-18T16:23:18Z",
+   "version": "v0.18.42",
    "games": [
     "forever"
    ],
@@ -6680,14 +6680,15 @@
    "name": "MoonclothForever",
    "description": "Mooncloth cooldown tracker and reminder for World of Warcraft: Forever (WoW Forever, Classic+): when one of your tailors can make Mooncloth again, an icon with its name shows on every character you play, alts included. /mcf: Mooncloth CD timer for all tailors. 9 languages.",
    "stars": 1,
-   "updated": "2026-12-17T16:56:03Z",
-   "version": "v1.0.4",
+   "updated": "2026-12-19T09:27:08Z",
+   "version": "v1.0.6",
    "games": [
     "forever"
    ],
    "flavors": {
     "forever": [
-     16001
+     16001,
+     16002
     ]
    },
    "source": "toc"
@@ -6760,8 +6761,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 1,
-   "updated": "2026-12-17T20:11:49Z",
-   "version": "v2.5.6",
+   "updated": "2026-12-18T14:43:30Z",
+   "version": "v2.5.7",
    "games": [
     "classic",
     "forever",
@@ -6938,14 +6939,15 @@
    "name": "VertiCrop",
    "description": "9:16 crop frame with YouTube Shorts, TikTok and Instagram Reels safe zones in World of Warcraft (Retail, Classic, WoW Forever). A WoW addon for creators and streamers: lay out your UI for vertical video, record a clean frame, get the OBS crop values and safe zone templates for your editor. 9 languages.",
    "stars": 1,
-   "updated": "2026-12-17T15:48:20Z",
-   "version": "v1.6.2",
+   "updated": "2026-12-18T16:57:09Z",
+   "version": "v1.6.6",
    "games": [
     "forever"
    ],
    "flavors": {
     "forever": [
-     16001
+     16001,
+     16002
     ]
    },
    "source": "toc"
@@ -7214,8 +7216,8 @@
    "name": "Cheese",
    "description": "A simple World of Warcraft addon that automatically takes a screenshot when you level up",
    "stars": 0,
-   "updated": "2026-11-18T16:52:31Z",
-   "version": "v1.1.5",
+   "updated": "2026-12-19T06:37:28Z",
+   "version": "v1.1.6",
    "games": [
     "classic",
     "forever",
@@ -7232,7 +7234,7 @@
      16001
     ],
     "mainline": [
-     120105
+     120107
     ],
     "mists": [
      50504
@@ -7681,8 +7683,8 @@
    "name": "SurroundFix",
    "description": "A World of Warcraft UI AddOn to fix various UI issues with multiple monitor setups",
    "stars": 0,
-   "updated": "2026-11-18T16:52:42Z",
-   "version": "v5.0.5",
+   "updated": "2026-12-19T06:37:42Z",
+   "version": "v5.0.6",
    "games": [
     "classic",
     "forever",
@@ -7699,7 +7701,7 @@
      16001
     ],
     "mainline": [
-     120105
+     120107
     ],
     "mists": [
      50504
