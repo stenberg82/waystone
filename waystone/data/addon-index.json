@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:31:15+00:00",
+ "generated": "2026-12-25T11:34:32+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
@@ -105,8 +105,8 @@
    "name": "BigWigs",
    "description": "Modular and lightweight approach to providing you with the tools you need to beat any boss encounter.",
    "stars": 279,
-   "updated": "2026-12-23T04:12:26Z",
-   "version": "v432.1",
+   "updated": "2026-12-24T16:37:20Z",
+   "version": "v433",
    "games": [
     "classic",
     "forever",
@@ -900,8 +900,8 @@
    "name": "Capping",
    "description": "Battleground timers and other PvP features.",
    "stars": 36,
-   "updated": "2026-12-23T12:38:57Z",
-   "version": "v12.1.38",
+   "updated": "2026-12-24T14:17:35Z",
+   "version": "v12.1.39",
    "games": [
     "classic",
     "forever",
@@ -1980,8 +1980,8 @@
    "name": "ImprovedForever",
    "description": "WoW Forever addon: quality-of-life tweaks for playing with a gamepad (wheels, touchpad, vibration, button overrides)",
    "stars": 15,
-   "updated": "2026-12-23T14:03:41Z",
-   "version": "Immersion-v1.0.1",
+   "updated": "2026-12-24T13:58:01Z",
+   "version": "QuestTracker-v1.0.2",
    "games": [
     "forever"
    ],
@@ -2091,8 +2091,8 @@
    "name": "EasyControllerWowForever",
    "description": "Play WoW Forever comfortably with a gamepad: a chat keyboard with word prediction, extra functions on back paddles and free buttons, and quest items you can't sell by mistake.",
    "stars": 14,
-   "updated": "2026-12-22T14:20:31Z",
-   "version": "v1.30.0",
+   "updated": "2026-12-24T17:14:30Z",
+   "version": "v1.31.0",
    "games": [
     "forever"
    ],
@@ -3742,8 +3742,8 @@
    "name": "Krowi_ExtendedVendorUI",
    "description": "Merchant Frame Extended is a small addon that lets you extend the default 5 rows, 2 columns merchant frame up to 10 rows and 6 columns. The direction in which the items fill the window is also adjustable.",
    "stars": 5,
-   "updated": "2026-12-04T20:43:53Z",
-   "version": "24.8",
+   "updated": "2026-12-24T13:59:15Z",
+   "version": "24.9",
    "games": [
     "forever"
    ],
@@ -4114,8 +4114,8 @@
    "name": "ForeverFlip",
    "description": "Auction house flipping addon for WoW Forever and Retail. Compare profit after fees, estimated sales per day and sale chance, then check the live price before you buy. English and Ukrainian.",
    "stars": 4,
-   "updated": "2026-12-23T07:26:05Z",
-   "version": "v3.7.0",
+   "updated": "2026-12-25T09:46:36Z",
+   "version": "v3.8.0",
    "games": [
     "forever",
     "retail"
@@ -4125,7 +4125,8 @@
      16001
     ],
     "mainline": [
-     120105
+     120105,
+     120107
     ]
    }
   },
@@ -4432,8 +4433,8 @@
    "name": "AddUI",
    "description": "",
    "stars": 3,
-   "updated": "2026-12-24T09:35:08Z",
-   "version": "20261224",
+   "updated": "2026-12-25T05:07:55Z",
+   "version": "20261225",
    "games": [
     "forever",
     "retail"
@@ -4754,8 +4755,8 @@
    "name": "Lyorune",
    "description": "Healing frames for WoW Forever that stay readable at any size: click-casting at the rank you choose, a crosshair on the player your target hits, mind-controlled allies in purple, missing buffs for your spec, dispels, your emergency spell ready on a player in danger, healer mana. Every feature optional, in English and French.",
    "stars": 3,
-   "updated": "2026-12-24T10:23:35Z",
-   "version": "v1.77.0",
+   "updated": "2026-12-25T10:37:28Z",
+   "version": "v1.78.0",
    "games": [
     "forever"
    ],
@@ -5191,8 +5192,8 @@
    "name": "bgnext",
    "description": "BGNext：基于 BGLite 2.4.0 的非官方社区维护与原创增强项目",
    "stars": 2,
-   "updated": "2026-12-24T04:07:58Z",
-   "version": "v0.8.43",
+   "updated": "2026-12-24T22:16:40Z",
+   "version": "v0.8.44",
    "games": [
     "forever"
    ],
@@ -6702,8 +6703,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 1,
-   "updated": "2026-12-23T19:59:44Z",
-   "version": "v2.5.12",
+   "updated": "2026-12-24T19:56:32Z",
+   "version": "v2.5.13",
    "games": [
     "classic",
     "forever",
@@ -6733,6 +6734,23 @@
      30403
     ]
    }
+  },
+  {
+   "repo": "MerchantClassGaming/PocketCFO",
+   "name": "PocketCFO",
+   "description": "World of Warcraft addon for improving data and analytics around all things crafting.",
+   "stars": 1,
+   "updated": "2026-11-26T00:50:46Z",
+   "version": "v1.5.0",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
   },
   {
    "repo": "Myrroddin/price-answer",
@@ -6908,23 +6926,6 @@
      100100
     ]
    }
-  },
-  {
-   "repo": "SiquiL/wow-quill",
-   "name": "wow-quill",
-   "description": "Quill Add-On for World of Warcraft",
-   "stars": 1,
-   "updated": "2026-10-20T11:37:39Z",
-   "version": "v1.0.0",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
   },
   {
    "repo": "GTSavvy/Wowdle",
