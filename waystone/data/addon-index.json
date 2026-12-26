@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:34:32+00:00",
+ "generated": "2026-12-26T11:00:54+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
@@ -34,8 +34,8 @@
    "name": "Questie",
    "description": "Questie: The WoW Classic quest helper",
    "stars": 1194,
-   "updated": "2026-12-22T10:55:12Z",
-   "version": "bundle/v12.22.0+v1.1.16",
+   "updated": "2026-12-25T23:21:35Z",
+   "version": "bundle/v12.22.1+v1.1.17",
    "games": [
     "classic",
     "forever"
@@ -218,8 +218,8 @@
    "name": "WeakAuras-WotLK",
    "description": "World of Warcraft addon that provides a powerful framework to display customizable graphics on your screen.",
    "stars": 125,
-   "updated": "2026-12-16T02:25:18Z",
-   "version": "5.22.1-72591b1b",
+   "updated": "2026-12-25T22:07:00Z",
+   "version": "5.22.1-aebd27c6",
    "games": [
     "classic"
    ],
@@ -338,8 +338,8 @@
    "name": "RealUI",
    "description": "A minimalistic UI for World of Warcraft designed to be functional, yet also efficient and elegant.",
    "stars": 87,
-   "updated": "2026-12-23T20:56:04Z",
-   "version": "4.4.0",
+   "updated": "2026-12-26T01:24:08Z",
+   "version": "4.4.1",
    "games": [
     "forever",
     "retail"
@@ -358,8 +358,8 @@
    "name": "premade-groups-filter",
    "description": "A World of Warcraft addon for powerful filtering of premade group listings.",
    "stars": 85,
-   "updated": "2026-12-22T19:49:57Z",
-   "version": "7.6.7",
+   "updated": "2026-12-25T16:44:46Z",
+   "version": "7.6.8",
    "games": [
     "classic",
     "retail"
@@ -900,8 +900,8 @@
    "name": "Capping",
    "description": "Battleground timers and other PvP features.",
    "stars": 36,
-   "updated": "2026-12-24T14:17:35Z",
-   "version": "v12.1.39",
+   "updated": "2026-12-26T00:09:39Z",
+   "version": "v12.1.40",
    "games": [
     "classic",
     "forever",
@@ -1447,6 +1447,22 @@
    }
   },
   {
+   "repo": "catubba/twinmap-forever",
+   "name": "twinmap-forever",
+   "description": "An interactive map of World of Warcraft: Forever for your second screen, with your position in real time.",
+   "stars": 21,
+   "updated": "2026-12-23T23:03:50Z",
+   "version": "v1.13.0",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   }
+  },
+  {
    "repo": "spamwax/EavesDrop",
    "name": "EavesDrop",
    "description": "WoW Addon to glance at incoming/outgoing hits & heals quickly and easily!",
@@ -1481,8 +1497,8 @@
    "name": "MAMA-multiboxing",
    "description": "not so Minimal anymore yet Awesome Multiboxing Assistant - WoW addon",
    "stars": 20,
-   "updated": "2026-12-20T08:27:35Z",
-   "version": "v2.22.5",
+   "updated": "2026-12-25T18:13:02Z",
+   "version": "v2.22.6",
    "games": [
     "forever",
     "retail"
@@ -1571,22 +1587,6 @@
     ],
     "wrath": [
      30405
-    ]
-   }
-  },
-  {
-   "repo": "catubba/twinmap-forever",
-   "name": "twinmap-forever",
-   "description": "An interactive map of World of Warcraft: Forever for your second screen, with your position in real time.",
-   "stars": 19,
-   "updated": "2026-12-23T23:03:50Z",
-   "version": "v1.13.0",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
     ]
    }
   },
@@ -1805,6 +1805,25 @@
    }
   },
   {
+   "repo": "markgravity/ImprovedForever",
+   "name": "ImprovedForever",
+   "description": "WoW Forever addon: quality-of-life tweaks for playing with a gamepad (wheels, touchpad, vibration, button overrides)",
+   "stars": 16,
+   "updated": "2026-12-24T13:58:01Z",
+   "version": "QuestTracker-v1.0.2",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001,
+     16002,
+     16003
+    ]
+   },
+   "source": "toc"
+  },
+  {
    "repo": "Dragnogd/Instance-Achievement-Tracker",
    "name": "Instance-Achievement-Tracker",
    "description": "Track the completion and failure of achievements in raids and dungeons",
@@ -1974,25 +1993,6 @@
      120200
     ]
    }
-  },
-  {
-   "repo": "markgravity/ImprovedForever",
-   "name": "ImprovedForever",
-   "description": "WoW Forever addon: quality-of-life tweaks for playing with a gamepad (wheels, touchpad, vibration, button overrides)",
-   "stars": 15,
-   "updated": "2026-12-24T13:58:01Z",
-   "version": "QuestTracker-v1.0.2",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001,
-     16002,
-     16003
-    ]
-   },
-   "source": "toc"
   },
   {
    "repo": "LenweSaralonde/Musician",
@@ -3228,6 +3228,27 @@
    }
   },
   {
+   "repo": "NumyAddon/TalentTreeTweaks",
+   "name": "TalentTreeTweaks",
+   "description": "",
+   "stars": 7,
+   "updated": "2026-12-09T19:46:41Z",
+   "version": "v1.14.6",
+   "games": [
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120107,
+     120200
+    ]
+   }
+  },
+  {
    "repo": "Talryn/AutoCombatLogger",
    "name": "AutoCombatLogger",
    "description": "WoW addon that automatically enables or disables combat logging based on location.",
@@ -3276,8 +3297,8 @@
    "name": "Baud-Bag",
    "description": "WoW bag addon",
    "stars": 6,
-   "updated": "2026-12-07T22:16:14Z",
-   "version": "v12.1.7.2",
+   "updated": "2026-12-25T13:59:07Z",
+   "version": "v12.1.7.3",
    "games": [
     "classic",
     "forever",
@@ -3508,27 +3529,6 @@
     ],
     "mists": [
      50504
-    ]
-   }
-  },
-  {
-   "repo": "NumyAddon/TalentTreeTweaks",
-   "name": "TalentTreeTweaks",
-   "description": "",
-   "stars": 6,
-   "updated": "2026-12-09T19:46:41Z",
-   "version": "v1.14.6",
-   "games": [
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120107,
-     120200
     ]
    }
   },
@@ -4185,8 +4185,8 @@
    "name": "Manners",
    "description": "One secure press buffs them back, helps your group and passers-by, resurrects and cures, and keeps your own buffs up. For WoW Forever, Classic, TBC, Mists and retail.",
    "stars": 4,
-   "updated": "2026-12-23T03:24:34Z",
-   "version": "v1.17.0",
+   "updated": "2026-12-26T01:01:08Z",
+   "version": "v1.17.1",
    "games": [
     "classic",
     "forever",
@@ -4334,8 +4334,8 @@
    "name": "NodeSight",
    "description": "See what every herb and ore on your minimap is, and make the ones near you sparkle. WoW Forever addon",
    "stars": 4,
-   "updated": "2026-12-12T05:24:02Z",
-   "version": "v4.1.1",
+   "updated": "2026-12-26T07:18:11Z",
+   "version": "v4.1.2",
    "games": [
     "forever"
    ],
@@ -4753,10 +4753,10 @@
   {
    "repo": "BellaHealFr/Lyorune",
    "name": "Lyorune",
-   "description": "Healing frames for WoW Forever that stay readable at any size: click-casting at the rank you choose, a crosshair on the player your target hits, mind-controlled allies in purple, missing buffs for your spec, dispels, your emergency spell ready on a player in danger, healer mana. Every feature optional, in English and French.",
+   "description": "Healing frames for WoW Forever that stay readable at any size: click-casting at the rank you choose, a crosshair on the player your target hits, mind-controlled allies in purple, missing buffs for your spec, Greater Blessings per class, dispels, your emergency spell ready on a player in danger, healer mana. All optional, in English and French.",
    "stars": 3,
-   "updated": "2026-12-25T10:37:28Z",
-   "version": "v1.78.0",
+   "updated": "2026-12-25T17:52:21Z",
+   "version": "v1.83.0",
    "games": [
     "forever"
    ],
@@ -5192,8 +5192,8 @@
    "name": "bgnext",
    "description": "BGNext：基于 BGLite 2.4.0 的非官方社区维护与原创增强项目",
    "stars": 2,
-   "updated": "2026-12-24T22:16:40Z",
-   "version": "v0.8.44",
+   "updated": "2026-12-25T18:47:30Z",
+   "version": "v0.8.45",
    "games": [
     "forever"
    ],
@@ -5921,8 +5921,8 @@
    "name": "WeakAuras-MoP",
    "description": "World of Warcraft addon that provides a powerful framework to display customizable graphics on your screen.",
    "stars": 2,
-   "updated": "2026-12-20T23:09:21Z",
-   "version": "5.22.1-a035291",
+   "updated": "2026-12-25T22:06:55Z",
+   "version": "5.22.1-d8d295a",
    "games": [
     "classic"
    ],
@@ -6517,45 +6517,6 @@
    }
   },
   {
-   "repo": "SFX-WoW/Masque_Fusion",
-   "name": "Masque_Fusion",
-   "description": "Fusion skin for Masque.",
-   "stars": 1,
-   "updated": "2026-11-02T18:52:33Z",
-   "version": "12.1.6",
-   "games": [
-    "classic",
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "bcc": [
-     20506
-    ],
-    "cata": [
-     40402
-    ],
-    "classic": [
-     11509
-    ],
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120105
-    ],
-    "mists": [
-     50504
-    ],
-    "titan": [
-     38002
-    ],
-    "wrath": [
-     30405
-    ]
-   }
-  },
-  {
    "repo": "SFX-WoW/Masque_LiteStep",
    "name": "Masque_LiteStep",
    "description": "Litestep skin for Masque.",
@@ -6703,8 +6664,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 1,
-   "updated": "2026-12-24T19:56:32Z",
-   "version": "v2.5.13",
+   "updated": "2026-12-25T18:50:46Z",
+   "version": "v2.5.14",
    "games": [
     "classic",
     "forever",
@@ -6734,23 +6695,6 @@
      30403
     ]
    }
-  },
-  {
-   "repo": "MerchantClassGaming/PocketCFO",
-   "name": "PocketCFO",
-   "description": "World of Warcraft addon for improving data and analytics around all things crafting.",
-   "stars": 1,
-   "updated": "2026-11-26T00:50:46Z",
-   "version": "v1.5.0",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
   },
   {
    "repo": "Myrroddin/price-answer",
@@ -6787,8 +6731,8 @@
    "name": "ProfessionsForever",
    "description": "A replacement professions window for WoW: Forever that knows your bags, bank, mail and alts, with a crafting queue, a shopping list that follows it, Disenchanting Mode, and optional navigation to vendors, trainers and bankers.  https://www.curseforge.com/wow/addons/professionsforever",
    "stars": 1,
-   "updated": "2026-12-22T23:07:14Z",
-   "version": "v0.13.0",
+   "updated": "2026-12-26T07:59:24Z",
+   "version": "v0.14.0",
    "games": [
     "forever"
    ],
@@ -6912,6 +6856,22 @@
    "source": "toc"
   },
   {
+   "repo": "Cieper/wow-gearfall",
+   "name": "wow-gearfall",
+   "description": "A WoW Addon to automatically distribute gear upgrades to alts",
+   "stars": 1,
+   "updated": "2026-10-26T19:37:18Z",
+   "version": "0.4.1",
+   "games": [
+    "retail"
+   ],
+   "flavors": {
+    "mainline": [
+     120100
+    ]
+   }
+  },
+  {
    "repo": "Cieper/wow-guild-recruitment-helper",
    "name": "wow-guild-recruitment-helper",
    "description": "A WoW Addon that helps with Guild Recruitment.",
@@ -6926,6 +6886,23 @@
      100100
     ]
    }
+  },
+  {
+   "repo": "SiquiL/wow-quill",
+   "name": "wow-quill",
+   "description": "Quill Add-On for World of Warcraft",
+   "stars": 1,
+   "updated": "2026-10-20T11:37:39Z",
+   "version": "v1.0.0",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
   },
   {
    "repo": "GTSavvy/Wowdle",
@@ -7300,6 +7277,31 @@
     ]
    },
    "source": "toc"
+  },
+  {
+   "repo": "JesperLive/GRIP-Core",
+   "name": "GRIP-Core",
+   "description": "What the GRIP addons for World of Warcraft share: a palette of interface colours. Source available, under the GRIP licence.",
+   "stars": 0,
+   "updated": "2026-12-25T12:57:39Z",
+   "version": "v0.2.0",
+   "games": [
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120001,
+     120005,
+     120007,
+     120100,
+     120105,
+     120107
+    ]
+   }
   },
   {
    "repo": "Myrroddin/hideminimapbutton",
