@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:00:54+00:00",
+ "generated": "2026-12-27T11:12:03+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
@@ -488,8 +488,8 @@
    "name": "RatingBuster",
    "description": "An item comparison tool for WoW Classic.",
    "stars": 62,
-   "updated": "2026-12-19T04:40:01Z",
-   "version": "2.11.0",
+   "updated": "2026-12-27T03:07:03Z",
+   "version": "2.12.0",
    "games": [
     "classic",
     "forever"
@@ -831,8 +831,8 @@
    "name": "raiderio-addon",
    "description": "RaiderIO AddOn",
    "stars": 44,
-   "updated": "2026-12-24T07:21:28Z",
-   "version": "v202612240600",
+   "updated": "2026-12-27T07:25:34Z",
+   "version": "v202612270600",
    "games": [
     "retail"
    ],
@@ -1306,6 +1306,22 @@
    }
   },
   {
+   "repo": "catubba/twinmap-forever",
+   "name": "twinmap-forever",
+   "description": "An interactive map of World of Warcraft: Forever for your second screen, with your position in real time.",
+   "stars": 25,
+   "updated": "2026-12-26T23:19:03Z",
+   "version": "v1.14.0",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   }
+  },
+  {
    "repo": "NoM0Re/Cell-WotLK",
    "name": "Cell-WotLK",
    "description": "A World of Warcraft raid frame addon",
@@ -1447,22 +1463,6 @@
    }
   },
   {
-   "repo": "catubba/twinmap-forever",
-   "name": "twinmap-forever",
-   "description": "An interactive map of World of Warcraft: Forever for your second screen, with your position in real time.",
-   "stars": 21,
-   "updated": "2026-12-23T23:03:50Z",
-   "version": "v1.13.0",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   }
-  },
-  {
    "repo": "spamwax/EavesDrop",
    "name": "EavesDrop",
    "description": "WoW Addon to glance at incoming/outgoing hits & heals quickly and easily!",
@@ -1595,8 +1595,8 @@
    "name": "TwintopInsanityBar",
    "description": "Twintop's Resource Bar (formerly Twintop's Insanity Bar), a multi-class resource addon for World of Warcraft",
    "stars": 19,
-   "updated": "2026-12-02T07:41:01Z",
-   "version": "12.1.7.1-release",
+   "updated": "2026-12-27T04:50:50Z",
+   "version": "12.1.7.2-release",
    "games": [
     "retail"
    ],
@@ -2108,8 +2108,8 @@
    "name": "KeyUI",
    "description": "World of Warcraft addon that visualizes and manages keyboard, mouse and controller key configurations.",
    "stars": 14,
-   "updated": "2026-12-22T20:39:08Z",
-   "version": "v4.7.2",
+   "updated": "2026-12-26T22:20:46Z",
+   "version": "v4.7.3",
    "games": [
     "classic",
     "forever",
@@ -2770,8 +2770,8 @@
    "name": "BuffReminders",
    "description": "Track missing buffs at a glance",
    "stars": 8,
-   "updated": "2026-12-22T18:46:25Z",
-   "version": "v7.5.0",
+   "updated": "2026-12-26T13:00:44Z",
+   "version": "v7.6.0",
    "games": [
     "forever",
     "retail"
@@ -4413,6 +4413,36 @@
    }
   },
   {
+   "repo": "nrpieper/wow-misspelled",
+   "name": "wow-misspelled",
+   "description": "World of Warcraft addon: Misspelled is a chat spell-checker addon. Misspelled watches the chat messages you type, highlighting any misspellings and offering suggestions for any misspelled words it finds.",
+   "stars": 4,
+   "updated": "2026-01-25T18:24:16Z",
+   "version": "1.20.0",
+   "games": [
+    "classic",
+    "retail"
+   ],
+   "flavors": {
+    "cata": [
+     40402
+    ],
+    "classic": [
+     11508
+    ],
+    "mainline": [
+     120000,
+     120001
+    ],
+    "mists": [
+     50503
+    ],
+    "wrath": [
+     30405
+    ]
+   }
+  },
+  {
    "repo": "Eyal-WowHub/WowInfo",
    "name": "WowInfo",
    "description": "Provides game and character information.",
@@ -4433,8 +4463,8 @@
    "name": "AddUI",
    "description": "",
    "stars": 3,
-   "updated": "2026-12-25T05:07:55Z",
-   "version": "20261225",
+   "updated": "2026-12-26T17:15:04Z",
+   "version": "20261227",
    "games": [
     "forever",
     "retail"
@@ -4602,6 +4632,23 @@
    }
   },
   {
+   "repo": "pitcn/bgnext",
+   "name": "bgnext",
+   "description": "BGNext：基于 BGLite 2.4.0 的非官方社区维护与原创增强项目",
+   "stars": 3,
+   "updated": "2026-12-25T18:47:30Z",
+   "version": "v0.8.45",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
    "repo": "BigWigsMods/BigWigs_BattleForAzeroth",
    "name": "BigWigs_BattleForAzeroth",
    "description": "A collection of BigWigs modules from the Battle for Azeroth era.",
@@ -4755,8 +4802,8 @@
    "name": "Lyorune",
    "description": "Healing frames for WoW Forever that stay readable at any size: click-casting at the rank you choose, a crosshair on the player your target hits, mind-controlled allies in purple, missing buffs for your spec, Greater Blessings per class, dispels, your emergency spell ready on a player in danger, healer mana. All optional, in English and French.",
    "stars": 3,
-   "updated": "2026-12-25T17:52:21Z",
-   "version": "v1.83.0",
+   "updated": "2026-12-27T00:22:56Z",
+   "version": "v1.84.0",
    "games": [
     "forever"
    ],
@@ -5186,23 +5233,6 @@
      30405
     ]
    }
-  },
-  {
-   "repo": "pitcn/bgnext",
-   "name": "bgnext",
-   "description": "BGNext：基于 BGLite 2.4.0 的非官方社区维护与原创增强项目",
-   "stars": 2,
-   "updated": "2026-12-25T18:47:30Z",
-   "version": "v0.8.45",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
   },
   {
    "repo": "BigWigsMods/BigWigs_BurningCrusade",
@@ -5714,8 +5744,8 @@
    "name": "PlateColor",
    "description": "魔兽世界姓名板插件",
    "stars": 2,
-   "updated": "2026-12-20T19:46:08Z",
-   "version": "20261221",
+   "updated": "2026-12-26T17:15:26Z",
+   "version": "20261227",
    "games": [
     "classic",
     "forever",
@@ -5929,6 +5959,22 @@
    "flavors": {
     "mists": [
      50408
+    ]
+   }
+  },
+  {
+   "repo": "FunDeliveryGames/wow-delve-companion",
+   "name": "wow-delve-companion",
+   "description": "One-stop addon for World of Warcraft to make Delves experience even better!",
+   "stars": 2,
+   "updated": "2026-12-26T19:48:31Z",
+   "version": "v2026.12.2",
+   "games": [
+    "retail"
+   ],
+   "flavors": {
+    "mainline": [
+     120107
     ]
    }
   },
@@ -6478,11 +6524,11 @@
    "source": "toc"
   },
   {
-   "repo": "SFX-WoW/Masque_Entropy",
-   "name": "Masque_Entropy",
-   "description": "Entropy skins for Masque.",
+   "repo": "SFX-WoW/Masque_Fusion",
+   "name": "Masque_Fusion",
+   "description": "Fusion skin for Masque.",
    "stars": 1,
-   "updated": "2026-11-02T18:52:34Z",
+   "updated": "2026-11-02T18:52:33Z",
    "version": "12.1.6",
    "games": [
     "classic",
@@ -6664,8 +6710,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 1,
-   "updated": "2026-12-25T18:50:46Z",
-   "version": "v2.5.14",
+   "updated": "2026-12-26T19:05:10Z",
+   "version": "v2.5.15",
    "games": [
     "classic",
     "forever",
@@ -6731,8 +6777,8 @@
    "name": "ProfessionsForever",
    "description": "A replacement professions window for WoW: Forever that knows your bags, bank, mail and alts, with a crafting queue, a shopping list that follows it, Disenchanting Mode, and optional navigation to vendors, trainers and bankers.  https://www.curseforge.com/wow/addons/professionsforever",
    "stars": 1,
-   "updated": "2026-12-26T07:59:24Z",
-   "version": "v0.14.0",
+   "updated": "2026-12-26T18:04:52Z",
+   "version": "v0.14.1",
    "games": [
     "forever"
    ],
@@ -6792,8 +6838,8 @@
    "name": "SlimARK-UI",
    "description": "A slim World of Warcraft UI for Retail (Midnight, 12.x) and WoW Forever, built from scratch on oUF.",
    "stars": 1,
-   "updated": "2026-12-19T14:12:09Z",
-   "version": "v3.2.6",
+   "updated": "2026-12-26T20:09:31Z",
+   "version": "v3.3.0",
    "games": [
     "forever"
    ],
@@ -7702,6 +7748,23 @@
      120105
     ]
    }
+  },
+  {
+   "repo": "KovacZan/wow-forever-tour",
+   "name": "wow-forever-tour",
+   "description": "",
+   "stars": 0,
+   "updated": "2026-12-26T20:32:01Z",
+   "version": "v1.3.0",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
   },
   {
    "repo": "Zottelchens-WoW-Addons/ZandalariMoneyTracker",
