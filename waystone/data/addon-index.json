@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T12:37:03+00:00",
+ "generated": "2026-12-30T11:55:27+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
@@ -105,8 +105,8 @@
    "name": "BigWigs",
    "description": "Modular and lightweight approach to providing you with the tools you need to beat any boss encounter.",
    "stars": 281,
-   "updated": "2026-12-24T16:37:20Z",
-   "version": "v433",
+   "updated": "2026-12-29T22:54:08Z",
+   "version": "v434",
    "games": [
     "classic",
     "forever",
@@ -194,6 +194,34 @@
     ],
     "titan": [
      38000
+    ]
+   }
+  },
+  {
+   "repo": "rusty-key/spoken-wow",
+   "name": "spoken-wow",
+   "description": "Voiced quest dialogue, zone lore and in-world books for World of Warcraft Forever/Classic — addons, the site behind them, and the pipelines that generate the audio.",
+   "stars": 158,
+   "updated": "2026-12-30T10:44:05Z",
+   "version": "spoken/v3.19.0",
+   "games": [
+    "classic",
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "bcc": [
+     20506
+    ],
+    "classic": [
+     11509
+    ],
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120105,
+     120107
     ]
    }
   },
@@ -714,7 +742,7 @@
    "repo": "funkydude/BugSack",
    "name": "BugSack",
    "description": "A simple display for collected errors in World of Warcraft.",
-   "stars": 50,
+   "stars": 51,
    "updated": "2026-12-22T08:45:39Z",
    "version": "v12.1.14",
    "games": [
@@ -901,8 +929,8 @@
    "name": "Capping",
    "description": "Battleground timers and other PvP features.",
    "stars": 36,
-   "updated": "2026-12-26T00:09:39Z",
-   "version": "v12.1.40",
+   "updated": "2026-12-30T01:27:18Z",
+   "version": "v12.1.41",
    "games": [
     "classic",
     "forever",
@@ -939,6 +967,23 @@
      30405
     ]
    }
+  },
+  {
+   "repo": "Geraldlol/witchcraft",
+   "name": "witchcraft",
+   "description": "Claude Code, Codex, Copilot, and Antigravity terminals inside WoW Forever, with a local WoW MCP server for live character context, quests, and Lua errors.",
+   "stars": 36,
+   "updated": "2026-11-26T16:38:57Z",
+   "version": "v0.5.2",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
   },
   {
    "repo": "DeadlyBossMods/DBM-Dungeons",
@@ -987,23 +1032,6 @@
    "stars": 35,
    "updated": "2026-12-04T20:14:44Z",
    "version": "Pawn-2.14.12",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
-  },
-  {
-   "repo": "Geraldlol/witchcraft",
-   "name": "witchcraft",
-   "description": "Claude Code, Codex, Copilot, and Antigravity terminals inside WoW Forever, with a local WoW MCP server for live character context, quests, and Lua errors.",
-   "stars": 35,
-   "updated": "2026-11-26T16:38:57Z",
-   "version": "v0.5.2",
    "games": [
     "forever"
    ],
@@ -1262,8 +1290,8 @@
    "name": "eltruism",
    "description": "An ElvUI Plugin containing many features not available in ElvUI alongside DPS/Tank/Healer profiles and settings for other addons",
    "stars": 25,
-   "updated": "2026-12-15T11:08:37Z",
-   "version": "v5.2.4.1",
+   "updated": "2026-12-30T01:49:54Z",
+   "version": "v5.2.5.1",
    "games": [
     "classic",
     "forever",
@@ -1277,7 +1305,8 @@
      11509
     ],
     "forever": [
-     16001
+     16001,
+     16002
     ],
     "mainline": [
      120107,
@@ -1296,8 +1325,8 @@
    "name": "ice-hud",
    "description": "IceHUD addon for World of Warcraft",
    "stars": 25,
-   "updated": "2026-12-23T04:08:36Z",
-   "version": "v1.17.37",
+   "updated": "2026-12-30T03:24:52Z",
+   "version": "v1.17.38",
    "games": [
     "classic",
     "forever",
@@ -1612,6 +1641,22 @@
    }
   },
   {
+   "repo": "cjber/shortest-path-forever",
+   "name": "shortest-path-forever",
+   "description": "The fastest way anywhere in WoW: Forever: walks, flight paths, boats, zeppelins, lifts, the tram and portals, guided turn by turn",
+   "stars": 19,
+   "updated": "2026-12-29T05:13:23Z",
+   "version": "v1.62.0",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   }
+  },
+  {
    "repo": "p3lim-wow/Molinari",
    "name": "Molinari",
    "description": "One-click Milling, Prospecting, Disenchanting and Lockpicking!",
@@ -1666,22 +1711,6 @@
     ],
     "mists": [
      50504
-    ]
-   }
-  },
-  {
-   "repo": "cjber/shortest-path-forever",
-   "name": "shortest-path-forever",
-   "description": "The fastest way anywhere in WoW: Forever: walks, flight paths, boats, zeppelins, lifts, the tram and portals, guided turn by turn",
-   "stars": 18,
-   "updated": "2026-12-29T05:13:23Z",
-   "version": "v1.62.0",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
     ]
    }
   },
@@ -2585,8 +2614,8 @@
    "name": "BuffReminders",
    "description": "Track missing buffs at a glance",
    "stars": 9,
-   "updated": "2026-12-28T11:15:08Z",
-   "version": "v7.6.1",
+   "updated": "2026-12-30T09:45:41Z",
+   "version": "v7.6.3",
    "games": [
     "forever",
     "retail"
@@ -2726,6 +2755,22 @@
    "flavors": {
     "mainline": [
      120001
+    ]
+   }
+  },
+  {
+   "repo": "WuberAddon/wuber",
+   "name": "wuber",
+   "description": "Wuber - Uber for WoW: Summoning Portals, Food & Water Delivery. Book Warlock summons and Mage food & water in WoW Forever. Get it on CurseForge: https://www.curseforge.com/wow/addons/wuber",
+   "stars": 9,
+   "updated": "2026-12-30T10:21:31Z",
+   "version": "v3.0.1",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
     ]
    }
   },
@@ -3927,6 +3972,23 @@
    }
   },
   {
+   "repo": "pitcn/bgnext",
+   "name": "bgnext",
+   "description": "BGNext：基于 BGLite 2.4.0 的非官方社区维护与原创增强项目",
+   "stars": 4,
+   "updated": "2026-12-30T03:08:08Z",
+   "version": "v0.8.46",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
    "repo": "BigWigsMods/BigWigs_Classic",
    "name": "BigWigs_Classic",
    "description": "A collection of BigWigs modules from the Classic era.",
@@ -4063,43 +4125,6 @@
    }
   },
   {
-   "repo": "DeadlyBossMods/DBM-SoundEventsPack",
-   "name": "DBM-SoundEventsPack",
-   "description": "Several media files for DBM encounter Event feature.",
-   "stars": 4,
-   "updated": "2026-11-27T01:40:14Z",
-   "version": "1.6.48",
-   "games": [
-    "classic",
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "bcc": [
-     20506
-    ],
-    "classic": [
-     11509
-    ],
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120105,
-     120107
-    ],
-    "mists": [
-     50504
-    ],
-    "titan": [
-     38002
-    ],
-    "wrath": [
-     30405
-    ]
-   }
-  },
-  {
    "repo": "funkydude/ErrorMonster",
    "name": "ErrorMonster",
    "description": "Redirect character errors, system messages and information messages in World of Warcraft.",
@@ -4148,8 +4173,8 @@
    "name": "ForeverFlip",
    "description": "Auction house flipping addon for WoW Forever and Retail. Compare profit after fees, estimated sales per day and sale chance, then check the live price before you buy. English and Ukrainian.",
    "stars": 4,
-   "updated": "2026-12-25T09:46:36Z",
-   "version": "v3.8.0",
+   "updated": "2026-12-29T18:10:11Z",
+   "version": "v3.9.0",
    "games": [
     "forever",
     "retail"
@@ -4258,8 +4283,8 @@
    "name": "MoneyLooter",
    "description": "MoneyLooter - Loot and Gold Farm Tracker Addon for World of Warcraft",
    "stars": 4,
-   "updated": "2026-12-21T18:26:33Z",
-   "version": "2.2.0",
+   "updated": "2026-12-30T11:33:56Z",
+   "version": "2.3.0",
    "games": [
     "classic",
     "forever",
@@ -4381,6 +4406,29 @@
     "mainline": [
      110000,
      110002
+    ]
+   }
+  },
+  {
+   "repo": "egsherlock/Postbox",
+   "name": "Postbox",
+   "description": "Replaces the default WoW mailbox: safe one-pass bulk collection, smart recipients with inline completion, and skins that follow your EllesmereUI or ElvUI look.",
+   "stars": 4,
+   "updated": "2026-12-24T23:24:13Z",
+   "version": "v2.2.0",
+   "games": [
+    "forever",
+    "retail"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ],
+    "mainline": [
+     120007,
+     120100,
+     120105,
+     120107
     ]
    }
   },
@@ -4531,22 +4579,6 @@
    "flavors": {
     "mainline": [
      120007
-    ]
-   }
-  },
-  {
-   "repo": "WuberAddon/wuber",
-   "name": "wuber",
-   "description": "Wuber - Uber for WoW: Summoning Portals, Food & Water Delivery. Book Warlock summons and Mage food & water in WoW Forever. Get it on CurseForge: https://www.curseforge.com/wow/addons/wuber",
-   "stars": 4,
-   "updated": "2026-12-29T01:01:20Z",
-   "version": "v2.9.31",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
     ]
    }
   },
@@ -4708,8 +4740,8 @@
    "name": "Bears_Audio_Switcher",
    "description": "Quick audio switcher for WOW",
    "stars": 3,
-   "updated": "2026-11-06T10:52:11Z",
-   "version": "2026.11.06",
+   "updated": "2026-12-30T11:31:51Z",
+   "version": "2026.12.30",
    "games": [
     "forever",
     "retail"
@@ -4722,23 +4754,6 @@
      120105
     ]
    }
-  },
-  {
-   "repo": "pitcn/bgnext",
-   "name": "bgnext",
-   "description": "BGNext：基于 BGLite 2.4.0 的非官方社区维护与原创增强项目",
-   "stars": 3,
-   "updated": "2026-12-25T18:47:30Z",
-   "version": "v0.8.45",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
   },
   {
    "repo": "BigWigsMods/BigWigs_BattleForAzeroth",
@@ -4892,10 +4907,10 @@
   {
    "repo": "BellaHealFr/Lyorune",
    "name": "Lyorune",
-   "description": "Healing frames for WoW Forever that stay readable at any size: click-casting at the rank you choose, a crosshair on the player your target hits, mind-controlled allies in purple, missing buffs for your spec, Greater Blessings per class, dispels, your emergency spell ready on a player in danger, healer mana. In 8 languages.",
+   "description": "Healing frames for WoW Forever that stay readable at any size: click-casting at the rank you choose, healing talent builds, a crosshair on the player your target hits, mind-controlled allies in purple, missing buffs for your spec, Greater Blessings per class, dispels, your emergency spell ready on a player in danger, healer mana. In 8 languages.",
    "stars": 3,
-   "updated": "2026-12-29T03:00:37Z",
-   "version": "v1.86.0",
+   "updated": "2026-12-30T03:57:10Z",
+   "version": "v1.87.0",
    "games": [
     "forever"
    ],
@@ -5788,8 +5803,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 2,
-   "updated": "2026-12-28T20:45:45Z",
-   "version": "v2.5.17",
+   "updated": "2026-12-29T20:47:18Z",
+   "version": "v2.5.18",
    "games": [
     "classic",
     "forever",
@@ -6088,8 +6103,8 @@
    "name": "WeakAuras-MoP",
    "description": "World of Warcraft addon that provides a powerful framework to display customizable graphics on your screen.",
    "stars": 2,
-   "updated": "2026-12-27T16:07:35Z",
-   "version": "5.22.1-f619150",
+   "updated": "2026-12-29T15:39:07Z",
+   "version": "5.22.1-57b3693",
    "games": [
     "classic"
    ],
@@ -6497,8 +6512,8 @@
    "name": "forever-shortroyalty",
    "description": "Short Royalty: a World of Warcraft: Forever addon for our guild. Browse guildmates' gear, talents, professions and recipes in game, find crafters, level your professions with Forever's own skill-up data, and plan reagents with a shopping list. Shares data only over the guild addon channel.",
    "stars": 1,
-   "updated": "2026-12-28T20:14:24Z",
-   "version": "v0.19.12",
+   "updated": "2026-12-30T11:48:08Z",
+   "version": "v0.19.14",
    "games": [
     "forever"
    ],
@@ -6633,45 +6648,6 @@
    "description": "Entropy skins for Masque.",
    "stars": 1,
    "updated": "2026-11-02T18:52:34Z",
-   "version": "12.1.6",
-   "games": [
-    "classic",
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "bcc": [
-     20506
-    ],
-    "cata": [
-     40402
-    ],
-    "classic": [
-     11509
-    ],
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120105
-    ],
-    "mists": [
-     50504
-    ],
-    "titan": [
-     38002
-    ],
-    "wrath": [
-     30405
-    ]
-   }
-  },
-  {
-   "repo": "SFX-WoW/Masque_Fusion",
-   "name": "Masque_Fusion",
-   "description": "Fusion skin for Masque.",
-   "stars": 1,
-   "updated": "2026-11-02T18:52:33Z",
    "version": "12.1.6",
    "games": [
     "classic",
@@ -7006,6 +6982,22 @@
     ]
    },
    "source": "toc"
+  },
+  {
+   "repo": "Cieper/wow-gearfall",
+   "name": "wow-gearfall",
+   "description": "A WoW Addon to automatically distribute gear upgrades to alts",
+   "stars": 1,
+   "updated": "2026-10-26T19:37:18Z",
+   "version": "0.4.1",
+   "games": [
+    "retail"
+   ],
+   "flavors": {
+    "mainline": [
+     120100
+    ]
+   }
   },
   {
    "repo": "Cieper/wow-guild-recruitment-helper",
@@ -7353,8 +7345,8 @@
    "name": "flow-wow",
    "description": "Flow (unfettered): levelling companion addon for World of Warcraft: Forever. Rotation helper, route planner and arrow, gear scores, bag sorting, profession plans.",
    "stars": 0,
-   "updated": "2026-12-28T01:19:56Z",
-   "version": "v26.52.110",
+   "updated": "2026-12-30T02:09:50Z",
+   "version": "v26.53.58",
    "games": [
     "forever"
    ],
