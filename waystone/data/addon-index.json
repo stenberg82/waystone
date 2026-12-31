@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-30T11:55:27+00:00",
+ "generated": "2026-12-31T12:22:47+00:00",
  "addons": [
   {
    "repo": "WeakAuras/WeakAuras2",
    "name": "WeakAuras2",
    "description": "World of Warcraft addon that provides a powerful framework to display customizable graphics on your screen.",
-   "stars": 1452,
+   "stars": 1453,
    "updated": "2026-10-10T17:21:31Z",
    "version": "5.22.1",
    "games": [
@@ -34,8 +34,8 @@
    "name": "Questie",
    "description": "Questie: The WoW Classic quest helper",
    "stars": 1195,
-   "updated": "2026-12-28T08:53:39Z",
-   "version": "bundle/v12.23.0+v1.1.18",
+   "updated": "2026-12-31T08:03:25Z",
+   "version": "bundle/v12.23.1+v1.1.20",
    "games": [
     "classic",
     "forever"
@@ -201,9 +201,9 @@
    "repo": "rusty-key/spoken-wow",
    "name": "spoken-wow",
    "description": "Voiced quest dialogue, zone lore and in-world books for World of Warcraft Forever/Classic — addons, the site behind them, and the pipelines that generate the audio.",
-   "stars": 158,
-   "updated": "2026-12-30T10:44:05Z",
-   "version": "spoken/v3.19.0",
+   "stars": 159,
+   "updated": "2026-12-31T11:26:09Z",
+   "version": "spoken/v3.20.0",
    "games": [
     "classic",
     "forever",
@@ -925,6 +925,23 @@
    }
   },
   {
+   "repo": "Geraldlol/witchcraft",
+   "name": "witchcraft",
+   "description": "Claude Code, Codex, Copilot, and Antigravity terminals inside WoW Forever, with a local WoW MCP server for live character context, quests, and Lua errors.",
+   "stars": 37,
+   "updated": "2026-11-26T16:38:57Z",
+   "version": "v0.5.2",
+   "games": [
+    "forever"
+   ],
+   "flavors": {
+    "forever": [
+     16001
+    ]
+   },
+   "source": "toc"
+  },
+  {
    "repo": "BigWigsMods/Capping",
    "name": "Capping",
    "description": "Battleground timers and other PvP features.",
@@ -967,23 +984,6 @@
      30405
     ]
    }
-  },
-  {
-   "repo": "Geraldlol/witchcraft",
-   "name": "witchcraft",
-   "description": "Claude Code, Codex, Copilot, and Antigravity terminals inside WoW Forever, with a local WoW MCP server for live character context, quests, and Lua errors.",
-   "stars": 36,
-   "updated": "2026-11-26T16:38:57Z",
-   "version": "v0.5.2",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   },
-   "source": "toc"
   },
   {
    "repo": "DeadlyBossMods/DBM-Dungeons",
@@ -1174,8 +1174,8 @@
    "name": "twinmap-forever",
    "description": "An interactive map of World of Warcraft: Forever for your second screen, with your position in real time.",
    "stars": 30,
-   "updated": "2026-12-27T23:52:35Z",
-   "version": "v1.15.0",
+   "updated": "2026-12-30T23:53:44Z",
+   "version": "v1.16.0",
    "games": [
     "forever"
    ],
@@ -1234,8 +1234,8 @@
    "name": "ShestakUI",
    "description": "Repositories for ShestakUI",
    "stars": 26,
-   "updated": "2026-12-18T11:59:19Z",
-   "version": "11.2.9",
+   "updated": "2026-12-31T07:04:54Z",
+   "version": "11.3.0",
    "games": [
     "retail"
    ],
@@ -1290,8 +1290,8 @@
    "name": "eltruism",
    "description": "An ElvUI Plugin containing many features not available in ElvUI alongside DPS/Tank/Healer profiles and settings for other addons",
    "stars": 25,
-   "updated": "2026-12-30T01:49:54Z",
-   "version": "v5.2.5.1",
+   "updated": "2026-12-30T12:58:07Z",
+   "version": "v5.2.5.2",
    "games": [
     "classic",
     "forever",
@@ -1530,8 +1530,8 @@
    "name": "MAMA-multiboxing",
    "description": "not so Minimal anymore yet Awesome Multiboxing Assistant - WoW addon",
    "stars": 20,
-   "updated": "2026-12-25T18:13:02Z",
-   "version": "v2.22.6",
+   "updated": "2026-12-31T07:50:32Z",
+   "version": "v2.23.0",
    "games": [
     "forever",
     "retail"
@@ -1645,8 +1645,8 @@
    "name": "shortest-path-forever",
    "description": "The fastest way anywhere in WoW: Forever: walks, flight paths, boats, zeppelins, lifts, the tram and portals, guided turn by turn",
    "stars": 19,
-   "updated": "2026-12-29T05:13:23Z",
-   "version": "v1.62.0",
+   "updated": "2026-12-31T10:10:46Z",
+   "version": "v1.62.3",
    "games": [
     "forever"
    ],
@@ -1906,8 +1906,8 @@
    "name": "ImprovedForever",
    "description": "WoW Forever addon: quality-of-life tweaks for playing with a gamepad (wheels, touchpad, vibration, button overrides)",
    "stars": 16,
-   "updated": "2026-12-28T19:16:23Z",
-   "version": "Core-v1.0.1",
+   "updated": "2026-12-30T16:47:24Z",
+   "version": "Immersion-v1.0.2",
    "games": [
     "forever"
    ],
@@ -1925,8 +1925,8 @@
    "name": "BetterBlizzFrames",
    "description": "Standard Blizzard unit frames with more features and easy settings",
    "stars": 15,
-   "updated": "2026-12-28T23:27:04Z",
-   "version": "v2.2.6",
+   "updated": "2026-12-30T23:36:10Z",
+   "version": "v2.2.6b",
    "games": [
     "classic",
     "forever",
@@ -2759,22 +2759,6 @@
    }
   },
   {
-   "repo": "WuberAddon/wuber",
-   "name": "wuber",
-   "description": "Wuber - Uber for WoW: Summoning Portals, Food & Water Delivery. Book Warlock summons and Mage food & water in WoW Forever. Get it on CurseForge: https://www.curseforge.com/wow/addons/wuber",
-   "stars": 9,
-   "updated": "2026-12-30T10:21:31Z",
-   "version": "v3.0.1",
-   "games": [
-    "forever"
-   ],
-   "flavors": {
-    "forever": [
-     16001
-    ]
-   }
-  },
-  {
    "repo": "BujuArena/AutoGear",
    "name": "AutoGear",
    "description": "WoW convenience addon that automatically handles gear looting and equipping",
@@ -3161,8 +3145,8 @@
    "name": "debind",
    "description": "Layered keybindings for World of Warcraft. Set a key once for every character, then override it on one class, one spec, or a single alt.",
    "stars": 7,
-   "updated": "2026-10-11T03:34:36Z",
-   "version": "v4.2",
+   "updated": "2026-12-31T05:48:57Z",
+   "version": "v4.3",
    "games": [
     "forever",
     "retail"
@@ -3177,7 +3161,9 @@
      120005,
      120007,
      120100,
-     120105
+     120105,
+     120107,
+     120200
     ]
    }
   },
@@ -3379,8 +3365,8 @@
    "name": "CompassHUD",
    "description": "A configurable compass strip showing player's heading along with questmarkers including distance and time to arive.",
    "stars": 6,
-   "updated": "2026-12-18T14:39:25Z",
-   "version": "v2.6.2",
+   "updated": "2026-12-31T06:24:40Z",
+   "version": "v2.6.3",
    "games": [
     "forever"
    ],
@@ -3855,8 +3841,8 @@
    "name": "MelloUI",
    "description": "All-in-one UI for World of Warcraft: Forever: one clean look, a seamless world map, voiced quest givers, and frames, nameplates and bars with live designers. Quests come from Questie (install it too). Works with RestedXP, Zygor, RareScanner, HandyNotes, Clique and more. Voice pack: https://github.com/MelloCro/MelloUI/releases/tag/v0.18.3",
    "stars": 5,
-   "updated": "2026-12-22T21:01:23Z",
-   "version": "v2.1.127",
+   "updated": "2026-12-30T20:14:20Z",
+   "version": "v2.1.128",
    "games": [
     "forever"
    ],
@@ -4490,6 +4476,36 @@
    }
   },
   {
+   "repo": "nrpieper/wow-misspelled",
+   "name": "wow-misspelled",
+   "description": "World of Warcraft addon: Misspelled is a chat spell-checker addon. Misspelled watches the chat messages you type, highlighting any misspellings and offering suggestions for any misspelled words it finds.",
+   "stars": 4,
+   "updated": "2026-01-25T18:24:16Z",
+   "version": "1.20.0",
+   "games": [
+    "classic",
+    "retail"
+   ],
+   "flavors": {
+    "cata": [
+     40402
+    ],
+    "classic": [
+     11508
+    ],
+    "mainline": [
+     120000,
+     120001
+    ],
+    "mists": [
+     50503
+    ],
+    "wrath": [
+     30405
+    ]
+   }
+  },
+  {
    "repo": "Pirson-s-Addons/WoW-Translator",
    "name": "WoW-Translator",
    "description": "WoW addon that translates World of Warcraft slang, abbreviations and dungeon names in chat into 44 languages. Retail, Classic (Era, TBC, Wrath, Cata, MoP) and WoW Forever.",
@@ -4587,8 +4603,8 @@
    "name": "AddUI",
    "description": "",
    "stars": 3,
-   "updated": "2026-12-28T16:46:20Z",
-   "version": "20261229",
+   "updated": "2026-12-30T22:04:03Z",
+   "version": "20261231",
    "games": [
     "forever",
     "retail"
@@ -4909,8 +4925,8 @@
    "name": "Lyorune",
    "description": "Healing frames for WoW Forever that stay readable at any size: click-casting at the rank you choose, healing talent builds, a crosshair on the player your target hits, mind-controlled allies in purple, missing buffs for your spec, Greater Blessings per class, dispels, your emergency spell ready on a player in danger, healer mana. In 8 languages.",
    "stars": 3,
-   "updated": "2026-12-30T03:57:10Z",
-   "version": "v1.87.0",
+   "updated": "2026-12-30T19:12:15Z",
+   "version": "v1.87.1",
    "games": [
     "forever"
    ],
@@ -5122,8 +5138,8 @@
    "name": "repbyzone",
    "description": "World of Warcraft AddOn that switches your watched faction by the player's zone",
    "stars": 3,
-   "updated": "2026-12-21T04:16:18Z",
-   "version": "1.36",
+   "updated": "2026-12-30T15:05:43Z",
+   "version": "1.36.1",
    "games": [
     "classic",
     "forever",
@@ -5803,8 +5819,8 @@
    "name": "OxedHub",
    "description": "Feature-rich World of Warcraft addon for event-driven sound triggers, custom sprite animations, floating ToyBox dock, radial ring menus, and utilities.",
    "stars": 2,
-   "updated": "2026-12-29T20:47:18Z",
-   "version": "v2.5.18",
+   "updated": "2026-12-30T20:41:27Z",
+   "version": "v2.5.19",
    "games": [
     "classic",
     "forever",
@@ -6512,8 +6528,8 @@
    "name": "forever-shortroyalty",
    "description": "Short Royalty: a World of Warcraft: Forever addon for our guild. Browse guildmates' gear, talents, professions and recipes in game, find crafters, level your professions with Forever's own skill-up data, and plan reagents with a shopping list. Shares data only over the guild addon channel.",
    "stars": 1,
-   "updated": "2026-12-30T11:48:08Z",
-   "version": "v0.19.14",
+   "updated": "2026-12-31T12:19:20Z",
+   "version": "v0.19.17",
    "games": [
     "forever"
    ],
@@ -6643,45 +6659,6 @@
    "source": "toc"
   },
   {
-   "repo": "SFX-WoW/Masque_Entropy",
-   "name": "Masque_Entropy",
-   "description": "Entropy skins for Masque.",
-   "stars": 1,
-   "updated": "2026-11-02T18:52:34Z",
-   "version": "12.1.6",
-   "games": [
-    "classic",
-    "forever",
-    "retail"
-   ],
-   "flavors": {
-    "bcc": [
-     20506
-    ],
-    "cata": [
-     40402
-    ],
-    "classic": [
-     11509
-    ],
-    "forever": [
-     16001
-    ],
-    "mainline": [
-     120105
-    ],
-    "mists": [
-     50504
-    ],
-    "titan": [
-     38002
-    ],
-    "wrath": [
-     30405
-    ]
-   }
-  },
-  {
    "repo": "SFX-WoW/Masque_LiteStep",
    "name": "Masque_LiteStep",
    "description": "Litestep skin for Masque.",
@@ -6725,8 +6702,8 @@
    "name": "MidnightHelper",
    "description": "A free World of Warcraft addon that explains why, not just what: weekly planning, Great Vault advice, Delves coaching, a beginner professions course and a class keybind coach. Seven languages built in, no dependencies.",
    "stars": 1,
-   "updated": "2026-12-28T10:48:55Z",
-   "version": "v6.2.0",
+   "updated": "2026-12-30T21:28:45Z",
+   "version": "v6.3.0",
    "games": [
     "forever",
     "retail"
@@ -7016,12 +6993,12 @@
    }
   },
   {
-   "repo": "SiquiL/wow-quill",
-   "name": "wow-quill",
-   "description": "Quill Add-On for World of Warcraft",
+   "repo": "SiquiL/wow-tally",
+   "name": "wow-tally",
+   "description": "Tally Add-On for World of Warcraft",
    "stars": 1,
-   "updated": "2026-10-20T11:37:39Z",
-   "version": "v1.0.0",
+   "updated": "2026-10-19T17:37:17Z",
+   "version": "v1.3.0",
    "games": [
     "forever"
    ],
